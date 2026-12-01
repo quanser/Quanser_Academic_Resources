@@ -1,6 +1,15 @@
 ==========================================================================================================
 Change Log for releases after 2025:
 ==========================================================================================================
+Release (2026-12-01):
+- Inclusion of Claude Code examples for QLabs worlds
+- minor change to qbp path nav lab
+- virtual qdrone 2 position control files in 2024a
+- Correction to QBP Path Navigation lab
+- Releasing QBP path navigation to dev
+- Added pointer README to quanser RL training package
+- Updated README.MD to point to QDrone2 ROS2 repo and QArm Mini ROS 2 repo
+
 Release (2026-10-05):
 - Added documentation for multiagent examples
 - Documentation changes for virtual QDrone2

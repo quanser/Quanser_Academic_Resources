@@ -1,0 +1,8476 @@
+{
+  "meta": {
+    "source": "OpenStreetMap, via osmnx/Overpass",
+    "campus": "southampton",
+    "description": "University of Southampton, Highfield campus",
+    "query": "Highfield Campus, Southampton",
+    "radius_m": 500,
+    "crs": "EPSG:32630",
+    "origin_utm": [
+      612670.3640643172,
+      5643869.037913949
+    ],
+    "note": "x/y are metres in a local frame centred on the campus; x=east, y=north."
+  },
+  "nodes": {
+    "242743": {
+      "x": 216.142,
+      "y": 323.031,
+      "highway": null
+    },
+    "9219869282": {
+      "x": 28.149,
+      "y": 291.762,
+      "highway": null
+    },
+    "253052642": {
+      "x": 439.602,
+      "y": 357.505,
+      "highway": null
+    },
+    "423279": {
+      "x": 204.102,
+      "y": 402.71,
+      "highway": null
+    },
+    "21420717": {
+      "x": 215.755,
+      "y": 212.966,
+      "highway": null
+    },
+    "247787": {
+      "x": 95.049,
+      "y": -346.983,
+      "highway": null
+    },
+    "1835505331": {
+      "x": 2.452,
+      "y": -320.528,
+      "highway": null
+    },
+    "19035800": {
+      "x": 5.903,
+      "y": 191.791,
+      "highway": null
+    },
+    "1088473115": {
+      "x": 104.258,
+      "y": -357.328,
+      "highway": null
+    },
+    "247796": {
+      "x": -5.632,
+      "y": 286.845,
+      "highway": null
+    },
+    "9219869284": {
+      "x": -4.602,
+      "y": 276.688,
+      "highway": null
+    },
+    "331353": {
+      "x": -209.454,
+      "y": 260.993,
+      "highway": null
+    },
+    "247806": {
+      "x": 424.343,
+      "y": -571.491,
+      "highway": null
+    },
+    "247807": {
+      "x": 415.427,
+      "y": -483.1,
+      "highway": null
+    },
+    "2073407": {
+      "x": 280.128,
+      "y": -541.317,
+      "highway": null
+    },
+    "19035791": {
+      "x": 437.04,
+      "y": -371.071,
+      "highway": null
+    },
+    "2073423": {
+      "x": 300.214,
+      "y": -447.799,
+      "highway": null
+    },
+    "387820": {
+      "x": 558.645,
+      "y": -512.703,
+      "highway": null
+    },
+    "254666": {
+      "x": 129.337,
+      "y": -683.502,
+      "highway": "mini_roundabout"
+    },
+    "329590": {
+      "x": 507.34,
+      "y": -144.062,
+      "highway": null
+    },
+    "518813": {
+      "x": 485.029,
+      "y": -214.334,
+      "highway": null
+    },
+    "19035789": {
+      "x": 237.688,
+      "y": -118.849,
+      "highway": null
+    },
+    "1841715932": {
+      "x": -234.144,
+      "y": 336.316,
+      "highway": null
+    },
+    "14744408": {
+      "x": -346.025,
+      "y": 197.558,
+      "highway": null
+    },
+    "387830": {
+      "x": 852.307,
+      "y": -358.123,
+      "highway": null
+    },
+    "388880": {
+      "x": 37.213,
+      "y": 382.736,
+      "highway": null
+    },
+    "21507762": {
+      "x": 109.606,
+      "y": 391.675,
+      "highway": null
+    },
+    "388882": {
+      "x": 19.37,
+      "y": 546.492,
+      "highway": null
+    },
+    "388948": {
+      "x": -35.619,
+      "y": 373.254,
+      "highway": null
+    },
+    "388883": {
+      "x": 96.671,
+      "y": 524.233,
+      "highway": null
+    },
+    "388947": {
+      "x": -53.534,
+      "y": 568.258,
+      "highway": "mini_roundabout"
+    },
+    "20954601": {
+      "x": -134.458,
+      "y": 624.07,
+      "highway": "mini_roundabout"
+    },
+    "388950": {
+      "x": -51.439,
+      "y": 371.565,
+      "highway": null
+    },
+    "20954600": {
+      "x": -109.247,
+      "y": 364.858,
+      "highway": null
+    },
+    "179713783": {
+      "x": -40.794,
+      "y": 294.758,
+      "highway": null
+    },
+    "413158": {
+      "x": 521.69,
+      "y": -17.996,
+      "highway": null
+    },
+    "658325": {
+      "x": 559.661,
+      "y": 77.704,
+      "highway": null
+    },
+    "423275": {
+      "x": 486.866,
+      "y": 439.546,
+      "highway": null
+    },
+    "1115039082": {
+      "x": 526.555,
+      "y": 518.553,
+      "highway": null
+    },
+    "423277": {
+      "x": 275.568,
+      "y": 411.298,
+      "highway": null
+    },
+    "9228546107": {
+      "x": 602.938,
+      "y": 435.184,
+      "highway": null
+    },
+    "21636745": {
+      "x": 174.442,
+      "y": 589.87,
+      "highway": null
+    },
+    "21507763": {
+      "x": 284.83,
+      "y": 346.888,
+      "highway": null
+    },
+    "2073253": {
+      "x": 401.474,
+      "y": -182.772,
+      "highway": null
+    },
+    "2073213": {
+      "x": 351.391,
+      "y": -339.354,
+      "highway": null
+    },
+    "2073222": {
+      "x": 269.059,
+      "y": -306.261,
+      "highway": null
+    },
+    "2073232": {
+      "x": 319.039,
+      "y": -150.651,
+      "highway": null
+    },
+    "2073310": {
+      "x": 193.947,
+      "y": -278.594,
+      "highway": null
+    },
+    "21689072": {
+      "x": 149.8,
+      "y": -378.731,
+      "highway": null
+    },
+    "29134131": {
+      "x": -465.485,
+      "y": 315.049,
+      "highway": null
+    },
+    "505479730": {
+      "x": -455.017,
+      "y": 149.709,
+      "highway": null
+    },
+    "259591688": {
+      "x": -202.336,
+      "y": 165.208,
+      "highway": null
+    },
+    "29002846": {
+      "x": -162.045,
+      "y": 358.861,
+      "highway": null
+    },
+    "21507739": {
+      "x": -193.667,
+      "y": 448.54,
+      "highway": "turning_circle"
+    },
+    "21507758": {
+      "x": -262.791,
+      "y": 424.035,
+      "highway": null
+    },
+    "1841716029": {
+      "x": -288.752,
+      "y": 505.56,
+      "highway": null
+    },
+    "29134102": {
+      "x": -538.008,
+      "y": 477.757,
+      "highway": "turning_circle"
+    },
+    "29134126": {
+      "x": -510.808,
+      "y": 430.699,
+      "highway": null
+    },
+    "29134121": {
+      "x": -442.264,
+      "y": 368.116,
+      "highway": null
+    },
+    "29134130": {
+      "x": -433.413,
+      "y": 362.845,
+      "highway": null
+    },
+    "29134123": {
+      "x": -531.485,
+      "y": 343.88,
+      "highway": null
+    },
+    "3995202046": {
+      "x": -584.144,
+      "y": 442.284,
+      "highway": "turning_circle"
+    },
+    "2177281746": {
+      "x": -428.08,
+      "y": 360.002,
+      "highway": null
+    },
+    "9431533302": {
+      "x": 534.673,
+      "y": 231.803,
+      "highway": null
+    },
+    "9165138160": {
+      "x": 602.633,
+      "y": 362.945,
+      "highway": null
+    },
+    "505479734": {
+      "x": -462.857,
+      "y": 170.609,
+      "highway": "turning_circle"
+    },
+    "10879699207": {
+      "x": -700.506,
+      "y": 35.535,
+      "highway": null
+    }
+  },
+  "edges": [
+    {
+      "u": "242743",
+      "v": "9219869282",
+      "highway": "primary",
+      "name": "Burgess Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 3,
+      "lanes_forward": 2,
+      "lanes_backward": 2,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 190.13,
+      "points": [
+        [
+          28.149,
+          291.762
+        ],
+        [
+          34.68,
+          293.005
+        ],
+        [
+          45.379,
+          294.885
+        ],
+        [
+          59.261,
+          297.523
+        ],
+        [
+          79.128,
+          301.559
+        ],
+        [
+          87.582,
+          303.267
+        ],
+        [
+          133.229,
+          311.959
+        ],
+        [
+          163.985,
+          316.333
+        ],
+        [
+          175.038,
+          317.463
+        ],
+        [
+          182.359,
+          318.268
+        ],
+        [
+          194.738,
+          319.839
+        ],
+        [
+          197.898,
+          320.286
+        ],
+        [
+          216.142,
+          323.031
+        ]
+      ]
+    },
+    {
+      "u": "242743",
+      "v": "253052642",
+      "highway": "primary",
+      "name": "Burgess Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 225.5,
+      "points": [
+        [
+          439.602,
+          357.505
+        ],
+        [
+          429.616,
+          356.108
+        ],
+        [
+          409.525,
+          353.3
+        ],
+        [
+          400.477,
+          352.079
+        ],
+        [
+          353.267,
+          345.487
+        ],
+        [
+          314.914,
+          340.123
+        ],
+        [
+          306.73,
+          338.921
+        ],
+        [
+          291.229,
+          336.136
+        ],
+        [
+          286.741,
+          335.304
+        ],
+        [
+          282.407,
+          334.509
+        ],
+        [
+          246.318,
+          328.827
+        ],
+        [
+          233.243,
+          326.273
+        ],
+        [
+          229.205,
+          325.484
+        ],
+        [
+          225.474,
+          324.758
+        ],
+        [
+          216.142,
+          323.031
+        ]
+      ]
+    },
+    {
+      "u": "242743",
+      "v": "423279",
+      "highway": "residential",
+      "name": "Violet Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 80.58,
+      "points": [
+        [
+          204.102,
+          402.71
+        ],
+        [
+          204.75,
+          398.13
+        ],
+        [
+          212.515,
+          343.376
+        ],
+        [
+          213.403,
+          337.121
+        ],
+        [
+          216.142,
+          323.031
+        ]
+      ]
+    },
+    {
+      "u": "242743",
+      "v": "21420717",
+      "highway": "residential",
+      "name": "Broadlands Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 110.86,
+      "points": [
+        [
+          215.755,
+          212.966
+        ],
+        [
+          218.294,
+          239.376
+        ],
+        [
+          222.083,
+          267.77
+        ],
+        [
+          222.518,
+          274.922
+        ],
+        [
+          221.857,
+          282.684
+        ],
+        [
+          221.266,
+          287.221
+        ],
+        [
+          219.812,
+          298.469
+        ],
+        [
+          218.285,
+          310.162
+        ],
+        [
+          217.852,
+          312.944
+        ],
+        [
+          216.142,
+          323.031
+        ]
+      ]
+    },
+    {
+      "u": "9219869282",
+      "v": "9219869284",
+      "highway": "unclassified",
+      "name": "Burgess Road",
+      "oneway": true,
+      "travel": [
+        "9219869282",
+        "9219869284"
+      ],
+      "lanes": 1,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 37.35,
+      "points": [
+        [
+          28.149,
+          291.762
+        ],
+        [
+          20.889,
+          283.928
+        ],
+        [
+          17.934,
+          281.817
+        ],
+        [
+          13.633,
+          280.489
+        ],
+        [
+          10.828,
+          279.838
+        ],
+        [
+          -4.602,
+          276.688
+        ]
+      ]
+    },
+    {
+      "u": "9219869282",
+      "v": "247796",
+      "highway": "primary",
+      "name": "Burgess Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 34.04,
+      "points": [
+        [
+          -5.632,
+          286.845
+        ],
+        [
+          9.492,
+          288.909
+        ],
+        [
+          12.296,
+          289.293
+        ],
+        [
+          21.087,
+          290.696
+        ],
+        [
+          28.149,
+          291.762
+        ]
+      ]
+    },
+    {
+      "u": "253052642",
+      "v": "9431533302",
+      "highway": "residential",
+      "name": "Bealing Close",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 173.4,
+      "points": [
+        [
+          534.673,
+          231.803
+        ],
+        [
+          530.165,
+          226.453
+        ],
+        [
+          503.311,
+          251.353
+        ],
+        [
+          459.759,
+          290.607
+        ],
+        [
+          454.761,
+          295.76
+        ],
+        [
+          450.541,
+          302.643
+        ],
+        [
+          447.617,
+          311.045
+        ],
+        [
+          444.157,
+          324.631
+        ],
+        [
+          439.602,
+          357.505
+        ]
+      ]
+    },
+    {
+      "u": "253052642",
+      "v": "9165138160",
+      "highway": "primary",
+      "name": "Burgess Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 163.11,
+      "points": [
+        [
+          602.633,
+          362.945
+        ],
+        [
+          599.222,
+          363.049
+        ],
+        [
+          574.008,
+          364.055
+        ],
+        [
+          551.344,
+          364.472
+        ],
+        [
+          541.169,
+          364.673
+        ],
+        [
+          517.666,
+          365.227
+        ],
+        [
+          507.993,
+          365.283
+        ],
+        [
+          503.799,
+          365.181
+        ],
+        [
+          490.875,
+          364.409
+        ],
+        [
+          480.632,
+          363.54
+        ],
+        [
+          465.986,
+          361.807
+        ],
+        [
+          439.602,
+          357.505
+        ]
+      ]
+    },
+    {
+      "u": "423279",
+      "v": "21507762",
+      "highway": "residential",
+      "name": "Honeysuckle Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 94.86,
+      "points": [
+        [
+          109.606,
+          391.675
+        ],
+        [
+          204.102,
+          402.71
+        ]
+      ]
+    },
+    {
+      "u": "423279",
+      "v": "388883",
+      "highway": "residential",
+      "name": "Violet Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 184.4,
+      "points": [
+        [
+          96.671,
+          524.233
+        ],
+        [
+          127.45,
+          515.847
+        ],
+        [
+          140.274,
+          511.488
+        ],
+        [
+          150.462,
+          506.792
+        ],
+        [
+          186.933,
+          485.215
+        ],
+        [
+          190.826,
+          481.395
+        ],
+        [
+          193.009,
+          477.671
+        ],
+        [
+          194.781,
+          472.147
+        ],
+        [
+          203.212,
+          409.065
+        ],
+        [
+          204.102,
+          402.71
+        ]
+      ]
+    },
+    {
+      "u": "423279",
+      "v": "423277",
+      "highway": "residential",
+      "name": "Honeysuckle Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 71.77,
+      "points": [
+        [
+          275.568,
+          411.298
+        ],
+        [
+          266.692,
+          410.236
+        ],
+        [
+          204.102,
+          402.71
+        ]
+      ]
+    },
+    {
+      "u": "21420717",
+      "v": "658325",
+      "highway": "residential",
+      "name": "Mayfield Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 368.63,
+      "points": [
+        [
+          559.661,
+          77.704
+        ],
+        [
+          554.039,
+          79.907
+        ],
+        [
+          443.158,
+          123.364
+        ],
+        [
+          219.492,
+          211.49
+        ],
+        [
+          215.755,
+          212.966
+        ]
+      ]
+    },
+    {
+      "u": "21420717",
+      "v": "413158",
+      "highway": "residential",
+      "name": "Broadlands Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 435.72,
+      "points": [
+        [
+          521.69,
+          -17.996
+        ],
+        [
+          242.317,
+          91.396
+        ],
+        [
+          229.628,
+          98.54
+        ],
+        [
+          220.058,
+          107.698
+        ],
+        [
+          212.797,
+          118.988
+        ],
+        [
+          210.289,
+          125.363
+        ],
+        [
+          208.074,
+          134.76
+        ],
+        [
+          207.201,
+          148.057
+        ],
+        [
+          208.495,
+          160.967
+        ],
+        [
+          211.14,
+          179.892
+        ],
+        [
+          215.755,
+          212.966
+        ]
+      ]
+    },
+    {
+      "u": "247787",
+      "v": "1835505331",
+      "highway": "residential",
+      "name": "Hilldown Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 181.93,
+      "points": [
+        [
+          2.452,
+          -320.528
+        ],
+        [
+          4.88,
+          -346.173
+        ],
+        [
+          7.253,
+          -373.866
+        ],
+        [
+          8.931,
+          -377.011
+        ],
+        [
+          22.834,
+          -388.546
+        ],
+        [
+          39.501,
+          -402.067
+        ],
+        [
+          42.163,
+          -402.287
+        ],
+        [
+          46.28,
+          -400.218
+        ],
+        [
+          59.775,
+          -382.97
+        ],
+        [
+          63.971,
+          -374.869
+        ],
+        [
+          68.114,
+          -357.847
+        ],
+        [
+          69.734,
+          -355.365
+        ],
+        [
+          72.715,
+          -353.787
+        ],
+        [
+          91.11,
+          -348.181
+        ],
+        [
+          95.049,
+          -346.983
+        ]
+      ]
+    },
+    {
+      "u": "247787",
+      "v": "19035800",
+      "highway": "residential",
+      "name": "University Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 3,
+      "lanes_forward": 2,
+      "lanes_backward": 1,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 558.44,
+      "points": [
+        [
+          5.903,
+          191.791
+        ],
+        [
+          7.678,
+          180.638
+        ],
+        [
+          9.934,
+          163.511
+        ],
+        [
+          11.707,
+          150.189
+        ],
+        [
+          12.463,
+          144.476
+        ],
+        [
+          12.752,
+          141.879
+        ],
+        [
+          13.067,
+          139.016
+        ],
+        [
+          13.548,
+          134.677
+        ],
+        [
+          15.94,
+          110.989
+        ],
+        [
+          19.662,
+          84.293
+        ],
+        [
+          25.857,
+          43.133
+        ],
+        [
+          27.177,
+          30.591
+        ],
+        [
+          27.161,
+          24.55
+        ],
+        [
+          26.198,
+          17.453
+        ],
+        [
+          25.686,
+          14.817
+        ],
+        [
+          25.003,
+          11.954
+        ],
+        [
+          22.216,
+          0.124
+        ],
+        [
+          14.457,
+          -30.348
+        ],
+        [
+          10.708,
+          -45.103
+        ],
+        [
+          7.976,
+          -60.415
+        ],
+        [
+          6.806,
+          -70.608
+        ],
+        [
+          6.445,
+          -81.496
+        ],
+        [
+          7.368,
+          -93.234
+        ],
+        [
+          7.701,
+          -95.953
+        ],
+        [
+          8.45,
+          -99.352
+        ],
+        [
+          11.816,
+          -109.991
+        ],
+        [
+          18.178,
+          -128.442
+        ],
+        [
+          20.197,
+          -134.295
+        ],
+        [
+          26.21,
+          -149.316
+        ],
+        [
+          33.089,
+          -163.383
+        ],
+        [
+          38.916,
+          -175.316
+        ],
+        [
+          57.783,
+          -209.269
+        ],
+        [
+          62.966,
+          -220.648
+        ],
+        [
+          66.527,
+          -234.755
+        ],
+        [
+          70.804,
+          -251.671
+        ],
+        [
+          74.303,
+          -265.512
+        ],
+        [
+          84.449,
+          -305.674
+        ],
+        [
+          90.126,
+          -328.156
+        ],
+        [
+          95.049,
+          -346.983
+        ]
+      ]
+    },
+    {
+      "u": "247787",
+      "v": "1088473115",
+      "highway": "residential",
+      "name": "University Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 14.0,
+      "points": [
+        [
+          104.258,
+          -357.328
+        ],
+        [
+          100.752,
+          -354.512
+        ],
+        [
+          97.228,
+          -350.84
+        ],
+        [
+          95.049,
+          -346.983
+        ]
+      ]
+    },
+    {
+      "u": "19035800",
+      "v": "259591688",
+      "highway": "unclassified",
+      "name": "Salisbury Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 209.34,
+      "points": [
+        [
+          -202.336,
+          165.208
+        ],
+        [
+          -190.798,
+          166.371
+        ],
+        [
+          -182.256,
+          167.235
+        ],
+        [
+          -150.749,
+          171.39
+        ],
+        [
+          -131.474,
+          173.933
+        ],
+        [
+          -122.419,
+          175.131
+        ],
+        [
+          -107.804,
+          177.05
+        ],
+        [
+          -70.127,
+          181.873
+        ],
+        [
+          -64.324,
+          182.633
+        ],
+        [
+          -59.382,
+          183.264
+        ],
+        [
+          -55.736,
+          183.721
+        ],
+        [
+          -33.865,
+          186.799
+        ],
+        [
+          -32.64,
+          187.037
+        ],
+        [
+          -6.743,
+          190.17
+        ],
+        [
+          -0.42,
+          190.986
+        ],
+        [
+          5.903,
+          191.791
+        ]
+      ]
+    },
+    {
+      "u": "19035800",
+      "v": "9219869284",
+      "highway": "unclassified",
+      "name": "University Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 3,
+      "lanes_forward": 2,
+      "lanes_backward": 2,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 85.52,
+      "points": [
+        [
+          -4.602,
+          276.688
+        ],
+        [
+          -4.271,
+          273.403
+        ],
+        [
+          -3.913,
+          270.54
+        ],
+        [
+          -3.461,
+          266.857
+        ],
+        [
+          -2.543,
+          258.9
+        ],
+        [
+          -1.171,
+          247.85
+        ],
+        [
+          0.762,
+          232.34
+        ],
+        [
+          1.955,
+          222.721
+        ],
+        [
+          3.311,
+          212.082
+        ],
+        [
+          5.903,
+          191.791
+        ]
+      ]
+    },
+    {
+      "u": "1088473115",
+      "v": "254666",
+      "highway": "residential",
+      "name": "Church Lane",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 333.34,
+      "points": [
+        [
+          129.337,
+          -683.502
+        ],
+        [
+          133.476,
+          -675.035
+        ],
+        [
+          134.739,
+          -670.035
+        ],
+        [
+          135.486,
+          -647.179
+        ],
+        [
+          136.047,
+          -596.728
+        ],
+        [
+          134.772,
+          -583.34
+        ],
+        [
+          131.546,
+          -570.795
+        ],
+        [
+          119.854,
+          -541.669
+        ],
+        [
+          117.553,
+          -528.314
+        ],
+        [
+          116.353,
+          -513.233
+        ],
+        [
+          116.07,
+          -500.879
+        ],
+        [
+          117.847,
+          -450.713
+        ],
+        [
+          117.883,
+          -438.776
+        ],
+        [
+          116.71,
+          -427.198
+        ],
+        [
+          113.803,
+          -415.102
+        ],
+        [
+          108.174,
+          -397.726
+        ],
+        [
+          100.27,
+          -373.39
+        ],
+        [
+          100.585,
+          -369.434
+        ],
+        [
+          101.93,
+          -363.397
+        ],
+        [
+          103.129,
+          -360.034
+        ],
+        [
+          104.258,
+          -357.328
+        ]
+      ]
+    },
+    {
+      "u": "1088473115",
+      "v": "21689072",
+      "highway": "residential",
+      "name": "Welbeck Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 50.2,
+      "points": [
+        [
+          149.8,
+          -378.731
+        ],
+        [
+          119.905,
+          -364.686
+        ],
+        [
+          104.258,
+          -357.328
+        ]
+      ]
+    },
+    {
+      "u": "247796",
+      "v": "9219869284",
+      "highway": "unclassified",
+      "name": "University Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 3,
+      "lanes_forward": 2,
+      "lanes_backward": 1,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 10.21,
+      "points": [
+        [
+          -4.602,
+          276.688
+        ],
+        [
+          -5.632,
+          286.845
+        ]
+      ]
+    },
+    {
+      "u": "247796",
+      "v": "331353",
+      "highway": "primary",
+      "name": "Burgess Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 3,
+      "lanes_forward": 2,
+      "lanes_backward": 2,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 204.91,
+      "points": [
+        [
+          -209.454,
+          260.993
+        ],
+        [
+          -201.4,
+          262.636
+        ],
+        [
+          -195.432,
+          263.611
+        ],
+        [
+          -189.603,
+          264.516
+        ],
+        [
+          -162.822,
+          267.712
+        ],
+        [
+          -152.699,
+          268.977
+        ],
+        [
+          -129.952,
+          271.829
+        ],
+        [
+          -115.329,
+          273.66
+        ],
+        [
+          -42.479,
+          282.707
+        ],
+        [
+          -39.13,
+          283.191
+        ],
+        [
+          -31.588,
+          284.189
+        ],
+        [
+          -13.178,
+          286.08
+        ],
+        [
+          -5.632,
+          286.845
+        ]
+      ]
+    },
+    {
+      "u": "331353",
+      "v": "1841715932",
+      "highway": "residential",
+      "name": "Glen Eyre Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 79.26,
+      "points": [
+        [
+          -234.144,
+          336.316
+        ],
+        [
+          -224.387,
+          307.125
+        ],
+        [
+          -220.018,
+          294.66
+        ],
+        [
+          -214.723,
+          279.657
+        ],
+        [
+          -213.418,
+          275.524
+        ],
+        [
+          -211.151,
+          267.608
+        ],
+        [
+          -209.454,
+          260.993
+        ]
+      ]
+    },
+    {
+      "u": "331353",
+      "v": "14744408",
+      "highway": "primary",
+      "name": "Burgess Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 150.32,
+      "points": [
+        [
+          -346.025,
+          197.558
+        ],
+        [
+          -305.149,
+          215.643
+        ],
+        [
+          -282.022,
+          226.256
+        ],
+        [
+          -261.515,
+          236.502
+        ],
+        [
+          -247.752,
+          243.62
+        ],
+        [
+          -235.871,
+          249.406
+        ],
+        [
+          -226.175,
+          254.122
+        ],
+        [
+          -222.673,
+          256.011
+        ],
+        [
+          -219.855,
+          257.318
+        ],
+        [
+          -214.685,
+          259.433
+        ],
+        [
+          -209.454,
+          260.993
+        ]
+      ]
+    },
+    {
+      "u": "247806",
+      "v": "247807",
+      "highway": "residential",
+      "name": "Shaftesbury Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 88.82,
+      "points": [
+        [
+          415.427,
+          -483.1
+        ],
+        [
+          415.894,
+          -487.74
+        ],
+        [
+          424.343,
+          -571.491
+        ]
+      ]
+    },
+    {
+      "u": "247806",
+      "v": "2073407",
+      "highway": "residential",
+      "name": "Holyrood Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 146.93,
+      "points": [
+        [
+          280.128,
+          -541.317
+        ],
+        [
+          284.768,
+          -542.284
+        ],
+        [
+          419.667,
+          -570.514
+        ],
+        [
+          424.343,
+          -571.491
+        ]
+      ]
+    },
+    {
+      "u": "247807",
+      "v": "19035791",
+      "highway": "residential",
+      "name": "Upper Shaftesbury Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 114.41,
+      "points": [
+        [
+          437.04,
+          -371.071
+        ],
+        [
+          436.039,
+          -390.305
+        ],
+        [
+          432.42,
+          -417.105
+        ],
+        [
+          416.678,
+          -478.245
+        ],
+        [
+          415.427,
+          -483.1
+        ]
+      ]
+    },
+    {
+      "u": "247807",
+      "v": "2073423",
+      "highway": "residential",
+      "name": "Welbeck Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 120.18,
+      "points": [
+        [
+          300.214,
+          -447.799
+        ],
+        [
+          357.788,
+          -465.445
+        ],
+        [
+          362.019,
+          -466.655
+        ],
+        [
+          388.609,
+          -474.841
+        ],
+        [
+          415.427,
+          -483.1
+        ]
+      ]
+    },
+    {
+      "u": "247807",
+      "v": "387820",
+      "highway": "residential",
+      "name": "Welbeck Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 145.92,
+      "points": [
+        [
+          558.645,
+          -512.703
+        ],
+        [
+          444.418,
+          -491.101
+        ],
+        [
+          415.427,
+          -483.1
+        ]
+      ]
+    },
+    {
+      "u": "2073407",
+      "v": "2073423",
+      "highway": "residential",
+      "name": "Highfield Crescent",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 95.62,
+      "points": [
+        [
+          300.214,
+          -447.799
+        ],
+        [
+          299.518,
+          -451.041
+        ],
+        [
+          280.128,
+          -541.317
+        ]
+      ]
+    },
+    {
+      "u": "19035791",
+      "v": "518813",
+      "highway": "residential",
+      "name": "Upper Shaftesbury Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 164.05,
+      "points": [
+        [
+          485.029,
+          -214.334
+        ],
+        [
+          438.54,
+          -358.623
+        ],
+        [
+          437.04,
+          -371.071
+        ]
+      ]
+    },
+    {
+      "u": "19035791",
+      "v": "2073213",
+      "highway": "residential",
+      "name": "Blenheim Gardens",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 91.1,
+      "points": [
+        [
+          351.391,
+          -339.354
+        ],
+        [
+          431.427,
+          -368.991
+        ],
+        [
+          437.04,
+          -371.071
+        ]
+      ]
+    },
+    {
+      "u": "2073423",
+      "v": "21689072",
+      "highway": "residential",
+      "name": "Welbeck Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 165.3,
+      "points": [
+        [
+          149.8,
+          -378.731
+        ],
+        [
+          155.655,
+          -381.608
+        ],
+        [
+          237.282,
+          -421.704
+        ],
+        [
+          253.02,
+          -429.348
+        ],
+        [
+          270.232,
+          -437.217
+        ],
+        [
+          276.157,
+          -439.713
+        ],
+        [
+          300.214,
+          -447.799
+        ]
+      ]
+    },
+    {
+      "u": "329590",
+      "v": "518813",
+      "highway": "residential",
+      "name": "Upper Shaftesbury Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 73.69,
+      "points": [
+        [
+          485.029,
+          -214.334
+        ],
+        [
+          505.912,
+          -148.554
+        ],
+        [
+          507.34,
+          -144.062
+        ]
+      ]
+    },
+    {
+      "u": "329590",
+      "v": "19035789",
+      "highway": "residential",
+      "name": "Granby Grove",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 331.33,
+      "points": [
+        [
+          237.688,
+          -118.849
+        ],
+        [
+          242.978,
+          -105.785
+        ],
+        [
+          263.689,
+          -56.207
+        ],
+        [
+          265.83,
+          -51.199
+        ],
+        [
+          303.708,
+          -65.536
+        ],
+        [
+          384.919,
+          -97.062
+        ],
+        [
+          479.417,
+          -133.736
+        ],
+        [
+          507.34,
+          -144.062
+        ]
+      ]
+    },
+    {
+      "u": "518813",
+      "v": "387830",
+      "highway": "residential",
+      "name": "Kitchener Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 394.87,
+      "points": [
+        [
+          852.307,
+          -358.123
+        ],
+        [
+          846.481,
+          -355.67
+        ],
+        [
+          812.38,
+          -341.287
+        ],
+        [
+          805.029,
+          -338.188
+        ],
+        [
+          795.671,
+          -334.243
+        ],
+        [
+          788.182,
+          -331.904
+        ],
+        [
+          662.732,
+          -298.115
+        ],
+        [
+          650.543,
+          -293.653
+        ],
+        [
+          632.657,
+          -284.911
+        ],
+        [
+          538.607,
+          -237.705
+        ],
+        [
+          509.297,
+          -223.728
+        ],
+        [
+          490.34,
+          -216.098
+        ],
+        [
+          485.029,
+          -214.334
+        ]
+      ]
+    },
+    {
+      "u": "518813",
+      "v": "2073253",
+      "highway": "residential",
+      "name": "Ripstone Gardens",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 89.09,
+      "points": [
+        [
+          401.474,
+          -182.772
+        ],
+        [
+          479.309,
+          -212.179
+        ],
+        [
+          485.029,
+          -214.334
+        ]
+      ]
+    },
+    {
+      "u": "19035789",
+      "v": "2073310",
+      "highway": "residential",
+      "name": "Hartley Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 167.51,
+      "points": [
+        [
+          193.947,
+          -278.594
+        ],
+        [
+          197.199,
+          -270.681
+        ],
+        [
+          200.535,
+          -251.507
+        ],
+        [
+          200.037,
+          -223.795
+        ],
+        [
+          202.899,
+          -206.045
+        ],
+        [
+          212.015,
+          -183.408
+        ],
+        [
+          233.816,
+          -128.59
+        ],
+        [
+          237.688,
+          -118.849
+        ]
+      ]
+    },
+    {
+      "u": "19035789",
+      "v": "2073232",
+      "highway": "residential",
+      "name": "Ripstone Gardens",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 87.13,
+      "points": [
+        [
+          319.039,
+          -150.651
+        ],
+        [
+          242.105,
+          -120.577
+        ],
+        [
+          237.688,
+          -118.849
+        ]
+      ]
+    },
+    {
+      "u": "1841715932",
+      "v": "1841716029",
+      "highway": "residential",
+      "name": "Elmsleigh Gardens",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 334.89,
+      "points": [
+        [
+          -288.752,
+          505.56
+        ],
+        [
+          -293.999,
+          502.454
+        ],
+        [
+          -295.782,
+          501.392
+        ],
+        [
+          -312.763,
+          491.312
+        ],
+        [
+          -336.552,
+          475.9
+        ],
+        [
+          -362.439,
+          459.376
+        ],
+        [
+          -375.76,
+          450.988
+        ],
+        [
+          -387.359,
+          441.682
+        ],
+        [
+          -389.437,
+          437.977
+        ],
+        [
+          -389.251,
+          431.651
+        ],
+        [
+          -386.283,
+          425.407
+        ],
+        [
+          -381.371,
+          419.317
+        ],
+        [
+          -370.289,
+          406.453
+        ],
+        [
+          -350.212,
+          381.991
+        ],
+        [
+          -305.022,
+          330.051
+        ],
+        [
+          -299.802,
+          325.302
+        ],
+        [
+          -293.461,
+          322.703
+        ],
+        [
+          -285.997,
+          322.387
+        ],
+        [
+          -278.529,
+          323.539
+        ],
+        [
+          -263.625,
+          327.655
+        ],
+        [
+          -249.188,
+          331.551
+        ],
+        [
+          -240.816,
+          334.135
+        ],
+        [
+          -238.903,
+          334.722
+        ],
+        [
+          -234.144,
+          336.316
+        ]
+      ]
+    },
+    {
+      "u": "1841715932",
+      "v": "21507758",
+      "highway": "residential",
+      "name": "Glen Eyre Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 92.24,
+      "points": [
+        [
+          -262.791,
+          424.035
+        ],
+        [
+          -243.454,
+          365.027
+        ],
+        [
+          -242.188,
+          361.105
+        ],
+        [
+          -235.432,
+          339.992
+        ],
+        [
+          -234.144,
+          336.316
+        ]
+      ]
+    },
+    {
+      "u": "14744408",
+      "v": "29134131",
+      "highway": "residential",
+      "name": "Bassett Crescent East",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 168.87,
+      "points": [
+        [
+          -465.485,
+          315.049
+        ],
+        [
+          -451.213,
+          305.825
+        ],
+        [
+          -437.272,
+          296.303
+        ],
+        [
+          -420.768,
+          283.634
+        ],
+        [
+          -405.577,
+          270.291
+        ],
+        [
+          -368.994,
+          229.889
+        ],
+        [
+          -360.768,
+          219.432
+        ],
+        [
+          -356.128,
+          213.536
+        ],
+        [
+          -349.193,
+          203.263
+        ],
+        [
+          -347.986,
+          201.086
+        ],
+        [
+          -346.025,
+          197.558
+        ]
+      ]
+    },
+    {
+      "u": "14744408",
+      "v": "505479730",
+      "highway": "primary",
+      "name": "Burgess Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 118.74,
+      "points": [
+        [
+          -455.017,
+          149.709
+        ],
+        [
+          -426.858,
+          162.077
+        ],
+        [
+          -385.637,
+          180.78
+        ],
+        [
+          -346.025,
+          197.558
+        ]
+      ]
+    },
+    {
+      "u": "388880",
+      "v": "21507762",
+      "highway": "residential",
+      "name": "Honeysuckle Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 72.73,
+      "points": [
+        [
+          109.606,
+          391.675
+        ],
+        [
+          37.213,
+          382.736
+        ]
+      ]
+    },
+    {
+      "u": "388880",
+      "v": "388882",
+      "highway": "residential",
+      "name": "Iris Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 164.7,
+      "points": [
+        [
+          19.37,
+          546.492
+        ],
+        [
+          19.742,
+          542.295
+        ],
+        [
+          21.78,
+          519.389
+        ],
+        [
+          25.329,
+          492.222
+        ],
+        [
+          31.969,
+          436.421
+        ],
+        [
+          36.598,
+          389.053
+        ],
+        [
+          37.213,
+          382.736
+        ]
+      ]
+    },
+    {
+      "u": "388880",
+      "v": "388948",
+      "highway": "residential",
+      "name": "Honeysuckle Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 73.24,
+      "points": [
+        [
+          -35.619,
+          373.254
+        ],
+        [
+          23.277,
+          380.709
+        ],
+        [
+          37.213,
+          382.736
+        ]
+      ]
+    },
+    {
+      "u": "21507762",
+      "v": "388883",
+      "highway": "residential",
+      "name": "Begonia Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 133.28,
+      "points": [
+        [
+          96.671,
+          524.233
+        ],
+        [
+          96.135,
+          520.105
+        ],
+        [
+          98.225,
+          492.528
+        ],
+        [
+          101.699,
+          460.81
+        ],
+        [
+          103.632,
+          442.708
+        ],
+        [
+          105.899,
+          425.736
+        ],
+        [
+          109.036,
+          396.903
+        ],
+        [
+          109.606,
+          391.675
+        ]
+      ]
+    },
+    {
+      "u": "388882",
+      "v": "388883",
+      "highway": "residential",
+      "name": "Violet Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 80.23,
+      "points": [
+        [
+          96.671,
+          524.233
+        ],
+        [
+          19.37,
+          546.492
+        ]
+      ]
+    },
+    {
+      "u": "388882",
+      "v": "388947",
+      "highway": "residential",
+      "name": "Violet Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 75.9,
+      "points": [
+        [
+          -53.534,
+          568.258
+        ],
+        [
+          -46.038,
+          566.151
+        ],
+        [
+          -34.546,
+          562.919
+        ],
+        [
+          -7.143,
+          555.227
+        ],
+        [
+          7.605,
+          550.319
+        ],
+        [
+          14.177,
+          548.048
+        ],
+        [
+          19.37,
+          546.492
+        ]
+      ]
+    },
+    {
+      "u": "388948",
+      "v": "388950",
+      "highway": "residential",
+      "name": "Honeysuckle Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 15.86,
+      "points": [
+        [
+          -51.439,
+          371.565
+        ],
+        [
+          -35.619,
+          373.254
+        ]
+      ]
+    },
+    {
+      "u": "388948",
+      "v": "388947",
+      "highway": "residential",
+      "name": "Pansy Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 196.14,
+      "points": [
+        [
+          -53.534,
+          568.258
+        ],
+        [
+          -55.163,
+          560.402
+        ],
+        [
+          -36.32,
+          379.992
+        ],
+        [
+          -35.619,
+          373.254
+        ]
+      ]
+    },
+    {
+      "u": "388947",
+      "v": "20954601",
+      "highway": "residential",
+      "name": "Violet Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 102.63,
+      "points": [
+        [
+          -134.458,
+          624.07
+        ],
+        [
+          -128.061,
+          622.084
+        ],
+        [
+          -117.573,
+          619.108
+        ],
+        [
+          -100.966,
+          614.34
+        ],
+        [
+          -91.332,
+          611.212
+        ],
+        [
+          -86.203,
+          608.053
+        ],
+        [
+          -82.52,
+          604.15
+        ],
+        [
+          -74.475,
+          592.967
+        ],
+        [
+          -68.396,
+          584.611
+        ],
+        [
+          -60.453,
+          573.581
+        ],
+        [
+          -53.534,
+          568.258
+        ]
+      ]
+    },
+    {
+      "u": "20954601",
+      "v": "20954600",
+      "highway": "residential",
+      "name": "Primrose Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 260.61,
+      "points": [
+        [
+          -109.247,
+          364.858
+        ],
+        [
+          -109.844,
+          370.652
+        ],
+        [
+          -135.519,
+          618.863
+        ],
+        [
+          -134.458,
+          624.07
+        ]
+      ]
+    },
+    {
+      "u": "388950",
+      "v": "20954600",
+      "highway": "residential",
+      "name": "Honeysuckle Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 58.03,
+      "points": [
+        [
+          -109.247,
+          364.858
+        ],
+        [
+          -51.439,
+          371.565
+        ]
+      ]
+    },
+    {
+      "u": "388950",
+      "v": "179713783",
+      "highway": "residential",
+      "name": "Dahlia Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 77.52,
+      "points": [
+        [
+          -40.794,
+          294.758
+        ],
+        [
+          -44.87,
+          324.161
+        ],
+        [
+          -50.814,
+          367.05
+        ],
+        [
+          -51.439,
+          371.565
+        ]
+      ]
+    },
+    {
+      "u": "20954600",
+      "v": "29002846",
+      "highway": "residential",
+      "name": "Honeysuckle Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 52.98,
+      "points": [
+        [
+          -162.045,
+          358.861
+        ],
+        [
+          -109.247,
+          364.858
+        ]
+      ]
+    },
+    {
+      "u": "413158",
+      "v": "658325",
+      "highway": "residential",
+      "name": "Woodcote Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 102.89,
+      "points": [
+        [
+          559.661,
+          77.704
+        ],
+        [
+          540.999,
+          30.673
+        ],
+        [
+          523.529,
+          -13.361
+        ],
+        [
+          521.69,
+          -17.996
+        ]
+      ]
+    },
+    {
+      "u": "423275",
+      "v": "1115039082",
+      "highway": "residential",
+      "name": "Daisy Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 98.14,
+      "points": [
+        [
+          526.555,
+          518.553
+        ],
+        [
+          520.208,
+          512.729
+        ],
+        [
+          489.696,
+          489.869
+        ],
+        [
+          486.898,
+          485.08
+        ],
+        [
+          484.985,
+          479.688
+        ],
+        [
+          484.543,
+          473.17
+        ],
+        [
+          486.548,
+          443.177
+        ],
+        [
+          486.866,
+          439.546
+        ]
+      ]
+    },
+    {
+      "u": "423275",
+      "v": "423277",
+      "highway": "residential",
+      "name": "Honeysuckle Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 212.58,
+      "points": [
+        [
+          275.568,
+          411.298
+        ],
+        [
+          287.085,
+          413.039
+        ],
+        [
+          321.939,
+          418.305
+        ],
+        [
+          414.547,
+          430.492
+        ],
+        [
+          438.992,
+          433.451
+        ],
+        [
+          486.866,
+          439.546
+        ]
+      ]
+    },
+    {
+      "u": "423275",
+      "v": "9228546107",
+      "highway": "residential",
+      "name": "Honeysuckle Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 115.82,
+      "points": [
+        [
+          602.938,
+          435.184
+        ],
+        [
+          595.777,
+          435.462
+        ],
+        [
+          486.866,
+          439.546
+        ]
+      ]
+    },
+    {
+      "u": "423277",
+      "v": "21636745",
+      "highway": "residential",
+      "name": "Lilac Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 217.31,
+      "points": [
+        [
+          174.442,
+          589.87
+        ],
+        [
+          255.065,
+          515.144
+        ],
+        [
+          259.766,
+          510.363
+        ],
+        [
+          262.725,
+          505.544
+        ],
+        [
+          264.62,
+          499.856
+        ],
+        [
+          265.685,
+          494.183
+        ],
+        [
+          274.33,
+          421.628
+        ],
+        [
+          274.959,
+          416.335
+        ],
+        [
+          275.568,
+          411.298
+        ]
+      ]
+    },
+    {
+      "u": "423277",
+      "v": "21507763",
+      "highway": "residential",
+      "name": "Lilac Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 65.06,
+      "points": [
+        [
+          284.83,
+          346.888
+        ],
+        [
+          276.826,
+          402.581
+        ],
+        [
+          276.255,
+          406.54
+        ],
+        [
+          275.568,
+          411.298
+        ]
+      ]
+    },
+    {
+      "u": "9228546107",
+      "v": "9165138160",
+      "highway": "residential",
+      "name": "Tulip Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 72.23,
+      "points": [
+        [
+          602.633,
+          362.945
+        ],
+        [
+          602.898,
+          368.202
+        ],
+        [
+          602.955,
+          372.03
+        ],
+        [
+          603.299,
+          396.178
+        ],
+        [
+          603.133,
+          414.374
+        ],
+        [
+          602.981,
+          430.635
+        ],
+        [
+          602.938,
+          435.184
+        ]
+      ]
+    },
+    {
+      "u": "2073253",
+      "v": "2073213",
+      "highway": "residential",
+      "name": "Sherborne Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 164.31,
+      "points": [
+        [
+          351.391,
+          -339.354
+        ],
+        [
+          353.484,
+          -332.8
+        ],
+        [
+          400.473,
+          -185.909
+        ],
+        [
+          401.474,
+          -182.772
+        ]
+      ]
+    },
+    {
+      "u": "2073253",
+      "v": "2073232",
+      "highway": "residential",
+      "name": "Ripstone Gardens",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 88.25,
+      "points": [
+        [
+          319.039,
+          -150.651
+        ],
+        [
+          361.38,
+          -167.149
+        ],
+        [
+          401.474,
+          -182.772
+        ]
+      ]
+    },
+    {
+      "u": "2073213",
+      "v": "2073222",
+      "highway": "residential",
+      "name": "Blenheim Gardens",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 88.51,
+      "points": [
+        [
+          269.059,
+          -306.261
+        ],
+        [
+          351.391,
+          -339.354
+        ]
+      ]
+    },
+    {
+      "u": "2073222",
+      "v": "2073232",
+      "highway": "residential",
+      "name": "Merton Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 163.36,
+      "points": [
+        [
+          319.039,
+          -150.651
+        ],
+        [
+          317.722,
+          -154.751
+        ],
+        [
+          270.778,
+          -300.906
+        ],
+        [
+          269.059,
+          -306.261
+        ]
+      ]
+    },
+    {
+      "u": "2073222",
+      "v": "2073310",
+      "highway": "residential",
+      "name": "Blenheim Gardens",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 79.84,
+      "points": [
+        [
+          193.947,
+          -278.594
+        ],
+        [
+          198.299,
+          -280.202
+        ],
+        [
+          269.059,
+          -306.261
+        ]
+      ]
+    },
+    {
+      "u": "2073310",
+      "v": "21689072",
+      "highway": "residential",
+      "name": "Hartley Avenue",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 109.76,
+      "points": [
+        [
+          149.8,
+          -378.731
+        ],
+        [
+          151.945,
+          -374.591
+        ],
+        [
+          182.42,
+          -315.801
+        ],
+        [
+          193.947,
+          -278.594
+        ]
+      ]
+    },
+    {
+      "u": "29134131",
+      "v": "29134123",
+      "highway": "residential",
+      "name": "Bassett Crescent East",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 71.94,
+      "points": [
+        [
+          -531.485,
+          343.88
+        ],
+        [
+          -513.188,
+          337.345
+        ],
+        [
+          -494.126,
+          329.259
+        ],
+        [
+          -484.666,
+          324.746
+        ],
+        [
+          -465.485,
+          315.049
+        ]
+      ]
+    },
+    {
+      "u": "29134131",
+      "v": "29134130",
+      "highway": "residential",
+      "name": "The Mayflowers",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 57.75,
+      "points": [
+        [
+          -433.413,
+          362.845
+        ],
+        [
+          -435.52,
+          358.862
+        ],
+        [
+          -440.152,
+          349.439
+        ],
+        [
+          -446.76,
+          339.762
+        ],
+        [
+          -455.564,
+          329.226
+        ],
+        [
+          -458.907,
+          325.515
+        ],
+        [
+          -465.485,
+          315.049
+        ]
+      ]
+    },
+    {
+      "u": "505479730",
+      "v": "505479734",
+      "highway": "residential",
+      "name": "The Cloisters",
+      "oneway": false,
+      "travel": null,
+      "lanes": null,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 22.31,
+      "points": [
+        [
+          -462.857,
+          170.609
+        ],
+        [
+          -456.836,
+          154.498
+        ],
+        [
+          -455.017,
+          149.709
+        ]
+      ]
+    },
+    {
+      "u": "505479730",
+      "v": "10879699207",
+      "highway": "primary",
+      "name": "Burgess Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 3,
+      "lanes_forward": 2,
+      "lanes_backward": 1,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 270.46,
+      "points": [
+        [
+          -700.506,
+          35.535
+        ],
+        [
+          -686.468,
+          42.702
+        ],
+        [
+          -682.819,
+          44.283
+        ],
+        [
+          -679.223,
+          46.029
+        ],
+        [
+          -677.211,
+          46.963
+        ],
+        [
+          -661.817,
+          54.137
+        ],
+        [
+          -648.137,
+          59.928
+        ],
+        [
+          -608.741,
+          76.688
+        ],
+        [
+          -598.587,
+          81.035
+        ],
+        [
+          -579.21,
+          89.319
+        ],
+        [
+          -568.873,
+          93.669
+        ],
+        [
+          -562.205,
+          96.717
+        ],
+        [
+          -555.657,
+          99.484
+        ],
+        [
+          -545.654,
+          104.651
+        ],
+        [
+          -537.124,
+          109.352
+        ],
+        [
+          -529.361,
+          114.782
+        ],
+        [
+          -525.383,
+          117.382
+        ],
+        [
+          -519.188,
+          121.209
+        ],
+        [
+          -507.585,
+          127.134
+        ],
+        [
+          -499.972,
+          130.391
+        ],
+        [
+          -476.119,
+          140.619
+        ],
+        [
+          -455.017,
+          149.709
+        ]
+      ]
+    },
+    {
+      "u": "21507739",
+      "v": "21507758",
+      "highway": "residential",
+      "name": "Glen Eyre Way",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 73.19,
+      "points": [
+        [
+          -262.791,
+          424.035
+        ],
+        [
+          -259.681,
+          425.17
+        ],
+        [
+          -257.482,
+          425.874
+        ],
+        [
+          -221.549,
+          437.445
+        ],
+        [
+          -193.667,
+          448.54
+        ]
+      ]
+    },
+    {
+      "u": "21507758",
+      "v": "1841716029",
+      "highway": "residential",
+      "name": "Glen Eyre Road",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 85.52,
+      "points": [
+        [
+          -288.752,
+          505.56
+        ],
+        [
+          -266.246,
+          434.895
+        ],
+        [
+          -262.791,
+          424.035
+        ]
+      ]
+    },
+    {
+      "u": "29134102",
+      "v": "29134126",
+      "highway": "residential",
+      "name": "Bassett Close",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 54.31,
+      "points": [
+        [
+          -510.808,
+          430.699
+        ],
+        [
+          -538.008,
+          477.757
+        ]
+      ]
+    },
+    {
+      "u": "29134126",
+      "v": "3995202046",
+      "highway": "residential",
+      "name": "Bassett Close",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 74.04,
+      "points": [
+        [
+          -584.144,
+          442.284
+        ],
+        [
+          -510.808,
+          430.699
+        ]
+      ]
+    },
+    {
+      "u": "29134126",
+      "v": "29134123",
+      "highway": "residential",
+      "name": "Bassett Close",
+      "oneway": false,
+      "travel": null,
+      "lanes": 2,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 91.22,
+      "points": [
+        [
+          -531.485,
+          343.88
+        ],
+        [
+          -507.602,
+          421.557
+        ],
+        [
+          -507.465,
+          424.007
+        ],
+        [
+          -508.031,
+          426.142
+        ],
+        [
+          -510.808,
+          430.699
+        ]
+      ]
+    },
+    {
+      "u": "29134121",
+      "v": "29134130",
+      "highway": "residential",
+      "name": "The Mayflowers",
+      "oneway": false,
+      "travel": null,
+      "lanes": 1,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 10.28,
+      "points": [
+        [
+          -433.413,
+          362.845
+        ],
+        [
+          -442.264,
+          368.116
+        ]
+      ]
+    },
+    {
+      "u": "29134130",
+      "v": "2177281746",
+      "highway": "residential",
+      "name": "The Mayflowers",
+      "oneway": false,
+      "travel": null,
+      "lanes": 1,
+      "lanes_forward": null,
+      "lanes_backward": null,
+      "turn_lanes": null,
+      "junction": null,
+      "length": 6.03,
+      "points": [
+        [
+          -428.08,
+          360.002
+        ],
+        [
+          -433.413,
+          362.845
+        ]
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "parts": [
+        {
+          "x": -68.11,
+          "y": -18.65,
+          "width": 10.0,
+          "depth": 48.0,
+          "angle": 66.16
+        },
+        {
+          "x": -90.11,
+          "y": -26.42,
+          "width": 22.0,
+          "depth": 14.0,
+          "angle": 66.18
+        },
+        {
+          "x": -44.8,
+          "y": -10.41,
+          "width": 24.0,
+          "depth": 12.0,
+          "angle": 66.1
+        },
+        {
+          "x": -64.89,
+          "y": -1.48,
+          "width": 24.0,
+          "depth": 12.0,
+          "angle": 66.16
+        }
+      ],
+      "x": -68.07,
+      "y": -17.29,
+      "width": 56.77,
+      "depth": 48.77,
+      "angle": 66.16,
+      "wall_angle": 66.16,
+      "height": 3.2,
+      "footprint_area": 1744.2,
+      "fill": 0.63,
+      "name": "Staff Club"
+    },
+    {
+      "parts": [
+        {
+          "x": -233.22,
+          "y": -303.64,
+          "width": 14.0,
+          "depth": 26.0,
+          "angle": 54.8
+        },
+        {
+          "x": -245.94,
+          "y": -321.62,
+          "width": 18.0,
+          "depth": 18.0,
+          "angle": 54.67
+        },
+        {
+          "x": -234.87,
+          "y": -291.06,
+          "width": 6.0,
+          "depth": 14.0,
+          "angle": 54.82
+        }
+      ],
+      "x": -238.06,
+      "y": -311.67,
+      "width": 32.86,
+      "depth": 43.41,
+      "angle": 54.8,
+      "wall_angle": 54.8,
+      "height": 8.0,
+      "footprint_area": 1008.2,
+      "fill": 0.707,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 172.8,
+          "y": -5.85,
+          "width": 12.0,
+          "depth": 68.0,
+          "angle": 66.29
+        },
+        {
+          "x": 181.0,
+          "y": -22.55,
+          "width": 12.0,
+          "depth": 12.0,
+          "angle": 66.75
+        }
+      ],
+      "x": 167.49,
+      "y": -10.03,
+      "width": 74.42,
+      "depth": 24.15,
+      "angle": 66.29,
+      "wall_angle": 66.29,
+      "height": 8.0,
+      "footprint_area": 973.4,
+      "fill": 0.542,
+      "name": "Lanchester"
+    },
+    {
+      "parts": [
+        {
+          "x": -145.52,
+          "y": 218.51,
+          "width": 56.0,
+          "depth": 46.0,
+          "angle": 66.48
+        },
+        {
+          "x": -167.37,
+          "y": 189.92,
+          "width": 10.0,
+          "depth": 44.0,
+          "angle": 66.65
+        }
+      ],
+      "x": -144.36,
+      "y": 212.34,
+      "width": 78.8,
+      "depth": 61.09,
+      "angle": 66.48,
+      "wall_angle": 66.48,
+      "height": 16.0,
+      "footprint_area": 3293.7,
+      "fill": 0.684,
+      "name": "Mountbatten Building 53"
+    },
+    {
+      "parts": [
+        {
+          "x": -215.98,
+          "y": -66.34,
+          "width": 122.0,
+          "depth": 22.0,
+          "angle": 66.6
+        },
+        {
+          "x": -214.85,
+          "y": -10.85,
+          "width": 20.0,
+          "depth": 20.0,
+          "angle": 66.63
+        }
+      ],
+      "x": -227.78,
+      "y": -60.78,
+      "width": 122.83,
+      "depth": 47.98,
+      "angle": 66.6,
+      "wall_angle": 66.6,
+      "height": 8.0,
+      "footprint_area": 3233.6,
+      "fill": 0.549,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -217.75,
+          "y": -71.2,
+          "width": 111.64,
+          "depth": 21.19,
+          "angle": -113.34
+        }
+      ],
+      "x": -217.75,
+      "y": -71.2,
+      "width": 111.64,
+      "depth": 21.19,
+      "angle": -113.34,
+      "wall_angle": 66.51,
+      "height": 8.0,
+      "footprint_area": 2346.3,
+      "fill": 0.992,
+      "name": "Physics and Astronomy"
+    },
+    {
+      "parts": [
+        {
+          "x": 78.46,
+          "y": 117.86,
+          "width": 30.0,
+          "depth": 62.0,
+          "angle": 26.19
+        },
+        {
+          "x": 65.85,
+          "y": 151.76,
+          "width": 24.0,
+          "depth": 10.0,
+          "angle": 26.06
+        },
+        {
+          "x": 99.73,
+          "y": 88.18,
+          "width": 20.0,
+          "depth": 10.0,
+          "angle": 26.06
+        },
+        {
+          "x": 67.51,
+          "y": 99.61,
+          "width": 6.0,
+          "depth": 32.0,
+          "angle": 26.64
+        }
+      ],
+      "x": 76.99,
+      "y": 115.87,
+      "width": 95.72,
+      "depth": 37.94,
+      "angle": 26.19,
+      "wall_angle": 26.19,
+      "height": 8.0,
+      "footprint_area": 2790.1,
+      "fill": 0.768,
+      "name": "Life Sciences"
+    },
+    {
+      "parts": [
+        {
+          "x": -183.58,
+          "y": -96.31,
+          "width": 64.0,
+          "depth": 12.0,
+          "angle": 66.24
+        },
+        {
+          "x": -152.64,
+          "y": -115.38,
+          "width": 54.0,
+          "depth": 12.0,
+          "angle": 66.24
+        },
+        {
+          "x": -161.15,
+          "y": -87.58,
+          "width": 22.0,
+          "depth": 22.0,
+          "angle": 66.3
+        },
+        {
+          "x": -176.21,
+          "y": -126.84,
+          "width": 14.0,
+          "depth": 18.0,
+          "angle": 66.3
+        }
+      ],
+      "x": -168.39,
+      "y": -102.55,
+      "width": 64.8,
+      "depth": 51.17,
+      "angle": 66.24,
+      "wall_angle": 66.24,
+      "height": 8.0,
+      "footprint_area": 2294.3,
+      "fill": 0.692,
+      "name": "Shackleton"
+    },
+    {
+      "parts": [
+        {
+          "x": -93.06,
+          "y": 209.4,
+          "width": 25.72,
+          "depth": 49.84,
+          "angle": 7.17
+        }
+      ],
+      "x": -93.06,
+      "y": 209.4,
+      "width": 25.72,
+      "depth": 49.84,
+      "angle": 7.17,
+      "wall_angle": 6.73,
+      "height": 12.8,
+      "footprint_area": 1138.4,
+      "fill": 0.888,
+      "name": "Zepler"
+    },
+    {
+      "parts": [
+        {
+          "x": -52.17,
+          "y": 59.37,
+          "width": 37.18,
+          "depth": 57.27,
+          "angle": -113.18
+        }
+      ],
+      "x": -52.17,
+      "y": 59.37,
+      "width": 37.18,
+      "depth": 57.27,
+      "angle": -113.18,
+      "wall_angle": 66.93,
+      "height": 8.0,
+      "footprint_area": 1878.1,
+      "fill": 0.882,
+      "name": "Nuffield Theatre"
+    },
+    {
+      "parts": [
+        {
+          "x": -9.78,
+          "y": 140.81,
+          "width": 81.46,
+          "depth": 16.11,
+          "angle": 98.3
+        }
+      ],
+      "x": -9.78,
+      "y": 140.81,
+      "width": 81.46,
+      "depth": 16.11,
+      "angle": 98.3,
+      "wall_angle": 8.3,
+      "height": 12.8,
+      "footprint_area": 1312.2,
+      "fill": 1.0,
+      "name": "Nightingale Building"
+    },
+    {
+      "parts": [
+        {
+          "x": -86.48,
+          "y": 254.36,
+          "width": 74.0,
+          "depth": 12.0,
+          "angle": 7.28
+        }
+      ],
+      "x": -83.46,
+      "y": 255.55,
+      "width": 104.28,
+      "depth": 17.55,
+      "angle": 7.28,
+      "wall_angle": 7.28,
+      "height": 12.8,
+      "footprint_area": 1356.1,
+      "fill": 0.741,
+      "name": "Gower"
+    },
+    {
+      "parts": [
+        {
+          "x": -165.38,
+          "y": 47.41,
+          "width": 22.0,
+          "depth": 26.0,
+          "angle": 66.55
+        },
+        {
+          "x": -149.53,
+          "y": 36.19,
+          "width": 10.0,
+          "depth": 12.0,
+          "angle": 66.61
+        },
+        {
+          "x": -163.32,
+          "y": 31.3,
+          "width": 6.0,
+          "depth": 20.0,
+          "angle": 66.83
+        }
+      ],
+      "x": -162.41,
+      "y": 44.68,
+      "width": 32.18,
+      "depth": 49.96,
+      "angle": 66.55,
+      "wall_angle": 66.55,
+      "height": 3.2,
+      "footprint_area": 965.1,
+      "fill": 0.6,
+      "name": "Turner Sims Concert Hall"
+    },
+    {
+      "parts": [
+        {
+          "x": -149.1,
+          "y": -164.62,
+          "width": 21.29,
+          "depth": 10.89,
+          "angle": 155.39
+        }
+      ],
+      "x": -149.1,
+      "y": -164.62,
+      "width": 21.29,
+      "depth": 10.89,
+      "angle": 155.39,
+      "wall_angle": 65.36,
+      "height": 3.2,
+      "footprint_area": 231.6,
+      "fill": 0.999,
+      "name": "Psychology"
+    },
+    {
+      "parts": [
+        {
+          "x": -166.8,
+          "y": 89.79,
+          "width": 22.29,
+          "depth": 30.87,
+          "angle": -25.07
+        }
+      ],
+      "x": -166.8,
+      "y": 89.79,
+      "width": 22.29,
+      "depth": 30.87,
+      "angle": -25.07,
+      "wall_angle": 65.1,
+      "height": 28.8,
+      "footprint_area": 679.2,
+      "fill": 0.987,
+      "name": "Mathematics"
+    },
+    {
+      "parts": [
+        {
+          "x": -210.23,
+          "y": 25.53,
+          "width": 18.98,
+          "depth": 19.25,
+          "angle": 67.37
+        }
+      ],
+      "x": -210.23,
+      "y": 25.53,
+      "width": 18.98,
+      "depth": 19.25,
+      "angle": 67.37,
+      "wall_angle": 67.41,
+      "height": 8.0,
+      "footprint_area": 364.8,
+      "fill": 0.998,
+      "name": "University Health Service"
+    },
+    {
+      "parts": [
+        {
+          "x": -114.92,
+          "y": -439.26,
+          "width": 17.37,
+          "depth": 32.6,
+          "angle": 57.46
+        }
+      ],
+      "x": -114.92,
+      "y": -439.26,
+      "width": 17.37,
+      "depth": 32.6,
+      "angle": 57.46,
+      "wall_angle": 57.68,
+      "height": 8.0,
+      "footprint_area": 556.4,
+      "fill": 0.983,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -167.99,
+          "y": -498.49,
+          "width": 16.0,
+          "depth": 18.0,
+          "angle": 56.16
+        },
+        {
+          "x": -180.79,
+          "y": -503.17,
+          "width": 6.0,
+          "depth": 10.0,
+          "angle": 55.79
+        },
+        {
+          "x": -159.59,
+          "y": -491.32,
+          "width": 4.0,
+          "depth": 12.0,
+          "angle": 56.21
+        }
+      ],
+      "x": -170.55,
+      "y": -498.37,
+      "width": 28.06,
+      "depth": 25.43,
+      "angle": 56.16,
+      "wall_angle": 56.16,
+      "height": 8.0,
+      "footprint_area": 482.8,
+      "fill": 0.677,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -114.55,
+          "y": -510.63,
+          "width": 27.72,
+          "depth": 9.96,
+          "angle": 56.84
+        }
+      ],
+      "x": -114.55,
+      "y": -510.63,
+      "width": 27.72,
+      "depth": 9.96,
+      "angle": 56.84,
+      "wall_angle": 56.87,
+      "height": 9.6,
+      "footprint_area": 268.5,
+      "fill": 0.972,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -252.43,
+          "y": -461.45,
+          "width": 27.71,
+          "depth": 9.62,
+          "angle": 146.4
+        }
+      ],
+      "x": -252.43,
+      "y": -461.45,
+      "width": 27.71,
+      "depth": 9.62,
+      "angle": 146.4,
+      "wall_angle": 56.37,
+      "height": 9.6,
+      "footprint_area": 266.4,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 92.39,
+          "y": -38.38,
+          "width": 44.0,
+          "depth": 56.0,
+          "angle": 66.78
+        },
+        {
+          "x": 54.26,
+          "y": -74.24,
+          "width": 52.0,
+          "depth": 16.0,
+          "angle": 66.69
+        },
+        {
+          "x": 119.82,
+          "y": -14.97,
+          "width": 20.0,
+          "depth": 36.0,
+          "angle": 67.28
+        },
+        {
+          "x": 53.34,
+          "y": -38.1,
+          "width": 54.0,
+          "depth": 16.0,
+          "angle": 66.69
+        }
+      ],
+      "x": 81.54,
+      "y": -49.82,
+      "width": 123.55,
+      "depth": 82.66,
+      "angle": 66.78,
+      "wall_angle": 66.78,
+      "height": 8.0,
+      "footprint_area": 6267.4,
+      "fill": 0.614,
+      "name": "Hartley Library"
+    },
+    {
+      "parts": [
+        {
+          "x": -154.53,
+          "y": 128.4,
+          "width": 50.81,
+          "depth": 40.05,
+          "angle": 156.71
+        }
+      ],
+      "x": -154.53,
+      "y": 128.4,
+      "width": 50.81,
+      "depth": 40.05,
+      "angle": 156.71,
+      "wall_angle": 66.6,
+      "height": 8.0,
+      "footprint_area": 1938.0,
+      "fill": 0.952,
+      "name": "Murray"
+    },
+    {
+      "parts": [
+        {
+          "x": -15.59,
+          "y": -111.87,
+          "width": 36.78,
+          "depth": 12.03,
+          "angle": 156.99
+        }
+      ],
+      "x": -15.59,
+      "y": -111.87,
+      "width": 36.78,
+      "depth": 12.03,
+      "angle": 156.99,
+      "wall_angle": 66.96,
+      "height": 6.4,
+      "footprint_area": 441.1,
+      "fill": 0.997,
+      "name": "Students' Union Retail Centre"
+    },
+    {
+      "parts": [
+        {
+          "x": -65.25,
+          "y": -139.01,
+          "width": 52.0,
+          "depth": 28.0,
+          "angle": 66.82
+        },
+        {
+          "x": -66.96,
+          "y": -173.47,
+          "width": 14.0,
+          "depth": 32.0,
+          "angle": 66.8
+        },
+        {
+          "x": -96.24,
+          "y": -156.21,
+          "width": 36.0,
+          "depth": 14.0,
+          "angle": 66.73
+        },
+        {
+          "x": -82.93,
+          "y": -111.77,
+          "width": 26.0,
+          "depth": 26.0,
+          "angle": 67.04
+        }
+      ],
+      "x": -73.29,
+      "y": -143.98,
+      "width": 70.95,
+      "depth": 76.42,
+      "angle": 66.82,
+      "wall_angle": 66.82,
+      "height": 12.8,
+      "footprint_area": 3938.8,
+      "fill": 0.726,
+      "name": "University of Southampton Students' Union (SUSU)"
+    },
+    {
+      "parts": [
+        {
+          "x": -74.25,
+          "y": 110.12,
+          "width": 24.34,
+          "depth": 23.45,
+          "angle": -23.0
+        }
+      ],
+      "x": -74.25,
+      "y": 110.12,
+      "width": 24.34,
+      "depth": 23.45,
+      "angle": -23.0,
+      "wall_angle": 66.96,
+      "height": 3.2,
+      "footprint_area": 569.7,
+      "fill": 0.998,
+      "name": "The Annex"
+    },
+    {
+      "parts": [
+        {
+          "x": -72.24,
+          "y": -46.84,
+          "width": 34.0,
+          "depth": 30.0,
+          "angle": 66.26
+        },
+        {
+          "x": -97.38,
+          "y": -44.45,
+          "width": 18.0,
+          "depth": 18.0,
+          "angle": 66.19
+        },
+        {
+          "x": -54.84,
+          "y": -81.8,
+          "width": 16.0,
+          "depth": 18.0,
+          "angle": 66.13
+        },
+        {
+          "x": -61.78,
+          "y": -68.19,
+          "width": 26.0,
+          "depth": 6.0,
+          "angle": 66.13
+        }
+      ],
+      "x": -66.5,
+      "y": -56.6,
+      "width": 83.2,
+      "depth": 49.28,
+      "angle": 66.26,
+      "wall_angle": 66.26,
+      "height": 6.4,
+      "footprint_area": 2115.4,
+      "fill": 0.516,
+      "name": "West Building & Staff Social Centre"
+    },
+    {
+      "parts": [
+        {
+          "x": 25.43,
+          "y": 251.22,
+          "width": 31.17,
+          "depth": 19.31,
+          "angle": 65.66
+        }
+      ],
+      "x": 25.43,
+      "y": 251.22,
+      "width": 31.17,
+      "depth": 19.31,
+      "angle": 65.66,
+      "wall_angle": 65.7,
+      "height": 6.4,
+      "footprint_area": 600.4,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 54.58,
+          "y": 247.68,
+          "width": 28.5,
+          "depth": 21.14,
+          "angle": 65.88
+        }
+      ],
+      "x": 54.58,
+      "y": 247.68,
+      "width": 28.5,
+      "depth": 21.14,
+      "angle": 65.88,
+      "wall_angle": 65.9,
+      "height": 6.4,
+      "footprint_area": 601.9,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 40.98,
+          "y": 112.98,
+          "width": 90.85,
+          "depth": 18.75,
+          "angle": 97.19
+        }
+      ],
+      "x": 40.98,
+      "y": 112.98,
+      "width": 90.85,
+      "depth": 18.75,
+      "angle": 97.19,
+      "wall_angle": 7.2,
+      "height": 12.8,
+      "footprint_area": 1698.8,
+      "fill": 0.997,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 314.23,
+          "y": 264.02,
+          "width": 34.87,
+          "depth": 17.22,
+          "angle": -143.36
+        }
+      ],
+      "x": 314.23,
+      "y": 264.02,
+      "width": 34.87,
+      "depth": 17.22,
+      "angle": -143.36,
+      "wall_angle": 36.69,
+      "height": 6.4,
+      "footprint_area": 515.7,
+      "fill": 0.859,
+      "name": "Swaythling Neighbourhood Centre"
+    },
+    {
+      "parts": [
+        {
+          "x": 195.92,
+          "y": 28.71,
+          "width": 70.85,
+          "depth": 17.23,
+          "angle": -23.2
+        }
+      ],
+      "x": 195.92,
+      "y": 28.71,
+      "width": 70.85,
+      "depth": 17.23,
+      "angle": -23.2,
+      "wall_angle": 66.78,
+      "height": 8.0,
+      "footprint_area": 1218.8,
+      "fill": 0.998,
+      "name": "Tizard"
+    },
+    {
+      "parts": [
+        {
+          "x": 255.97,
+          "y": 18.26,
+          "width": 32.25,
+          "depth": 28.59,
+          "angle": 158.07
+        }
+      ],
+      "x": 255.97,
+      "y": 18.26,
+      "width": 32.25,
+      "depth": 28.59,
+      "angle": 158.07,
+      "wall_angle": 68.02,
+      "height": 8.0,
+      "footprint_area": 920.4,
+      "fill": 0.998,
+      "name": "South of England Cochlear Implant Centre"
+    },
+    {
+      "parts": [
+        {
+          "x": 140.96,
+          "y": -77.44,
+          "width": 55.28,
+          "depth": 9.79,
+          "angle": -23.99
+        }
+      ],
+      "x": 140.96,
+      "y": -77.44,
+      "width": 55.28,
+      "depth": 9.79,
+      "angle": -23.99,
+      "wall_angle": 65.99,
+      "height": 8.0,
+      "footprint_area": 540.8,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 134.11,
+          "y": -120.62,
+          "width": 26.0,
+          "depth": 44.0,
+          "angle": 65.74
+        },
+        {
+          "x": 147.59,
+          "y": -144.24,
+          "width": 6.0,
+          "depth": 20.0,
+          "angle": 65.73
+        },
+        {
+          "x": 146.51,
+          "y": -107.57,
+          "width": 8.0,
+          "depth": 32.0,
+          "angle": 65.75
+        },
+        {
+          "x": 162.92,
+          "y": -124.83,
+          "width": 6.0,
+          "depth": 12.0,
+          "angle": 65.74
+        }
+      ],
+      "x": 139.97,
+      "y": -121.64,
+      "width": 40.94,
+      "depth": 56.46,
+      "angle": 65.74,
+      "wall_angle": 65.74,
+      "height": 8.0,
+      "footprint_area": 1712.8,
+      "fill": 0.741,
+      "name": "Synthetic Chemistry (30)"
+    },
+    {
+      "parts": [
+        {
+          "x": 86.65,
+          "y": -100.93,
+          "width": 34.34,
+          "depth": 29.33,
+          "angle": 156.63
+        }
+      ],
+      "x": 86.65,
+      "y": -100.93,
+      "width": 34.34,
+      "depth": 29.33,
+      "angle": 156.63,
+      "wall_angle": 66.58,
+      "height": 8.0,
+      "footprint_area": 911.6,
+      "fill": 0.905,
+      "name": "Education (34)"
+    },
+    {
+      "parts": [
+        {
+          "x": 118.93,
+          "y": 18.84,
+          "width": 12.0,
+          "depth": 38.0,
+          "angle": 66.54
+        }
+      ],
+      "x": 122.19,
+      "y": 18.08,
+      "width": 43.41,
+      "depth": 13.19,
+      "angle": 66.54,
+      "wall_angle": 66.54,
+      "height": 16.0,
+      "footprint_area": 456.4,
+      "fill": 0.797,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 217.36,
+          "y": -66.96,
+          "width": 39.22,
+          "depth": 35.65,
+          "angle": -113.3
+        }
+      ],
+      "x": 217.36,
+      "y": -66.96,
+      "width": 39.22,
+      "depth": 35.65,
+      "angle": -113.3,
+      "wall_angle": 66.74,
+      "height": 6.4,
+      "footprint_area": 1203.4,
+      "fill": 0.86,
+      "name": "EScience Building"
+    },
+    {
+      "parts": [
+        {
+          "x": 193.55,
+          "y": -121.08,
+          "width": 62.35,
+          "depth": 38.64,
+          "angle": -113.5
+        }
+      ],
+      "x": 193.55,
+      "y": -121.08,
+      "width": 62.35,
+      "depth": 38.64,
+      "angle": -113.5,
+      "wall_angle": 66.54,
+      "height": 8.0,
+      "footprint_area": 2116.4,
+      "fill": 0.879,
+      "name": "Chemistry (27)"
+    },
+    {
+      "parts": [
+        {
+          "x": 59.85,
+          "y": 320.18,
+          "width": 23.59,
+          "depth": 19.69,
+          "angle": 96.0
+        }
+      ],
+      "x": 59.85,
+      "y": 320.18,
+      "width": 23.59,
+      "depth": 19.69,
+      "angle": 96.0,
+      "wall_angle": 5.99,
+      "height": 8.0,
+      "footprint_area": 464.2,
+      "fill": 1.0,
+      "name": "Burgess Road Library"
+    },
+    {
+      "parts": [
+        {
+          "x": 93.2,
+          "y": 168.29,
+          "width": 43.12,
+          "depth": 14.2,
+          "angle": -58.94
+        }
+      ],
+      "x": 93.2,
+      "y": 168.29,
+      "width": 43.12,
+      "depth": 14.2,
+      "angle": -58.94,
+      "wall_angle": 31.01,
+      "height": 6.4,
+      "footprint_area": 532.3,
+      "fill": 0.87,
+      "name": "High Voltage Laboratory"
+    },
+    {
+      "parts": [
+        {
+          "x": 9.65,
+          "y": -193.14,
+          "width": 36.0,
+          "depth": 92.0,
+          "angle": 25.87
+        },
+        {
+          "x": -26.01,
+          "y": -183.75,
+          "width": 20.0,
+          "depth": 44.0,
+          "angle": 25.83
+        },
+        {
+          "x": 33.84,
+          "y": -238.07,
+          "width": 32.0,
+          "depth": 10.0,
+          "angle": 25.93
+        }
+      ],
+      "x": 2.62,
+      "y": -197.39,
+      "width": 110.67,
+      "depth": 59.71,
+      "angle": 25.87,
+      "wall_angle": 25.87,
+      "height": 8.0,
+      "footprint_area": 5158.1,
+      "fill": 0.781,
+      "name": "Jubilee Sports Complex"
+    },
+    {
+      "parts": [
+        {
+          "x": -89.5,
+          "y": 59.07,
+          "width": 68.0,
+          "depth": 12.0,
+          "angle": 66.86
+        },
+        {
+          "x": -92.98,
+          "y": 76.25,
+          "width": 18.0,
+          "depth": 8.0,
+          "angle": 67.14
+        }
+      ],
+      "x": -93.12,
+      "y": 60.96,
+      "width": 68.54,
+      "depth": 19.89,
+      "angle": 66.86,
+      "wall_angle": 66.86,
+      "height": 8.0,
+      "footprint_area": 924.2,
+      "fill": 0.678,
+      "name": "Law"
+    },
+    {
+      "parts": [
+        {
+          "x": -146.81,
+          "y": 79.85,
+          "width": 14.0,
+          "depth": 22.0,
+          "angle": 66.59
+        }
+      ],
+      "x": -148.15,
+      "y": 77.38,
+      "width": 20.36,
+      "depth": 22.43,
+      "angle": 66.59,
+      "wall_angle": 66.59,
+      "height": 3.2,
+      "footprint_area": 339.9,
+      "fill": 0.745,
+      "name": "Mathematical Sciences"
+    },
+    {
+      "parts": [
+        {
+          "x": 130.81,
+          "y": 94.01,
+          "width": 14.0,
+          "depth": 36.0,
+          "angle": 12.06
+        },
+        {
+          "x": 141.42,
+          "y": 92.2,
+          "width": 6.0,
+          "depth": 16.0,
+          "angle": 12.09
+        }
+      ],
+      "x": 133.12,
+      "y": 92.11,
+      "width": 43.42,
+      "depth": 21.58,
+      "angle": 12.06,
+      "wall_angle": 12.06,
+      "height": 8.0,
+      "footprint_area": 718.0,
+      "fill": 0.766,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 119.08,
+          "y": 127.95,
+          "width": 11.09,
+          "depth": 11.1,
+          "angle": 106.34
+        }
+      ],
+      "x": 119.08,
+      "y": 127.95,
+      "width": 11.09,
+      "depth": 11.1,
+      "angle": 106.34,
+      "wall_angle": 16.39,
+      "height": 8.0,
+      "footprint_area": 121.0,
+      "fill": 0.983,
+      "name": "Underwater Tank"
+    },
+    {
+      "parts": [
+        {
+          "x": 139.72,
+          "y": -221.63,
+          "width": 20.0,
+          "depth": 18.0,
+          "angle": 82.56
+        },
+        {
+          "x": 142.8,
+          "y": -243.17,
+          "width": 22.0,
+          "depth": 6.0,
+          "angle": 83.38
+        }
+      ],
+      "x": 136.81,
+      "y": -231.92,
+      "width": 43.0,
+      "depth": 20.34,
+      "angle": 82.56,
+      "wall_angle": 82.56,
+      "height": 8.0,
+      "footprint_area": 555.1,
+      "fill": 0.635,
+      "name": "Estates"
+    },
+    {
+      "parts": [
+        {
+          "x": 90.04,
+          "y": -203.16,
+          "width": 37.56,
+          "depth": 15.39,
+          "angle": 64.29
+        }
+      ],
+      "x": 90.04,
+      "y": -203.16,
+      "width": 37.56,
+      "depth": 15.39,
+      "angle": 64.29,
+      "wall_angle": 65.99,
+      "height": 6.4,
+      "footprint_area": 473.9,
+      "fill": 0.82,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 61.8,
+          "y": -144.99,
+          "width": 34.0,
+          "depth": 34.0,
+          "angle": 66.41
+        },
+        {
+          "x": 61.33,
+          "y": -170.78,
+          "width": 14.0,
+          "depth": 22.0,
+          "angle": 65.74
+        },
+        {
+          "x": 42.83,
+          "y": -131.02,
+          "width": 22.0,
+          "depth": 12.0,
+          "angle": 66.53
+        },
+        {
+          "x": 63.86,
+          "y": -183.91,
+          "width": 8.0,
+          "depth": 16.0,
+          "angle": 65.27
+        }
+      ],
+      "x": 56.36,
+      "y": -159.23,
+      "width": 60.59,
+      "depth": 63.58,
+      "angle": 66.41,
+      "wall_angle": 66.41,
+      "height": 9.6,
+      "footprint_area": 2264.8,
+      "fill": 0.588,
+      "name": "George Thomas (37)"
+    },
+    {
+      "parts": [
+        {
+          "x": 142.7,
+          "y": -176.26,
+          "width": 24.0,
+          "depth": 34.0,
+          "angle": 65.75
+        },
+        {
+          "x": 115.95,
+          "y": -148.54,
+          "width": 8.0,
+          "depth": 30.0,
+          "angle": 66.0
+        },
+        {
+          "x": 147.24,
+          "y": -200.26,
+          "width": 16.0,
+          "depth": 10.0,
+          "angle": 65.57
+        }
+      ],
+      "x": 126.33,
+      "y": -173.7,
+      "width": 73.03,
+      "depth": 43.65,
+      "angle": 65.75,
+      "wall_angle": 65.75,
+      "height": 8.0,
+      "footprint_area": 1518.4,
+      "fill": 0.476,
+      "name": "David Kiddle (35)"
+    },
+    {
+      "parts": [
+        {
+          "x": -198.33,
+          "y": 139.58,
+          "width": 26.0,
+          "depth": 8.0,
+          "angle": 78.35
+        },
+        {
+          "x": -199.18,
+          "y": 155.1,
+          "width": 4.0,
+          "depth": 10.0,
+          "angle": 78.54
+        }
+      ],
+      "x": -199.06,
+      "y": 142.49,
+      "width": 32.44,
+      "depth": 15.01,
+      "angle": 78.35,
+      "wall_angle": 78.35,
+      "height": 6.4,
+      "footprint_area": 357.9,
+      "fill": 0.735,
+      "name": "Statistical Science Research Institute"
+    },
+    {
+      "parts": [
+        {
+          "x": 109.71,
+          "y": -212.02,
+          "width": 27.47,
+          "depth": 5.97,
+          "angle": -154.71
+        }
+      ],
+      "x": 109.71,
+      "y": -212.02,
+      "width": 27.47,
+      "depth": 5.97,
+      "angle": -154.71,
+      "wall_angle": 25.37,
+      "height": 8.0,
+      "footprint_area": 159.3,
+      "fill": 0.971,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 499.86,
+          "y": 344.01,
+          "width": 17.75,
+          "depth": 13.05,
+          "angle": -94.9
+        }
+      ],
+      "x": 499.86,
+      "y": 344.01,
+      "width": 17.75,
+      "depth": 13.05,
+      "angle": -94.9,
+      "wall_angle": 85.3,
+      "height": 8.0,
+      "footprint_area": 218.1,
+      "fill": 0.942,
+      "name": "Burger King"
+    },
+    {
+      "parts": [
+        {
+          "x": 387.63,
+          "y": 325.15,
+          "width": 23.57,
+          "depth": 10.8,
+          "angle": 98.58
+        }
+      ],
+      "x": 387.63,
+      "y": 325.15,
+      "width": 23.57,
+      "depth": 10.8,
+      "angle": 98.58,
+      "wall_angle": 8.57,
+      "height": 8.0,
+      "footprint_area": 254.4,
+      "fill": 1.0,
+      "name": "Sainsbury's Local"
+    },
+    {
+      "parts": [
+        {
+          "x": 260.89,
+          "y": 307.46,
+          "width": 24.26,
+          "depth": 5.36,
+          "angle": -79.91
+        }
+      ],
+      "x": 260.89,
+      "y": 307.46,
+      "width": 24.26,
+      "depth": 5.36,
+      "angle": -79.91,
+      "wall_angle": 9.62,
+      "height": 8.0,
+      "footprint_area": 120.5,
+      "fill": 0.927,
+      "name": "Star Fried Chicken"
+    },
+    {
+      "parts": [
+        {
+          "x": 87.8,
+          "y": -234.27,
+          "width": 15.87,
+          "depth": 10.51,
+          "angle": 23.59
+        }
+      ],
+      "x": 87.8,
+      "y": -234.27,
+      "width": 15.87,
+      "depth": 10.51,
+      "angle": 23.59,
+      "wall_angle": 24.42,
+      "height": 6.4,
+      "footprint_area": 137.4,
+      "fill": 0.823,
+      "name": "University Counselling Service"
+    },
+    {
+      "parts": [
+        {
+          "x": 90.4,
+          "y": -245.36,
+          "width": 15.66,
+          "depth": 10.76,
+          "angle": 23.83
+        }
+      ],
+      "x": 90.4,
+      "y": -245.36,
+      "width": 15.66,
+      "depth": 10.76,
+      "angle": 23.83,
+      "wall_angle": 23.55,
+      "height": 6.4,
+      "footprint_area": 142.7,
+      "fill": 0.847,
+      "name": "University Health and Safety Office"
+    },
+    {
+      "parts": [
+        {
+          "x": -211.81,
+          "y": -478.03,
+          "width": 18.0,
+          "depth": 16.0,
+          "angle": 68.01
+        },
+        {
+          "x": -203.7,
+          "y": -484.66,
+          "width": 10.0,
+          "depth": 4.0,
+          "angle": 67.99
+        }
+      ],
+      "x": -211.78,
+      "y": -476.19,
+      "width": 21.44,
+      "depth": 25.32,
+      "angle": 68.01,
+      "wall_angle": 68.01,
+      "height": 8.0,
+      "footprint_area": 363.8,
+      "fill": 0.67,
+      "name": "Brewhouse & Kitchen (Southampton)"
+    },
+    {
+      "parts": [
+        {
+          "x": -292.82,
+          "y": -411.43,
+          "width": 21.62,
+          "depth": 15.78,
+          "angle": -34.69
+        }
+      ],
+      "x": -292.82,
+      "y": -411.43,
+      "width": 21.62,
+      "depth": 15.78,
+      "angle": -34.69,
+      "wall_angle": 55.29,
+      "height": 8.0,
+      "footprint_area": 273.4,
+      "fill": 0.801,
+      "name": "The Crown Inn"
+    },
+    {
+      "parts": [
+        {
+          "x": -231.67,
+          "y": -469.69,
+          "width": 15.72,
+          "depth": 12.7,
+          "angle": 56.69
+        }
+      ],
+      "x": -231.67,
+      "y": -469.69,
+      "width": 15.72,
+      "depth": 12.7,
+      "angle": 56.69,
+      "wall_angle": 56.75,
+      "height": 8.0,
+      "footprint_area": 187.4,
+      "fill": 0.939,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 215.51,
+          "y": 51.88,
+          "width": 18.0,
+          "depth": 52.0,
+          "angle": 67.25
+        },
+        {
+          "x": 187.43,
+          "y": 67.58,
+          "width": 8.0,
+          "depth": 12.0,
+          "angle": 67.58
+        },
+        {
+          "x": 241.48,
+          "y": 38.83,
+          "width": 18.0,
+          "depth": 6.0,
+          "angle": 67.29
+        },
+        {
+          "x": 189.01,
+          "y": 76.66,
+          "width": 6.0,
+          "depth": 8.0,
+          "angle": 67.6
+        }
+      ],
+      "x": 213.23,
+      "y": 55.19,
+      "width": 72.15,
+      "depth": 23.62,
+      "angle": 67.25,
+      "wall_angle": 67.25,
+      "height": 6.4,
+      "footprint_area": 1182.9,
+      "fill": 0.694,
+      "name": "ISVR Consulting, Enterprise Zone"
+    },
+    {
+      "parts": [
+        {
+          "x": -417.45,
+          "y": -494.14,
+          "width": 6.0,
+          "depth": 16.0,
+          "angle": 75.45
+        }
+      ],
+      "x": -417.83,
+      "y": -494.05,
+      "width": 16.79,
+      "depth": 9.99,
+      "angle": 75.45,
+      "wall_angle": 75.45,
+      "height": 8.0,
+      "footprint_area": 133.9,
+      "fill": 0.798,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -413.73,
+          "y": -469.18,
+          "width": 14.53,
+          "depth": 11.69,
+          "angle": 74.57
+        }
+      ],
+      "x": -413.73,
+      "y": -469.18,
+      "width": 14.53,
+      "depth": 11.69,
+      "angle": 74.57,
+      "wall_angle": 74.72,
+      "height": 8.0,
+      "footprint_area": 141.2,
+      "fill": 0.831,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -336.43,
+          "y": -455.08,
+          "width": 16.1,
+          "depth": 11.7,
+          "angle": 145.03
+        }
+      ],
+      "x": -336.43,
+      "y": -455.08,
+      "width": 16.1,
+      "depth": 11.7,
+      "angle": 145.03,
+      "wall_angle": 55.22,
+      "height": 8.0,
+      "footprint_area": 163.7,
+      "fill": 0.869,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -306.38,
+          "y": -476.77,
+          "width": 19.98,
+          "depth": 9.51,
+          "angle": -28.09
+        }
+      ],
+      "x": -306.38,
+      "y": -476.77,
+      "width": 19.98,
+      "depth": 9.51,
+      "angle": -28.09,
+      "wall_angle": 61.9,
+      "height": 8.0,
+      "footprint_area": 186.9,
+      "fill": 0.984,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -418.56,
+          "y": -509.7,
+          "width": 6.0,
+          "depth": 16.0,
+          "angle": 76.21
+        },
+        {
+          "x": -423.15,
+          "y": -515.85,
+          "width": 8.0,
+          "depth": 8.0,
+          "angle": 76.57
+        }
+      ],
+      "x": -420.04,
+      "y": -512.65,
+      "width": 17.47,
+      "depth": 15.51,
+      "angle": 76.21,
+      "wall_angle": 76.21,
+      "height": 8.0,
+      "footprint_area": 190.0,
+      "fill": 0.701,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -128.09,
+          "y": -477.44,
+          "width": 16.0,
+          "depth": 6.0,
+          "angle": 53.64
+        }
+      ],
+      "x": -124.61,
+      "y": -479.53,
+      "width": 16.78,
+      "depth": 13.9,
+      "angle": 53.64,
+      "wall_angle": 53.64,
+      "height": 8.0,
+      "footprint_area": 138.2,
+      "fill": 0.593,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -83.27,
+          "y": -354.48,
+          "width": 9.46,
+          "depth": 15.49,
+          "angle": -33.39
+        }
+      ],
+      "x": -83.27,
+      "y": -354.48,
+      "width": 9.46,
+      "depth": 15.49,
+      "angle": -33.39,
+      "wall_angle": 56.95,
+      "height": 8.0,
+      "footprint_area": 138.1,
+      "fill": 0.942,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -286.13,
+          "y": -356.97,
+          "width": 15.14,
+          "depth": 8.13,
+          "angle": -125.33
+        }
+      ],
+      "x": -286.13,
+      "y": -356.97,
+      "width": 15.14,
+      "depth": 8.13,
+      "angle": -125.33,
+      "wall_angle": 54.7,
+      "height": 8.0,
+      "footprint_area": 122.9,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -305.02,
+          "y": -242.59,
+          "width": 15.1,
+          "depth": 13.08,
+          "angle": -33.68
+        }
+      ],
+      "x": -305.02,
+      "y": -242.59,
+      "width": 15.1,
+      "depth": 13.08,
+      "angle": -33.68,
+      "wall_angle": 56.28,
+      "height": 8.0,
+      "footprint_area": 196.9,
+      "fill": 0.997,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -273.59,
+          "y": -388.07,
+          "width": 6.0,
+          "depth": 14.0,
+          "angle": 56.63
+        }
+      ],
+      "x": -275.21,
+      "y": -390.11,
+      "width": 12.81,
+      "depth": 14.44,
+      "angle": 56.63,
+      "wall_angle": 56.63,
+      "height": 8.0,
+      "footprint_area": 140.8,
+      "fill": 0.761,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -79.76,
+          "y": -511.07,
+          "width": 54.7,
+          "depth": 9.47,
+          "angle": -124.67
+        }
+      ],
+      "x": -79.76,
+      "y": -511.07,
+      "width": 54.7,
+      "depth": 9.47,
+      "angle": -124.67,
+      "wall_angle": 55.35,
+      "height": 8.0,
+      "footprint_area": 506.6,
+      "fill": 0.978,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -100.17,
+          "y": -484.46,
+          "width": 21.15,
+          "depth": 15.62,
+          "angle": -124.42
+        }
+      ],
+      "x": -100.17,
+      "y": -484.46,
+      "width": 21.15,
+      "depth": 15.62,
+      "angle": -124.42,
+      "wall_angle": 55.64,
+      "height": 8.0,
+      "footprint_area": 329.7,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 131.01,
+          "y": -398.53,
+          "width": 12.0,
+          "depth": 18.0,
+          "angle": 34.78
+        },
+        {
+          "x": 132.84,
+          "y": -387.77,
+          "width": 4.0,
+          "depth": 10.0,
+          "angle": 65.15
+        }
+      ],
+      "x": 131.37,
+      "y": -395.96,
+      "width": 22.14,
+      "depth": 21.18,
+      "angle": 34.78,
+      "wall_angle": 34.78,
+      "height": 12.8,
+      "footprint_area": 279.5,
+      "fill": 0.596,
+      "name": "Oakdene Court"
+    },
+    {
+      "parts": [
+        {
+          "x": 26.8,
+          "y": -360.69,
+          "width": 18.18,
+          "depth": 6.91,
+          "angle": -120.13
+        }
+      ],
+      "x": 26.8,
+      "y": -360.69,
+      "width": 18.18,
+      "depth": 6.91,
+      "angle": -120.13,
+      "wall_angle": 59.92,
+      "height": 8.0,
+      "footprint_area": 125.5,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 49.2,
+          "y": -370.64,
+          "width": 14.61,
+          "depth": 11.46,
+          "angle": -30.91
+        }
+      ],
+      "x": 49.2,
+      "y": -370.64,
+      "width": 14.61,
+      "depth": 11.46,
+      "angle": -30.91,
+      "wall_angle": 59.03,
+      "height": 8.0,
+      "footprint_area": 167.1,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 61.7,
+          "y": -445.81,
+          "width": 21.15,
+          "depth": 9.37,
+          "angle": 102.57
+        }
+      ],
+      "x": 61.7,
+      "y": -445.81,
+      "width": 21.15,
+      "depth": 9.37,
+      "angle": 102.57,
+      "wall_angle": 12.56,
+      "height": 8.0,
+      "footprint_area": 198.0,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 198.46,
+          "y": -501.38,
+          "width": 12.48,
+          "depth": 10.32,
+          "angle": 171.96
+        }
+      ],
+      "x": 198.46,
+      "y": -501.38,
+      "width": 12.48,
+      "depth": 10.32,
+      "angle": 171.96,
+      "wall_angle": 81.97,
+      "height": 8.0,
+      "footprint_area": 128.7,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 95.4,
+          "y": -269.58,
+          "width": 14.87,
+          "depth": 11.41,
+          "angle": -155.84
+        }
+      ],
+      "x": 95.4,
+      "y": -269.58,
+      "width": 14.87,
+      "depth": 11.41,
+      "angle": -155.84,
+      "wall_angle": 24.19,
+      "height": 8.0,
+      "footprint_area": 169.4,
+      "fill": 0.999,
+      "name": "Highfield Dental & Facial Clinic"
+    },
+    {
+      "parts": [
+        {
+          "x": 140.73,
+          "y": -447.76,
+          "width": 13.15,
+          "depth": 10.78,
+          "angle": -160.95
+        }
+      ],
+      "x": 140.73,
+      "y": -447.76,
+      "width": 13.15,
+      "depth": 10.78,
+      "angle": -160.95,
+      "wall_angle": 19.09,
+      "height": 8.0,
+      "footprint_area": 141.5,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 234.4,
+          "y": -470.36,
+          "width": 12.36,
+          "depth": 10.72,
+          "angle": 154.4
+        }
+      ],
+      "x": 234.4,
+      "y": -470.36,
+      "width": 12.36,
+      "depth": 10.72,
+      "angle": 154.4,
+      "wall_angle": 64.35,
+      "height": 8.0,
+      "footprint_area": 132.3,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 226.7,
+          "y": -439.08,
+          "width": 12.14,
+          "depth": 11.09,
+          "angle": -124.42
+        }
+      ],
+      "x": 226.7,
+      "y": -439.08,
+      "width": 12.14,
+      "depth": 11.09,
+      "angle": -124.42,
+      "wall_angle": 55.66,
+      "height": 6.4,
+      "footprint_area": 134.3,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 157.47,
+          "y": -407.36,
+          "width": 18.87,
+          "depth": 9.19,
+          "angle": 155.39
+        }
+      ],
+      "x": 157.47,
+      "y": -407.36,
+      "width": 18.87,
+      "depth": 9.19,
+      "angle": 155.39,
+      "wall_angle": 65.34,
+      "height": 9.6,
+      "footprint_area": 173.1,
+      "fill": 0.998,
+      "name": "St Anns Court"
+    },
+    {
+      "parts": [
+        {
+          "x": 90.68,
+          "y": -258.56,
+          "width": 11.68,
+          "depth": 11.21,
+          "angle": -157.21
+        }
+      ],
+      "x": 90.68,
+      "y": -258.56,
+      "width": 11.68,
+      "depth": 11.21,
+      "angle": -157.21,
+      "wall_angle": 22.85,
+      "height": 6.4,
+      "footprint_area": 130.7,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 113.61,
+          "y": -332.67,
+          "width": 11.81,
+          "depth": 10.86,
+          "angle": 122.56
+        }
+      ],
+      "x": 113.61,
+      "y": -332.67,
+      "width": 11.81,
+      "depth": 10.86,
+      "angle": 122.56,
+      "wall_angle": 32.52,
+      "height": 6.4,
+      "footprint_area": 128.1,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 398.25,
+          "y": -494.82,
+          "width": 12.3,
+          "depth": 12.22,
+          "angle": 79.33
+        }
+      ],
+      "x": 398.25,
+      "y": -494.82,
+      "width": 12.3,
+      "depth": 12.22,
+      "angle": 79.33,
+      "wall_angle": 79.35,
+      "height": 8.0,
+      "footprint_area": 150.2,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 371.45,
+          "y": -445.97,
+          "width": 20.79,
+          "depth": 11.71,
+          "angle": 74.8
+        }
+      ],
+      "x": 371.45,
+      "y": -445.97,
+      "width": 20.79,
+      "depth": 11.71,
+      "angle": 74.8,
+      "wall_angle": 74.83,
+      "height": 8.0,
+      "footprint_area": 243.2,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 403.0,
+          "y": -455.67,
+          "width": 23.74,
+          "depth": 7.46,
+          "angle": -104.33
+        }
+      ],
+      "x": 403.0,
+      "y": -455.67,
+      "width": 23.74,
+      "depth": 7.46,
+      "angle": -104.33,
+      "wall_angle": 75.67,
+      "height": 8.0,
+      "footprint_area": 177.1,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 233.63,
+          "y": -396.75,
+          "width": 19.08,
+          "depth": 7.46,
+          "angle": -116.2
+        }
+      ],
+      "x": 233.63,
+      "y": -396.75,
+      "width": 19.08,
+      "depth": 7.46,
+      "angle": -116.2,
+      "wall_angle": 63.83,
+      "height": 8.0,
+      "footprint_area": 142.2,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 217.1,
+          "y": -388.71,
+          "width": 19.37,
+          "depth": 7.62,
+          "angle": -115.44
+        }
+      ],
+      "x": 217.1,
+      "y": -388.71,
+      "width": 19.37,
+      "depth": 7.62,
+      "angle": -115.44,
+      "wall_angle": 64.58,
+      "height": 8.0,
+      "footprint_area": 147.6,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 252.57,
+          "y": -407.34,
+          "width": 17.42,
+          "depth": 9.21,
+          "angle": -118.01
+        }
+      ],
+      "x": 252.57,
+      "y": -407.34,
+      "width": 17.42,
+      "depth": 9.21,
+      "angle": -118.01,
+      "wall_angle": 62.03,
+      "height": 8.0,
+      "footprint_area": 160.2,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 171.89,
+          "y": -361.99,
+          "width": 21.09,
+          "depth": 6.3,
+          "angle": -113.38
+        }
+      ],
+      "x": 171.89,
+      "y": -361.99,
+      "width": 21.09,
+      "depth": 6.3,
+      "angle": -113.38,
+      "wall_angle": 66.65,
+      "height": 6.4,
+      "footprint_area": 132.9,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 339.3,
+          "y": -437.06,
+          "width": 18.28,
+          "depth": 6.92,
+          "angle": -106.57
+        }
+      ],
+      "x": 339.3,
+      "y": -437.06,
+      "width": 18.28,
+      "depth": 6.92,
+      "angle": -106.57,
+      "wall_angle": 73.45,
+      "height": 8.0,
+      "footprint_area": 126.4,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 184.9,
+          "y": -369.13,
+          "width": 21.31,
+          "depth": 6.17,
+          "angle": -114.93
+        }
+      ],
+      "x": 184.9,
+      "y": -369.13,
+      "width": 21.31,
+      "depth": 6.17,
+      "angle": -114.93,
+      "wall_angle": 65.09,
+      "height": 8.0,
+      "footprint_area": 131.5,
+      "fill": 1.0,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 356.98,
+          "y": -442.89,
+          "width": 18.13,
+          "depth": 6.96,
+          "angle": -106.11
+        }
+      ],
+      "x": 356.98,
+      "y": -442.89,
+      "width": 18.13,
+      "depth": 6.96,
+      "angle": -106.11,
+      "wall_angle": 73.91,
+      "height": 8.0,
+      "footprint_area": 126.2,
+      "fill": 1.0,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 190.4,
+          "y": -371.67,
+          "width": 21.31,
+          "depth": 5.95,
+          "angle": -114.93
+        }
+      ],
+      "x": 190.4,
+      "y": -371.67,
+      "width": 21.31,
+      "depth": 5.95,
+      "angle": -114.93,
+      "wall_angle": 65.1,
+      "height": 8.0,
+      "footprint_area": 126.7,
+      "fill": 1.0,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 225.14,
+          "y": -392.48,
+          "width": 19.16,
+          "depth": 6.87,
+          "angle": -116.38
+        }
+      ],
+      "x": 225.14,
+      "y": -392.48,
+      "width": 19.16,
+      "depth": 6.87,
+      "angle": -116.38,
+      "wall_angle": 63.66,
+      "height": 8.0,
+      "footprint_area": 131.6,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 314.63,
+          "y": -430.3,
+          "width": 19.05,
+          "depth": 6.42,
+          "angle": -106.57
+        }
+      ],
+      "x": 314.63,
+      "y": -430.3,
+      "width": 19.05,
+      "depth": 6.42,
+      "angle": -106.57,
+      "wall_angle": 73.45,
+      "height": 8.0,
+      "footprint_area": 122.3,
+      "fill": 1.0,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 410.09,
+          "y": -457.47,
+          "width": 23.75,
+          "depth": 7.16,
+          "angle": 75.67
+        }
+      ],
+      "x": 410.09,
+      "y": -457.47,
+      "width": 23.75,
+      "depth": 7.16,
+      "angle": 75.67,
+      "wall_angle": 75.68,
+      "height": 8.0,
+      "footprint_area": 169.9,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 349.45,
+          "y": -440.44,
+          "width": 18.14,
+          "depth": 7.22,
+          "angle": -104.71
+        }
+      ],
+      "x": 349.45,
+      "y": -440.44,
+      "width": 18.14,
+      "depth": 7.22,
+      "angle": -104.71,
+      "wall_angle": 75.33,
+      "height": 8.0,
+      "footprint_area": 130.8,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 324.7,
+          "y": -432.94,
+          "width": 19.67,
+          "depth": 6.15,
+          "angle": -105.86
+        }
+      ],
+      "x": 324.7,
+      "y": -432.94,
+      "width": 19.67,
+      "depth": 6.15,
+      "angle": -105.86,
+      "wall_angle": 74.16,
+      "height": 8.0,
+      "footprint_area": 121.0,
+      "fill": 1.0,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 330.7,
+          "y": -434.63,
+          "width": 19.68,
+          "depth": 6.33,
+          "angle": -105.84
+        }
+      ],
+      "x": 330.7,
+      "y": -434.63,
+      "width": 19.68,
+      "depth": 6.33,
+      "angle": -105.84,
+      "wall_angle": 74.19,
+      "height": 8.0,
+      "footprint_area": 124.5,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 433.03,
+          "y": -469.85,
+          "width": 13.57,
+          "depth": 10.42,
+          "angle": -101.32
+        }
+      ],
+      "x": 433.03,
+      "y": -469.85,
+      "width": 13.57,
+      "depth": 10.42,
+      "angle": -101.32,
+      "wall_angle": 78.7,
+      "height": 8.0,
+      "footprint_area": 141.3,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 448.18,
+          "y": -473.06,
+          "width": 19.34,
+          "depth": 10.72,
+          "angle": 169.2
+        }
+      ],
+      "x": 448.18,
+      "y": -473.06,
+      "width": 19.34,
+      "depth": 10.72,
+      "angle": 169.2,
+      "wall_angle": 79.17,
+      "height": 8.0,
+      "footprint_area": 207.2,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -298.04,
+          "y": -455.66,
+          "width": 13.02,
+          "depth": 11.81,
+          "angle": 143.95
+        }
+      ],
+      "x": -298.04,
+      "y": -455.66,
+      "width": 13.02,
+      "depth": 11.81,
+      "angle": 143.95,
+      "wall_angle": 53.88,
+      "height": 8.0,
+      "footprint_area": 153.4,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 481.88,
+          "y": 142.24,
+          "width": 20.0,
+          "depth": 42.0,
+          "angle": 69.24
+        },
+        {
+          "x": 521.18,
+          "y": 135.9,
+          "width": 28.0,
+          "depth": 12.0,
+          "angle": 69.23
+        },
+        {
+          "x": 509.15,
+          "y": 143.64,
+          "width": 32.0,
+          "depth": 8.0,
+          "angle": 69.24
+        }
+      ],
+      "x": 495.35,
+      "y": 144.82,
+      "width": 38.31,
+      "depth": 66.62,
+      "angle": 69.24,
+      "wall_angle": 69.24,
+      "height": 8.0,
+      "footprint_area": 1487.3,
+      "fill": 0.583,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 454.33,
+          "y": 338.27,
+          "width": 11.93,
+          "depth": 10.11,
+          "angle": -173.89
+        }
+      ],
+      "x": 454.33,
+      "y": 338.27,
+      "width": 11.93,
+      "depth": 10.11,
+      "angle": -173.89,
+      "wall_angle": 6.11,
+      "height": 8.0,
+      "footprint_area": 120.7,
+      "fill": 1.0,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 353.39,
+          "y": 505.09,
+          "width": 86.0,
+          "depth": 12.0,
+          "angle": 7.53
+        },
+        {
+          "x": 353.2,
+          "y": 445.55,
+          "width": 98.0,
+          "depth": 10.0,
+          "angle": 7.53
+        },
+        {
+          "x": 320.64,
+          "y": 470.49,
+          "width": 12.0,
+          "depth": 48.0,
+          "angle": 7.54
+        },
+        {
+          "x": 368.14,
+          "y": 454.59,
+          "width": 62.0,
+          "depth": 4.0,
+          "angle": 7.53
+        }
+      ],
+      "x": 351.11,
+      "y": 475.71,
+      "width": 101.4,
+      "depth": 75.12,
+      "angle": 7.53,
+      "wall_angle": 7.53,
+      "height": 8.0,
+      "footprint_area": 3094.2,
+      "fill": 0.406,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -200.77,
+          "y": 421.91,
+          "width": 12.12,
+          "depth": 10.83,
+          "angle": -161.82
+        }
+      ],
+      "x": -200.77,
+      "y": 421.91,
+      "width": 12.12,
+      "depth": 10.83,
+      "angle": -161.82,
+      "wall_angle": 18.22,
+      "height": 8.0,
+      "footprint_area": 131.1,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -195.37,
+          "y": 308.52,
+          "width": 23.99,
+          "depth": 9.05,
+          "angle": 19.78
+        }
+      ],
+      "x": -195.37,
+      "y": 308.52,
+      "width": 23.99,
+      "depth": 9.05,
+      "angle": 19.78,
+      "wall_angle": 19.8,
+      "height": 8.0,
+      "footprint_area": 216.9,
+      "fill": 0.999,
+      "name": "Bentham Court"
+    },
+    {
+      "parts": [
+        {
+          "x": -196.47,
+          "y": 471.01,
+          "width": 13.01,
+          "depth": 10.3,
+          "angle": -166.31
+        }
+      ],
+      "x": -196.47,
+      "y": 471.01,
+      "width": 13.01,
+      "depth": 10.3,
+      "angle": -166.31,
+      "wall_angle": 13.71,
+      "height": 8.0,
+      "footprint_area": 133.8,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -179.81,
+          "y": 369.69,
+          "width": 18.64,
+          "depth": 10.04,
+          "angle": 91.07
+        }
+      ],
+      "x": -179.81,
+      "y": 369.69,
+      "width": 18.64,
+      "depth": 10.04,
+      "angle": 91.07,
+      "wall_angle": 1.06,
+      "height": 8.0,
+      "footprint_area": 187.2,
+      "fill": 1.0,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -173.1,
+          "y": 479.72,
+          "width": 8.0,
+          "depth": 20.0,
+          "angle": 0.85
+        },
+        {
+          "x": -180.03,
+          "y": 474.62,
+          "width": 6.0,
+          "depth": 10.0,
+          "angle": 0.84
+        }
+      ],
+      "x": -176.51,
+      "y": 479.91,
+      "width": 20.48,
+      "depth": 13.19,
+      "angle": 0.85,
+      "wall_angle": 0.85,
+      "height": 8.0,
+      "footprint_area": 211.7,
+      "fill": 0.784,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 34.37,
+          "y": 314.85,
+          "width": 28.82,
+          "depth": 8.13,
+          "angle": -171.3
+        }
+      ],
+      "x": 34.37,
+      "y": 314.85,
+      "width": 28.82,
+      "depth": 8.13,
+      "angle": -171.3,
+      "wall_angle": 8.7,
+      "height": 8.0,
+      "footprint_area": 234.3,
+      "fill": 1.0,
+      "name": "Burgess Court"
+    },
+    {
+      "parts": [
+        {
+          "x": 36.71,
+          "y": 339.35,
+          "width": 22.69,
+          "depth": 7.8,
+          "angle": 98.99
+        }
+      ],
+      "x": 36.71,
+      "y": 339.35,
+      "width": 22.69,
+      "depth": 7.8,
+      "angle": 98.99,
+      "wall_angle": 8.98,
+      "height": 8.0,
+      "footprint_area": 176.9,
+      "fill": 1.0,
+      "name": "Burgess Court"
+    },
+    {
+      "parts": [
+        {
+          "x": -324.36,
+          "y": 415.8,
+          "width": 30.26,
+          "depth": 5.86,
+          "angle": 130.96
+        }
+      ],
+      "x": -324.36,
+      "y": 415.8,
+      "width": 30.26,
+      "depth": 5.86,
+      "angle": 130.96,
+      "wall_angle": 40.95,
+      "height": 8.0,
+      "footprint_area": 177.1,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -277.01,
+          "y": 386.62,
+          "width": 15.59,
+          "depth": 10.13,
+          "angle": 107.68
+        }
+      ],
+      "x": -277.01,
+      "y": 386.62,
+      "width": 15.59,
+      "depth": 10.13,
+      "angle": 107.68,
+      "wall_angle": 17.65,
+      "height": 8.0,
+      "footprint_area": 157.7,
+      "fill": 0.999,
+      "name": "Elmsleigh Court"
+    },
+    {
+      "parts": [
+        {
+          "x": -296.5,
+          "y": 402.45,
+          "width": 15.28,
+          "depth": 10.09,
+          "angle": -161.73
+        }
+      ],
+      "x": -296.5,
+      "y": 402.45,
+      "width": 15.28,
+      "depth": 10.09,
+      "angle": -161.73,
+      "wall_angle": 18.31,
+      "height": 8.0,
+      "footprint_area": 154.0,
+      "fill": 0.999,
+      "name": "Elmsleigh Court"
+    },
+    {
+      "parts": [
+        {
+          "x": -281.52,
+          "y": 412.22,
+          "width": 15.33,
+          "depth": 10.11,
+          "angle": -162.35
+        }
+      ],
+      "x": -281.52,
+      "y": 412.22,
+      "width": 15.33,
+      "depth": 10.11,
+      "angle": -162.35,
+      "wall_angle": 17.67,
+      "height": 8.0,
+      "footprint_area": 154.9,
+      "fill": 0.999,
+      "name": "Elmsleigh Court"
+    },
+    {
+      "parts": [
+        {
+          "x": -505.94,
+          "y": 372.52,
+          "width": 14.01,
+          "depth": 10.61,
+          "angle": 162.37
+        }
+      ],
+      "x": -505.94,
+      "y": 372.52,
+      "width": 14.01,
+      "depth": 10.61,
+      "angle": 162.37,
+      "wall_angle": 72.36,
+      "height": 8.0,
+      "footprint_area": 148.4,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -483.97,
+          "y": 283.24,
+          "width": 13.93,
+          "depth": 12.72,
+          "angle": -84.88
+        }
+      ],
+      "x": -483.97,
+      "y": 283.24,
+      "width": 13.93,
+      "depth": 12.72,
+      "angle": -84.88,
+      "wall_angle": 5.12,
+      "height": 8.0,
+      "footprint_area": 177.1,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -377.86,
+          "y": 207.41,
+          "width": 16.73,
+          "depth": 7.76,
+          "angle": -157.09
+        }
+      ],
+      "x": -377.86,
+      "y": 207.41,
+      "width": 16.73,
+      "depth": 7.76,
+      "angle": -157.09,
+      "wall_angle": 22.95,
+      "height": 8.0,
+      "footprint_area": 129.8,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -459.32,
+          "y": 378.67,
+          "width": 14.27,
+          "depth": 10.35,
+          "angle": -106.47
+        }
+      ],
+      "x": -459.32,
+      "y": 378.67,
+      "width": 14.27,
+      "depth": 10.35,
+      "angle": -106.47,
+      "wall_angle": 73.56,
+      "height": 8.0,
+      "footprint_area": 147.5,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -421.16,
+          "y": 371.45,
+          "width": 12.51,
+          "depth": 9.87,
+          "angle": 148.84
+        }
+      ],
+      "x": -421.16,
+      "y": 371.45,
+      "width": 12.51,
+      "depth": 9.87,
+      "angle": 148.84,
+      "wall_angle": 58.79,
+      "height": 8.0,
+      "footprint_area": 123.3,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -410.12,
+          "y": 363.62,
+          "width": 12.27,
+          "depth": 10.29,
+          "angle": 149.49
+        }
+      ],
+      "x": -410.12,
+      "y": 363.62,
+      "width": 12.27,
+      "depth": 10.29,
+      "angle": 149.49,
+      "wall_angle": 59.41,
+      "height": 8.0,
+      "footprint_area": 125.9,
+      "fill": 0.997,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -332.42,
+          "y": 233.27,
+          "width": 24.87,
+          "depth": 24.48,
+          "angle": 115.78
+        }
+      ],
+      "x": -332.42,
+      "y": 233.27,
+      "width": 24.87,
+      "depth": 24.48,
+      "angle": 115.78,
+      "wall_angle": 25.73,
+      "height": 8.0,
+      "footprint_area": 607.5,
+      "fill": 0.998,
+      "name": "Holmwood Court"
+    },
+    {
+      "parts": [
+        {
+          "x": -497.1,
+          "y": 392.35,
+          "width": 13.14,
+          "depth": 11.28,
+          "angle": 72.83
+        }
+      ],
+      "x": -497.1,
+      "y": 392.35,
+      "width": 13.14,
+      "depth": 11.28,
+      "angle": 72.83,
+      "wall_angle": 72.86,
+      "height": 8.0,
+      "footprint_area": 148.1,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -397.17,
+          "y": 350.78,
+          "width": 13.75,
+          "depth": 9.1,
+          "angle": 129.17
+        }
+      ],
+      "x": -397.17,
+      "y": 350.78,
+      "width": 13.75,
+      "depth": 9.1,
+      "angle": 129.17,
+      "wall_angle": 39.11,
+      "height": 8.0,
+      "footprint_area": 124.8,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -296.14,
+          "y": 244.68,
+          "width": 14.78,
+          "depth": 8.52,
+          "angle": 116.55
+        }
+      ],
+      "x": -296.14,
+      "y": 244.68,
+      "width": 14.78,
+      "depth": 8.52,
+      "angle": 116.55,
+      "wall_angle": 26.51,
+      "height": 8.0,
+      "footprint_area": 125.8,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -237.56,
+          "y": 273.38,
+          "width": 13.31,
+          "depth": 10.05,
+          "angle": 113.83
+        }
+      ],
+      "x": -237.56,
+      "y": 273.38,
+      "width": 13.31,
+      "depth": 10.05,
+      "angle": 113.83,
+      "wall_angle": 23.78,
+      "height": 6.4,
+      "footprint_area": 133.4,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -357.53,
+          "y": 254.12,
+          "width": 12.37,
+          "depth": 10.27,
+          "angle": 124.11
+        }
+      ],
+      "x": -357.53,
+      "y": 254.12,
+      "width": 12.37,
+      "depth": 10.27,
+      "angle": 124.11,
+      "wall_angle": 34.04,
+      "height": 8.0,
+      "footprint_area": 126.6,
+      "fill": 0.997,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -413.46,
+          "y": 242.5,
+          "width": 12.93,
+          "depth": 10.3,
+          "angle": -59.32
+        }
+      ],
+      "x": -413.46,
+      "y": 242.5,
+      "width": 12.93,
+      "depth": 10.3,
+      "angle": -59.32,
+      "wall_angle": 30.63,
+      "height": 8.0,
+      "footprint_area": 132.9,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -455.26,
+          "y": 393.18,
+          "width": 12.18,
+          "depth": 10.46,
+          "angle": -105.25
+        }
+      ],
+      "x": -455.26,
+      "y": 393.18,
+      "width": 12.18,
+      "depth": 10.46,
+      "angle": -105.25,
+      "wall_angle": 74.79,
+      "height": 8.0,
+      "footprint_area": 127.2,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -445.77,
+          "y": 409.83,
+          "width": 15.42,
+          "depth": 12.41,
+          "angle": 164.23
+        }
+      ],
+      "x": -445.77,
+      "y": 409.83,
+      "width": 15.42,
+      "depth": 12.41,
+      "angle": 164.23,
+      "wall_angle": 74.18,
+      "height": 8.0,
+      "footprint_area": 191.0,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -350.57,
+          "y": 288.6,
+          "width": 13.06,
+          "depth": 13.03,
+          "angle": 32.89
+        }
+      ],
+      "x": -350.57,
+      "y": 288.6,
+      "width": 13.06,
+      "depth": 13.03,
+      "angle": 32.89,
+      "wall_angle": 32.94,
+      "height": 8.0,
+      "footprint_area": 169.7,
+      "fill": 0.997,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -453.24,
+          "y": 349.52,
+          "width": 15.67,
+          "depth": 12.46,
+          "angle": 65.63
+        }
+      ],
+      "x": -453.24,
+      "y": 349.52,
+      "width": 15.67,
+      "depth": 12.46,
+      "angle": 65.63,
+      "wall_angle": 65.68,
+      "height": 8.0,
+      "footprint_area": 194.9,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -396.27,
+          "y": 304.04,
+          "width": 16.03,
+          "depth": 12.18,
+          "angle": 37.43
+        }
+      ],
+      "x": -396.27,
+      "y": 304.04,
+      "width": 16.03,
+      "depth": 12.18,
+      "angle": 37.43,
+      "wall_angle": 37.48,
+      "height": 8.0,
+      "footprint_area": 195.0,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -433.95,
+          "y": 377.38,
+          "width": 12.18,
+          "depth": 10.51,
+          "angle": -31.34
+        }
+      ],
+      "x": -433.95,
+      "y": 377.38,
+      "width": 12.18,
+      "depth": 10.51,
+      "angle": -31.34,
+      "wall_angle": 58.64,
+      "height": 8.0,
+      "footprint_area": 127.8,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -377.19,
+          "y": 326.08,
+          "width": 14.43,
+          "depth": 8.66,
+          "angle": 33.21
+        }
+      ],
+      "x": -377.19,
+      "y": 326.08,
+      "width": 14.43,
+      "depth": 8.66,
+      "angle": 33.21,
+      "wall_angle": 33.24,
+      "height": 8.0,
+      "footprint_area": 124.9,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -456.92,
+          "y": 131.48,
+          "width": 21.5,
+          "depth": 9.34,
+          "angle": -156.36
+        }
+      ],
+      "x": -456.92,
+      "y": 131.48,
+      "width": 21.5,
+      "depth": 9.34,
+      "angle": -156.36,
+      "wall_angle": 23.67,
+      "height": 3.2,
+      "footprint_area": 200.7,
+      "fill": 0.999,
+      "name": "Bassett Telephone Exchange"
+    },
+    {
+      "parts": [
+        {
+          "x": 157.7,
+          "y": 16.02,
+          "width": 131.3,
+          "depth": 15.94,
+          "angle": -23.7
+        }
+      ],
+      "x": 157.7,
+      "y": 16.02,
+      "width": 131.3,
+      "depth": 15.94,
+      "angle": -23.7,
+      "wall_angle": 66.32,
+      "height": 8.0,
+      "footprint_area": 2015.6,
+      "fill": 0.963,
+      "name": "Engineering Workshops"
+    },
+    {
+      "parts": [
+        {
+          "x": -176.44,
+          "y": 179.24,
+          "width": 6.0,
+          "depth": 16.0,
+          "angle": 65.48
+        },
+        {
+          "x": -181.32,
+          "y": 176.01,
+          "width": 4.0,
+          "depth": 10.0,
+          "angle": 65.91
+        }
+      ],
+      "x": -175.44,
+      "y": 173.81,
+      "width": 21.52,
+      "depth": 13.2,
+      "angle": 65.48,
+      "wall_angle": 65.48,
+      "height": 3.2,
+      "footprint_area": 142.0,
+      "fill": 0.5,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 244.01,
+          "y": 297.8,
+          "width": 12.0,
+          "depth": 18.0,
+          "angle": 7.62
+        },
+        {
+          "x": 232.26,
+          "y": 310.99,
+          "width": 16.0,
+          "depth": 8.0,
+          "angle": 9.01
+        }
+      ],
+      "x": 237.78,
+      "y": 301.02,
+      "width": 30.76,
+      "depth": 23.45,
+      "angle": 7.62,
+      "wall_angle": 7.62,
+      "height": 8.0,
+      "footprint_area": 367.9,
+      "fill": 0.51,
+      "name": "Protyre Autocare"
+    },
+    {
+      "parts": [
+        {
+          "x": 170.83,
+          "y": -74.99,
+          "width": 19.0,
+          "depth": 10.98,
+          "angle": -114.1
+        }
+      ],
+      "x": 170.83,
+      "y": -74.99,
+      "width": 19.0,
+      "depth": 10.98,
+      "angle": -114.1,
+      "wall_angle": 65.92,
+      "height": 8.0,
+      "footprint_area": 203.2,
+      "fill": 0.974,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 180.53,
+          "y": -155.67,
+          "width": 49.7,
+          "depth": 12.69,
+          "angle": 155.39
+        }
+      ],
+      "x": 180.53,
+      "y": -155.67,
+      "width": 49.7,
+      "depth": 12.69,
+      "angle": 155.39,
+      "wall_angle": 65.31,
+      "height": 8.0,
+      "footprint_area": 614.3,
+      "fill": 0.974,
+      "name": "Graham Hills (29)"
+    },
+    {
+      "parts": [
+        {
+          "x": -118.65,
+          "y": 84.33,
+          "width": 96.0,
+          "depth": 16.0,
+          "angle": 66.58
+        },
+        {
+          "x": -121.96,
+          "y": 46.58,
+          "width": 12.0,
+          "depth": 8.0,
+          "angle": 66.33
+        }
+      ],
+      "x": -116.37,
+      "y": 82.87,
+      "width": 95.09,
+      "depth": 26.56,
+      "angle": 66.58,
+      "wall_angle": 66.58,
+      "height": 8.0,
+      "footprint_area": 1554.5,
+      "fill": 0.616,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -485.99,
+          "y": 360.82,
+          "width": 16.22,
+          "depth": 9.04,
+          "angle": -108.56
+        }
+      ],
+      "x": -485.99,
+      "y": 360.82,
+      "width": 16.22,
+      "depth": 9.04,
+      "angle": -108.56,
+      "wall_angle": 71.48,
+      "height": 8.0,
+      "footprint_area": 146.5,
+      "fill": 0.999,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -519.18,
+          "y": 489.48,
+          "width": 11.46,
+          "depth": 10.88,
+          "angle": 36.04
+        }
+      ],
+      "x": -519.18,
+      "y": 489.48,
+      "width": 11.46,
+      "depth": 10.88,
+      "angle": 36.04,
+      "wall_angle": 36.09,
+      "height": 8.0,
+      "footprint_area": 124.4,
+      "fill": 0.998,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -166.95,
+          "y": 299.44,
+          "width": 9.44,
+          "depth": 19.49,
+          "angle": 20.21
+        }
+      ],
+      "x": -166.95,
+      "y": 299.44,
+      "width": 9.44,
+      "depth": 19.49,
+      "angle": 20.21,
+      "wall_angle": 20.16,
+      "height": 8.0,
+      "footprint_area": 183.1,
+      "fill": 0.995,
+      "name": "Londis"
+    },
+    {
+      "parts": [
+        {
+          "x": 395.65,
+          "y": 487.81,
+          "width": 27.65,
+          "depth": 18.66,
+          "angle": 96.91
+        }
+      ],
+      "x": 395.65,
+      "y": 487.81,
+      "width": 27.65,
+      "depth": 18.66,
+      "angle": 96.91,
+      "wall_angle": 6.89,
+      "height": 8.0,
+      "footprint_area": 475.3,
+      "fill": 0.921,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": 421.31,
+          "y": 337.14,
+          "width": 9.7,
+          "depth": 15.48,
+          "angle": 98.53
+        }
+      ],
+      "x": 421.31,
+      "y": 337.14,
+      "width": 9.7,
+      "depth": 15.48,
+      "angle": 98.53,
+      "wall_angle": 8.43,
+      "height": 6.4,
+      "footprint_area": 149.4,
+      "fill": 0.995,
+      "name": "Mashallah Food"
+    },
+    {
+      "parts": [
+        {
+          "x": -55.97,
+          "y": -429.15,
+          "width": 10.0,
+          "depth": 18.0,
+          "angle": 73.93
+        }
+      ],
+      "x": -52.83,
+      "y": -430.85,
+      "width": 23.02,
+      "depth": 12.46,
+      "angle": 73.93,
+      "wall_angle": 73.93,
+      "height": 8.0,
+      "footprint_area": 201.6,
+      "fill": 0.703,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -31.29,
+          "y": -433.74,
+          "width": 21.63,
+          "depth": 9.71,
+          "angle": 63.76
+        }
+      ],
+      "x": -31.29,
+      "y": -433.74,
+      "width": 21.63,
+      "depth": 9.71,
+      "angle": 63.76,
+      "wall_angle": 63.79,
+      "height": 8.0,
+      "footprint_area": 185.4,
+      "fill": 0.883,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -93.73,
+          "y": 151.81,
+          "width": 30.0,
+          "depth": 22.0,
+          "angle": 67.29
+        },
+        {
+          "x": -72.77,
+          "y": 163.25,
+          "width": 10.0,
+          "depth": 16.0,
+          "angle": 7.42
+        },
+        {
+          "x": -111.06,
+          "y": 151.64,
+          "width": 16.0,
+          "depth": 10.0,
+          "angle": 66.73
+        },
+        {
+          "x": -82.48,
+          "y": 168.03,
+          "width": 8.0,
+          "depth": 8.0,
+          "angle": 7.28
+        }
+      ],
+      "x": -91.04,
+      "y": 156.93,
+      "width": 53.77,
+      "depth": 35.03,
+      "angle": 67.29,
+      "wall_angle": 67.29,
+      "height": 25.6,
+      "footprint_area": 1113.2,
+      "fill": 0.591,
+      "name": "Centenary Building"
+    },
+    {
+      "parts": [
+        {
+          "x": -402.21,
+          "y": -446.14,
+          "width": 13.36,
+          "depth": 11.18,
+          "angle": 65.71
+        }
+      ],
+      "x": -402.21,
+      "y": -446.14,
+      "width": 13.36,
+      "depth": 11.18,
+      "angle": 65.71,
+      "wall_angle": 65.74,
+      "height": 12.8,
+      "footprint_area": 149.0,
+      "fill": 0.998,
+      "name": "Kingfisher Court"
+    },
+    {
+      "parts": [
+        {
+          "x": -381.16,
+          "y": -455.4,
+          "width": 13.6,
+          "depth": 10.23,
+          "angle": 155.81
+        }
+      ],
+      "x": -381.16,
+      "y": -455.4,
+      "width": 13.6,
+      "depth": 10.23,
+      "angle": 155.81,
+      "wall_angle": 65.76,
+      "height": 12.8,
+      "footprint_area": 138.9,
+      "fill": 0.998,
+      "name": "Kingfisher Court"
+    },
+    {
+      "parts": [
+        {
+          "x": -38.16,
+          "y": 157.22,
+          "width": 29.02,
+          "depth": 12.67,
+          "angle": -82.28
+        }
+      ],
+      "x": -38.16,
+      "y": 157.22,
+      "width": 29.02,
+      "depth": 12.67,
+      "angle": -82.28,
+      "wall_angle": 7.76,
+      "height": 3.2,
+      "footprint_area": 365.4,
+      "fill": 0.994,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -20.22,
+          "y": 223.65,
+          "width": 38.94,
+          "depth": 12.64,
+          "angle": -82.36
+        }
+      ],
+      "x": -20.22,
+      "y": 223.65,
+      "width": 38.94,
+      "depth": 12.64,
+      "angle": -82.36,
+      "wall_angle": 7.64,
+      "height": 3.2,
+      "footprint_area": 492.1,
+      "fill": 1.0,
+      "name": null
+    },
+    {
+      "parts": [
+        {
+          "x": -179.69,
+          "y": 289.35,
+          "width": 21.46,
+          "depth": 10.85,
+          "angle": 20.04
+        }
+      ],
+      "x": -179.69,
+      "y": 289.35,
+      "width": 21.46,
+      "depth": 10.85,
+      "angle": 20.04,
+      "wall_angle": 20.05,
+      "height": 8.0,
+      "footprint_area": 208.2,
+      "fill": 0.895,
+      "name": "Esso"
+    }
+  ],
+  "control_points": [
+    {
+      "kind": "traffic_signals",
+      "x": -3.46,
+      "y": 266.86,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 9.49,
+      "y": 288.91,
+      "crossing": "traffic_signals",
+      "markings": "dots",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -31.59,
+      "y": 284.19,
+      "crossing": "traffic_signals",
+      "markings": "dots",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 9.06,
+      "y": -136.69,
+      "crossing": "uncontrolled",
+      "markings": "surface",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 15.35,
+      "y": 30.98,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -48.77,
+      "y": 133.07,
+      "crossing": "uncontrolled",
+      "markings": "surface",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 286.74,
+      "y": 335.3,
+      "crossing": "traffic_signals",
+      "markings": "dots",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 39.64,
+      "y": 22.86,
+      "crossing": "uncontrolled",
+      "markings": "surface",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 33.1,
+      "y": 221.85,
+      "crossing": "uncontrolled",
+      "markings": "zebra",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 7.7,
+      "y": -95.95,
+      "crossing": "traffic_signals",
+      "markings": "lines",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -6.74,
+      "y": 190.17,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -1.21,
+      "y": 67.37,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 28.67,
+      "y": -102.92,
+      "crossing": "uncontrolled",
+      "markings": "surface",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 25.69,
+      "y": 14.82,
+      "crossing": "traffic_signals",
+      "markings": "lines",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 20.16,
+      "y": 164.23,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 34.76,
+      "y": 226.2,
+      "crossing": "uncontrolled",
+      "markings": "zebra",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 68.55,
+      "y": -202.51,
+      "crossing": "uncontrolled",
+      "markings": "zebra",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -4.27,
+      "y": 273.4,
+      "crossing": "traffic_signals",
+      "markings": "lines",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -230.49,
+      "y": 19.04,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -6.87,
+      "y": -83.58,
+      "crossing": "uncontrolled",
+      "markings": "surface",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": -195.43,
+      "y": 263.61,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "give_way",
+      "x": -347.99,
+      "y": 201.09,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "crossing",
+      "x": 16.6,
+      "y": -108.0,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 12.75,
+      "y": 141.88,
+      "crossing": "traffic_signals",
+      "markings": "lines",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 10.75,
+      "y": 3.25,
+      "crossing": "uncontrolled",
+      "markings": "surface",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -278.06,
+      "y": -145.35,
+      "crossing": "uncontrolled",
+      "markings": "surface",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -200.59,
+      "y": -153.81,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": -39.13,
+      "y": 283.19,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 36.85,
+      "y": 175.21,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 99.18,
+      "y": -136.14,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 101.57,
+      "y": -124.46,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 56.44,
+      "y": -107.51,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 115.61,
+      "y": -92.16,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 131.98,
+      "y": -146.71,
+      "crossing": "uncontrolled",
+      "markings": "surface",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": -208.88,
+      "y": 256.83,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -211.15,
+      "y": 267.61,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -70.13,
+      "y": 181.87,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 7.37,
+      "y": -93.23,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 8.45,
+      "y": -99.35,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 25.0,
+      "y": 11.95,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 26.2,
+      "y": 17.45,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 13.07,
+      "y": 139.02,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 12.46,
+      "y": 144.48,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 17.93,
+      "y": 281.82,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": -214.72,
+      "y": 279.66,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": -226.18,
+      "y": 254.12,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "give_way",
+      "x": -259.68,
+      "y": 425.17,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": -238.9,
+      "y": 334.72,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": -109.84,
+      "y": 370.65,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": -36.32,
+      "y": 379.99,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "give_way",
+      "x": -50.81,
+      "y": 367.05,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": 36.6,
+      "y": 389.05,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": 109.04,
+      "y": 396.9,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": 203.21,
+      "y": 409.07,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "give_way",
+      "x": 204.75,
+      "y": 398.13,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": 274.96,
+      "y": 416.33,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": 276.25,
+      "y": 406.54,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 212.51,
+      "y": 343.38,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 194.74,
+      "y": 319.84,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 218.28,
+      "y": 310.16,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 233.24,
+      "y": 326.27,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 282.41,
+      "y": 334.51,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 291.23,
+      "y": 336.14,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -201.4,
+      "y": 262.64,
+      "crossing": "traffic_signals",
+      "markings": "dots",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -219.86,
+      "y": 257.32,
+      "crossing": "traffic_signals",
+      "markings": "dots",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -257.48,
+      "y": 425.87,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -240.82,
+      "y": 334.14,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "give_way",
+      "x": 31.12,
+      "y": 23.91,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "give_way",
+      "x": 14.34,
+      "y": 163.82,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": -0.42,
+      "y": 190.99,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": -55.33,
+      "y": 180.79,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "crossing",
+      "x": -55.0,
+      "y": 178.2,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "give_way",
+      "x": -32.98,
+      "y": 179.91,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": -33.15,
+      "y": 190.98,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "crossing",
+      "x": 60.77,
+      "y": -113.15,
+      "crossing": "uncontrolled",
+      "markings": "surface",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "traffic_signals",
+      "x": 12.3,
+      "y": 289.29,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 10.83,
+      "y": 279.84,
+      "crossing": "traffic_signals",
+      "markings": "dots",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "give_way",
+      "x": 219.49,
+      "y": 211.49,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": 317.72,
+      "y": -154.75,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "give_way",
+      "x": 400.47,
+      "y": -185.91,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "give_way",
+      "x": 270.78,
+      "y": -300.91,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": 353.48,
+      "y": -332.8,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "give_way",
+      "x": 198.3,
+      "y": -280.2,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "give_way",
+      "x": 151.95,
+      "y": -374.59,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "crossing",
+      "x": 101.93,
+      "y": -363.4,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "give_way",
+      "x": 103.13,
+      "y": -360.03,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "give_way",
+      "x": 91.11,
+      "y": -348.18,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "crossing",
+      "x": 225.47,
+      "y": 324.76,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 213.4,
+      "y": 337.12,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 217.85,
+      "y": 312.94,
+      "crossing": "uncontrolled",
+      "markings": "dots",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "give_way",
+      "x": 242.1,
+      "y": -120.58,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "crossing",
+      "x": -456.84,
+      "y": 154.5,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -349.19,
+      "y": 203.26,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -33.37,
+      "y": 192.51,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 44.77,
+      "y": 167.97,
+      "crossing": "uncontrolled",
+      "markings": "surface",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -250.45,
+      "y": -89.1,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "give_way",
+      "x": -204.05,
+      "y": -210.03,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "forward"
+    },
+    {
+      "kind": "give_way",
+      "x": -246.65,
+      "y": -263.35,
+      "crossing": null,
+      "markings": null,
+      "stop": null,
+      "direction": "backward"
+    },
+    {
+      "kind": "crossing",
+      "x": -206.01,
+      "y": -212.82,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -250.14,
+      "y": -260.99,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": -318.05,
+      "y": -381.92,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 266.69,
+      "y": 410.24,
+      "crossing": null,
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 276.83,
+      "y": 402.58,
+      "crossing": null,
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    },
+    {
+      "kind": "crossing",
+      "x": 62.04,
+      "y": -206.42,
+      "crossing": "unmarked",
+      "markings": "no",
+      "stop": null,
+      "direction": null
+    }
+  ]
+}
