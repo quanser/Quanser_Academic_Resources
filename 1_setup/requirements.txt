@@ -17,7 +17,6 @@ colormath
 sounddevice
 vispy
 watchdog
-city_roads_southampton
 networkx
 osmnx
 pyproj
