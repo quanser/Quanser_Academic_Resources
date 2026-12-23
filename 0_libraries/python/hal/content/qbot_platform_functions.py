@@ -1,5 +1,9 @@
 import numpy as np
 import cv2
+import json
+import heapq
+import itertools
+import math
 
 from pal.products.qbot_platform import QBotPlatformDriver
 from pal.utilities.math import Calculus, Filter, wrap_to_pi
@@ -952,3 +956,250 @@ class QBPPositionControl:
             dt, currPos, prevWpt, currWpt = yield fwdSpdCmd, turnSpdCmd, pursuitPt
             fwdSpdCmd = 0
             turnSpdCmd = 0
+
+class QBPPlanning:
+    """Graph-search path planning functions for the QBot Platform.
+
+    Loads a warehouse graph exported as JSON ([nodes, edges]) and plans
+    paths between node IDs with a family of best-first search planners.
+    All planners share one search loop; they differ only in the priority
+    f(n) they use and in whether edges cost their length or count as one
+    hop each.
+
+    Node poses and waypoints are [x, y] in meters in the map frame.
+
+    Attributes
+    ----------
+    nodes : dict[int, ndarray]
+        Node ID -> [x, y] position (m).
+    edges : dict[int, dict]
+        Edge ID -> {"a", "b", "len", "waypoints"}, where waypoints is a
+        2 x M array of intermediate points ordered from node a to node b.
+    adjacency : dict[int, list[tuple[int, int, float]]]
+        Node ID -> list of (neighbor ID, edge ID, edge length) tuples.
+    """
+    def __init__(self):
+        self.nodes = {}
+        self.edges = {}
+        self.adjacency = {}
+
+    # ----------------------------------------------------------------------
+    # Loading
+    # ----------------------------------------------------------------------
+    def load_graph(self, path):
+        """Read the [nodes, edges] graph JSON and build lookup tables keyed
+        by ID. The tables are stored on the object and also returned.
+
+        Parameters
+        ----------
+        path : str
+            Path to the graph JSON file.
+
+        Returns
+        -------
+        tuple[dict, dict, dict] : (nodes, edges, adjacency)
+            See the class attributes for the structure of each table.
+        """
+        with open(path) as f:
+            nodesRaw, edgesRaw = json.load(f)
+
+        nodes = {n["id"]: np.array(n["pose"], dtype=float).reshape(2) for n in nodesRaw}
+        edges = {}
+        adjacency = {nid: [] for nid in nodes}
+        for e in edgesRaw:
+            a, b, w = e["nodeA"], e["nodeB"], float(e["len"])
+            edges[e["id"]] = {"a": a, "b": b, "len": w,
+                                "waypoints": np.array(e["waypoints"], dtype=float)}
+            adjacency[a].append((b, e["id"], w))    # undirected: add both ways
+            adjacency[b].append((a, e["id"], w))
+
+        self.nodes, self.edges, self.adjacency = nodes, edges, adjacency
+        return nodes, edges, adjacency
+
+    # ----------------------------------------------------------------------
+    # Heuristics
+    # ----------------------------------------------------------------------
+    def euclidean(self, n, goal):
+        """Euclidean (straight-line) distance (m) from node n to the goal node.
+        """
+        # Complete this function to calculate the Euclidean distance from 
+        # node n to the goal node. 
+        return 0
+
+    def zero(self, n, goal):
+        """Zero heuristic, which reduces A* to Dijkstra or breadth-first."""
+        return 0.0
+
+    # ----------------------------------------------------------------------
+    # Generic best-first search
+    # ----------------------------------------------------------------------
+    def best_first_search(self, startId, goalId, gWeight=1.0, hWeight=1.0,
+                            heuristic=None, unitCost=False):
+        """Best-first search from startId to goalId on the loaded graph,
+        using the priority f(n) = gWeight*g(n) + hWeight*h(n).
+
+        Parameters
+        ----------
+        startId : int
+            Start node ID.
+        goalId : int
+            Goal node ID.
+        gWeight : float
+            Weight on the cost-to-come g(n).
+        hWeight : float
+            Weight on the heuristic h(n).
+        heuristic : callable, optional
+            Function h(n, goal) -> float. Defaults to self.euclidean.
+        unitCost : bool
+            If True, every edge costs 1 so g(n) counts hops; otherwise
+            edges cost their length in meters.
+
+        Returns
+        -------
+        tuple[list, list, float, dict] : (nodePath, edgePath, cost, stats)
+            nodePath : list[int] or None
+                Node IDs from start to goal, or None if unreachable.
+            edgePath : list[int] or None
+                Edge IDs traversed, one fewer than nodePath.
+            cost : float
+                Path cost in meters, or in hops when unitCost is True.
+                math.inf if unreachable.
+            stats : dict
+                "expanded" (number of nodes expanded) and
+                "expansion_order" (list of node IDs in expansion order).
+        """
+        if heuristic is None:
+            heuristic = self.euclidean
+
+        tie = itertools.count()                     # breaks ties in f without comparing nodes
+        g = {startId: 0.0}
+        cameFrom = {startId: None}                  # nid -> (parent nid, edge id)
+        closed = set()
+        openHeap = [(hWeight * heuristic(startId, goalId), next(tie), startId)]
+        expanded = []
+
+        while openHeap:
+            # Complete the code below
+            # ======================= Step 4 =======================
+            # remove node u with the lowest f from the open set
+            # skip u if it is already in the closed set (stale heap entry)
+            # otherwise, add it to the closed set and the expanded list
+            _, _, u = None, None, None
+
+            # ======================= Step 5 =======================
+            # if (u is the goal node)
+                # -------------------- 5a --------------------
+                # nodePath, edgePath =
+
+                # -------------------- 5b --------------------
+            #   # build the path from goal to start
+
+                # -------------------- 5c --------------------
+            #   # reverse both lists to go from start to goal
+
+            #   # -------------------- 5d --------------------
+                # return None, None, None, {"expanded": len(expanded),
+            #                             "expansion_order": expanded}
+
+            # ======================= Step 6 =======================
+            # for v, eid, length in self.adjacency[u]:
+                # -------------------- 6a --------------------
+                # check if v is in the closed set
+
+                # -------------------- 6b --------------------
+                # gNew = g[u] + (1.0 if unitCost else length)   # BFS counts hops, others count meters
+
+                # -------------------- 6c --------------------
+                # if (cost to get to v through u is lower than 
+                #       current lowest cost to get to v found so far):
+                    #---------- i -----------
+                #   # update lowest cost to v
+
+                    #---------- ii ----------
+                    # set u as the parent node for the lowest cost to v
+
+                    #---------- iii ----------
+                    # compute the f for v
+
+                    #---------- iv -----------
+                #   # push an entry for v onto openHeap
+            # ======================================================
+
+        return None, None, math.inf, {"expanded": len(expanded),
+                                        "expansion_order": expanded}
+
+    # ----------------------------------------------------------------------
+    # Planner function wrappers
+    # ----------------------------------------------------------------------
+    # Complete the function wrappers below by passing in the appropriate 
+    # arguments to best_first_search
+
+    def bfs(self, startId, goalId):
+        """Breadth-first search"""
+        return self.best_first_search(startId, goalId)
+
+    def dijkstra(self, startId, goalId):
+        """Dijkstra's algorithm"""
+        return self.best_first_search(startId, goalId)
+
+    def astar(self, startId, goalId):
+        """A* search"""
+        return self.best_first_search(startId, goalId)
+
+    def weighted_astar(self, startId, goalId, w):
+        """Weighted A* search"""
+        return self.best_first_search(startId, goalId)
+
+    def greedy(self, startId, goalId):
+        """Greedy best-first search"""
+        return self.best_first_search(startId, goalId)
+
+    # ----------------------------------------------------------------------
+    # Measuring and following a path
+    # ----------------------------------------------------------------------
+    def path_length(self, edgePath):
+        """Driven length of a path in meters, whatever cost the planner
+        optimized. Returns math.inf if edgePath is None."""
+        if edgePath is None:
+            return math.inf
+        return sum(self.edges[eid]["len"] for eid in edgePath)
+
+    def path_to_waypoints(self, nodePath, edgePath):
+        """Stitch node positions and edge waypoints into one 2 x N array
+        from start to goal, reversing edges traversed from node b to node a.
+
+        Note that select_wp() in QBPPositionControl expects an N x 2 array,
+        so pass the transpose of this result to it.
+        """
+        pts = [self.nodes[nodePath[0]].reshape(2, 1)]
+        for u, eid in zip(nodePath[:-1], edgePath):
+            e = self.edges[eid]
+            wp = e["waypoints"] if e["a"] == u else e["waypoints"][:, ::-1]
+            v = e["b"] if e["a"] == u else e["a"]
+            pts += [wp, self.nodes[v].reshape(2, 1)]
+        return np.hstack(pts)
+
+    # ----------------------------------------------------------------------
+    # Exporting and loading waypoint files
+    # ----------------------------------------------------------------------
+    def export_waypoints(self, filepath, waypoints):
+        """Write a stitched 2 x N waypoint array to JSON as a list of [x, y]
+        pairs, in meters in the map frame, one waypoint per line:
+            [
+                [0.6, -0.3],
+                [0.61, -0.3],
+                ...
+            ]
+        json.load returns a list of [x, y] lists; load_waypoints() returns
+        the 2 x N numpy array instead.
+        """
+        lines = [f"  [{round(float(x), 4)}, {round(float(y), 4)}]"
+                    for x, y in zip(waypoints[0], waypoints[1])]
+        with open(filepath, "w") as f:
+            f.write("[\n" + ",\n".join(lines) + "\n]\n")
+
+    def load_waypoints(self, filepath):
+        """Read a file written by export_waypoints() and return a 2 x N
+        numpy array."""
+        with open(filepath) as f:
+            return np.array(json.load(f), dtype=float).reshape(-1, 2).T

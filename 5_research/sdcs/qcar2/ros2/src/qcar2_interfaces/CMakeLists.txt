@@ -8,6 +8,7 @@ endif()
 # find dependencies
 find_package(ament_cmake REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
+find_package(std_msgs REQUIRED)
 
 # Note that need to set the PYTHONPATH env var even after sourcing ROS2 from /opt/ros
 # For some reason the Python setuptools is not included in the ROS's Python path
@@ -16,6 +17,11 @@ find_package(rosidl_default_generators REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/MotorCommands.msg"
   "msg/BooleanLeds.msg"
+  "msg/LaneEstimate.msg"
+  "msg/Detection.msg"
+  "msg/Detections.msg"
+  "msg/BehaviourCommand.msg"
+  DEPENDENCIES std_msgs
 )
 
 if(BUILD_TESTING)

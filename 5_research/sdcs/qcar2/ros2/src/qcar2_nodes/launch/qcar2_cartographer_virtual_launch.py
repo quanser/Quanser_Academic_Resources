@@ -34,7 +34,7 @@ def generate_launch_description():
 
     qcar2_to_lidar_tf_node = Node(
             package='qcar2_nodes',
-            executable='fixed_lidar_frame_virtual',
+            executable='sensor_frame_transform_virtual',   # was fixed_lidar_frame_virtual, which is no longer built
             name='fixed_lidar_frame')
 
     configuration_basename_la = DeclareLaunchArgument(

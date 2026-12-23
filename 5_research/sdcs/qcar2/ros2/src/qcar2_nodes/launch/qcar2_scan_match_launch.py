@@ -32,7 +32,7 @@ def generate_launch_description():
     
     fixed_frame = Node(
             package='qcar2_nodes',
-            executable='fixed_lidar_frame',
+            executable='sensor_frame_transform',   # was fixed_lidar_frame, which is no longer built
             name='lidar_frame',
         )
 

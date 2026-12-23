@@ -1,0 +1,9 @@
+# YOLO perception (yolo_detector). Used by qcar2_autonomy_launch.py with perception:=yolo.
+
+yolo_detector:
+  ros__parameters:
+    # YOLO class ids to report. 2 car, 9 traffic light, 11 stop sign, 33 yield sign.
+    # Add 0 (person) if you want the obstacle behaviour to react to pedestrians.
+    classes: [2, 9, 11, 33]
+    confidence: 0.3
+    clipping_distance: 5.0      # m, depth beyond this is ignored

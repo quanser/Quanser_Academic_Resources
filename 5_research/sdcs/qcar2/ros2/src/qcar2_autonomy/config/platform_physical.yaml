@@ -1,0 +1,67 @@
+# Settings that belong to the physical QCar 2 and its cameras.
+# Loaded last by qcar2_autonomy_launch.py with platform:=physical, so these win.
+
+lane_detector:
+  ros__parameters:
+    # The lane camera is the front CSI camera by default (lane_camera:=csi). Its
+    # calibration comes from config/lane_homography_csi.yaml, written by
+    # `ros2 run qcar2_autonomy lane_calibrator`; the launch overrides the values below
+    # with it. Without that file the CSI lane detector gets no homography.
+    #
+    # The values below are the REALSENSE calibration (lane_camera:=realsense):
+    # image pixel -> base_link metres, row major. Calibrated 2026-12-17 on the physical
+    # car: camera pitch 2.8 deg down, yaw 1.1 deg left, height 0.175 m, lane_width 0.27,
+    # camera_x 0.20. Recalibrate if the camera moves.
+    homography: [-1.6428888e-05, -0.00091326696, -0.31937135,
+                 0.00083787063, 8.1472193e-07, -0.27840547,
+                 5.766796e-19, -0.0047740883, 1.0]
+    # middle of the yellow center line to the black/white road edge, measured on the mat
+    lane_width: 0.27
+    # RealSense: the nearest ground it sees is 0.59 m ahead of the rear axle (bottom
+    # image row); beyond ~1.3 m one image row covers more than 1 cm of floor. The CSI
+    # calibration file carries its own window.
+    bev_x_min: 0.62
+    bev_x_max: 1.30
+
+traffic_system_detector:
+  ros__parameters:
+    focal_length_px: 615.0      # RealSense D435 colour at 640x480; calibrate (see classical_vision.py)
+    depth_scale: 0.001          # RealSense depth units are millimetres
+
+path_follower:
+  ros__parameters:
+    # scale on the waypoints (x and y about the SDCS map origin) if your mat's size
+    # differs from hal's SDCSRoadMap; 1.0 = the map as defined. The pose is not
+    # scaled. Live: ros2 param set /path_follower path_scale 0.98
+    path_scale: 1.0
+    # driving speed [m/s] when a route is started by hand; the trip planner sets
+    # its ride_speed (0.5) on each ride. Live: ros2 param set /path_follower desired_speed "[0.4]"
+    desired_speed: [0.5]
+    # camera lane centering. Has no effect until lane_detector has a homography
+    # (ros2 run qcar2_autonomy lane_calibrator); then it only acts on a confident
+    # lane estimate that agrees with the map within lane_max_disagreement.
+    lane_correction_enable: true
+    # camera position correction: on straights with both lines seen, learn the
+    # SLAM pose's offset from the lane the camera sees (start placement, drift)
+    # and add it to the pose the controller uses. Off: ros2 param set
+    # /path_follower pose_correction_enable false (also clears the offset)
+    pose_correction_enable: true
+    # LiDAR obstacle avoidance: an object in the car's lane ahead is passed in the
+    # neighbouring lane when that lane is free, otherwise the car stops where it can
+    # still pull out. Launch with obstacle_avoidance:=true, or live:
+    #   ros2 param set /path_follower obstacle_avoidance_enable true
+    # Tuning (obstacle_*): pass_offset 0.27 m (one lane, + = left), pass_side
+    # left/right/auto, ramp_length 1.0 m, detect_distance 2.0 m, speed_factor 0.6.
+    obstacle_avoidance_enable: false
+    # steering (live: ros2 param set /path_follower stanley_gain 4.0). The debug
+    # image's CORRECTION line shows the command as `steer`; at +/-0.60 it is at the limit.
+    steering_controller: stanley     # or pure_pursuit (the original controller)
+    stanley_gain: 3.0                # cross-track gain; raise if the car runs wide, lower if it weaves
+    stanley_softening: 0.3           # m/s; keeps the cross-track term gentle at low speed
+    max_steering_angle: 0.6          # rad, where Quanser's QCar drivers clip the command
+    steering_yaw_damping: 0.087      # on the yaw-rate error (both controllers); raise if it weaves
+    # pure pursuit only:
+    steering_gain: 1.2               # x pure pursuit angle
+    lookahead_min: 0.512             # m
+    # The SLAM pose is in road map coordinates (from start_node), the same as the
+    # waypoints, so no alignment offsets are needed.

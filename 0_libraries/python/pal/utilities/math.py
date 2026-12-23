@@ -321,15 +321,13 @@ class Calculus:
         Multiple integrators can be defined for different signals.
         Do not use the same handle to integrate different value signals.
         """
-        self.saturation = saturation
         while True:
             x = yield integrand
-            if self.saturation is None:
-                integrand = integrand + x * dt
+            temp = integrand + x* dt
+            if saturation is None:
+                integrand = temp
             else:
-                temp = integrand + x * dt
-                if temp < saturation and temp > -saturation:
-                    integrand = temp
+                integrand = np.clip(temp, -saturation, saturation)
 
     def integrator_variable(self, dt, integrand=0, minSaturation=-np.inf, maxSaturation=np.inf):
         """Iterative numerical integrator.
@@ -457,6 +455,36 @@ class Filter:
             x = yield output
             temp = myFIrstIntegrator.send(wn * ( x - output - 2*zeta*temp ) )
             output = mySecondIntegrator.send(wn * temp)
+
+    def low_pass_second_order_variable(self, wn, dt, zeta=1, x0=0):
+            """Standard second order low pass filter.
+    
+            Provide the filter frequency (rad/s), sample time (s), and
+            use the .send(value) method to filter.
+    
+            For example:
+    
+            .. code-block:: python
+    
+                myFilter = filter().low_pass_second_order(20, 0.01)
+                valueFiltered = next(myFilter)
+                while True:
+                    value = some_random_function()
+                    valueFiltered = myFilter.send(value)
+    
+            Multiple filters can be defined for different signals.
+            Do not use the same handle to filter different signals.
+            """
+            output = x0
+            temp = 0
+            firstIntegrator = Calculus().integrator_variable(dt, integrand=0)
+            secondIntegrator = Calculus().integrator_variable(dt, integrand=x0)
+            next(firstIntegrator)
+            next(secondIntegrator)
+            while True:
+                x,dt = yield output
+                temp = firstIntegrator.send(((wn * ( x - output - 2*zeta*temp ) ),dt))
+                output = secondIntegrator.send(((wn * temp),dt))
 
     def complimentary_filter(self, kp, ki, dt, x0=0):
         """Complementary filter based rate and correction signal

@@ -1,0 +1,40 @@
+# slam_stream_bridge: client of the LiDAR_SLAM_stream real-time model.
+# Stream layout: docs/LiDAR_SLAM_stream_protocol.md
+slam_stream_bridge:
+  ros__parameters:
+    uri: "tcpip://localhost:18999"   # Stream Server block in LiDAR_SLAM_stream.slx
+    send_rate: 100.0                 # Hz, scan + odometry packets sent to the model
+
+    # LiDAR -> car frame. The lidar node publishes /scan in base_scan, which
+    # sensor_frame_transform rotates by -pi about z from base_link. The model
+    # wants counter-clockwise angles in the car frame (LIDAR_TH = 0).
+    lidar_yaw: -3.14159265359
+    reverse_capture_order: true      # lidar node reverses the RPLidar order; undo it
+    range_min: 0.20                  # model P.R_MIN [m]
+    range_max: 10.0                  # model P.R_MAX [m]
+    scan_timeout: 0.3                # s; older scans are sent with count = 0
+
+    # odometry sent to the model
+    encoder_to_mps: 6.865916e-06   # (1/(720*4)) * (13*19)/(70*37) * 2*pi*0.033
+    gyro_scale: 1.0                  # /qcar2_imu angular_velocity.z -> rad/s
+    max_steering: 0.6                # rad, clamp on the commanded steering sent (path follower max_steering_angle)
+
+    # pose output
+    pose_point_offset_x: 0.12765     # model P.OUT_X: model pose point ahead of the rear axle [m]
+    # start pose in SDCS road map coordinates [x, y, theta]. The launch files set
+    # it from start_node (SDCSRoadMap node pose); [0, 0, 0] = start-relative frame.
+    start_pose: [0.0, 0.0, 0.0]
+    start_point_x: 0.0               # point of the car placed on the node, m ahead of the rear axle (0 = rear axle)
+    frame_id: "map"
+    child_frame_id: "base_link"      # rear axle, same as the rest of the stack
+    publish_tf: true                 # map -> base_link (do not run cartographer at the same time)
+    pose_timeout: 0.5                # s, warn when the model stops answering
+
+    # reset: value 1005 of the packet enables the model's filter and SLAM (1 = run).
+    # `ros2 param set /slam_stream_bridge reset true` (or the ~/reset service) sends
+    # 0 for reset_hold, then 1: the model restarts from the start pose.
+    reset_input: true                # false: old 1004-value model without the enable input
+    reset_hold: 0.3                  # s at enable = 0 (SLAM runs at 15 Hz)
+    reset_settle: 0.2                # s after re-enabling before poses are published again
+    # start_node / node_poses are set by the launch file; changing start_node or
+    # start_pose at runtime applies at the next reset

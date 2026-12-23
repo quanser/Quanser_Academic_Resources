@@ -231,9 +231,16 @@ int main(int argc, char ** argv)
                         RCLCPP_ERROR(node->get_logger(), "Error reading image: %d -> %s", result, error_message);
                     }
 
-                    // Try to send the same frame as last time
-                    msg = cv_bridge::CvImage(hdr, sensor_msgs::image_encodings::MONO8, image_matrix).toImageMsg();
-                    image_pub.publish(msg);
+                    // Try to send the same frame as last time (BGR, like the frames
+                    // above), but never an empty image before the first frame:
+                    // subscribers such as the lane detector cannot use one.
+                    if (!image_matrix.empty())
+                    {
+                        msg = cv_bridge::CvImage(hdr, sensor_msgs::image_encodings::BGR8, image_matrix).toImageMsg();
+                        msg->header.stamp = node->get_clock()->now();
+                        msg->header.frame_id = "csi_image";
+                        image_pub.publish(msg);
+                    }
                 }
 
                 try

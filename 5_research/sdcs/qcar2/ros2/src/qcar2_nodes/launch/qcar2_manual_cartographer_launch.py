@@ -32,7 +32,7 @@ def generate_launch_description():
         )
     )
 
-     configuration_basename_la = DeclareLaunchArgument(
+    configuration_basename_la = DeclareLaunchArgument(
             'configuration_basename',
             default_value='qcar2_2d.lua',
             description='Name of LUA file for cartographer')

@@ -3,8 +3,9 @@
 import subprocess
 
 from launch import LaunchDescription
-from launch.actions import (ExecuteProcess, LogInfo, RegisterEventHandler, OpaqueFunction, TimerAction)
-from launch.substitutions import PathJoinSubstitution
+from launch.actions import (DeclareLaunchArgument, ExecuteProcess, LogInfo, RegisterEventHandler, OpaqueFunction, TimerAction)
+from launch.conditions import IfCondition
+from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
 from launch.event_handlers import (OnProcessExit, OnProcessStart)
 
 from launch_ros.actions import Node
@@ -28,7 +29,8 @@ def generate_launch_description():
                         {"frame_width_rgb":640},
                         {"frame_height_rgb":480},
                         {"frame_width_depth":640},
-                        {"frame_height_depth":480}]
+                        {"frame_height_depth":480}],
+            condition=IfCondition(LaunchConfiguration('use_rgbd'))
         )
     
     csi_camera_node = Node(
@@ -50,7 +52,14 @@ def generate_launch_description():
 
         )
      
+    # yolo_detector reads the virtual RealSense itself; launch with
+    # use_rgbd:=false when running it, so the two do not fight over the camera
+    use_rgbd_arg = DeclareLaunchArgument(
+            'use_rgbd', default_value='true',
+            description='Start the RealSense RGBD node (not together with yolo_detector)')
+
     return LaunchDescription([
+        use_rgbd_arg,
         lidar_node,
         realsense_camera_node,
         csi_camera_node,
