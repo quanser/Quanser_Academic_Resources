@@ -247,9 +247,13 @@ class RGBD: public rclcpp::Node
                     RCLCPP_ERROR(this->get_logger(), "Error getting frame from rgb stream: %d -> %s", result, error_message);
                 }
 
-                    // Try to send the same frame as last time
-                    msg = cv_bridge::CvImage(hdr, sensor_msgs::image_encodings::BGR8, color_matrix).toImageMsg();
-                    rgb_pub_.publish(*msg);
+                    // Try to send the same frame as last time (none before the first
+                    // frame arrives: an empty image crashes subscribers that use OpenCV)
+                    if (!color_matrix.empty())
+                    {
+                        msg = cv_bridge::CvImage(hdr, sensor_msgs::image_encodings::BGR8, color_matrix).toImageMsg();
+                        rgb_pub_.publish(*msg);
+                    }
             }
 
             // Depth stream
@@ -286,9 +290,12 @@ class RGBD: public rclcpp::Node
                             RCLCPP_ERROR(this->get_logger(), "Error getting frame from depth stream: %d -> %s", result, error_message);
                         }
 
-                        // Try to send the same frame as last time
-                        msg = cv_bridge::CvImage(hdr, sensor_msgs::image_encodings::MONO16, depth_matrix).toImageMsg();
-                        depth_pub_.publish(*msg);
+                        // Try to send the same frame as last time (none before the first frame)
+                        if (!depth_matrix.empty())
+                        {
+                            msg = cv_bridge::CvImage(hdr, sensor_msgs::image_encodings::MONO16, depth_matrix).toImageMsg();
+                            depth_pub_.publish(*msg);
+                        }
                     }
 
         }

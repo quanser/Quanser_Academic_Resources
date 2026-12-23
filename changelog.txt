@@ -1,6 +1,13 @@
 ==========================================================================================================
 Change Log for releases after 2025:
 ==========================================================================================================
+Release (2026-12-23):
+- Release of 3_Robotics\sp2_surveying\l4_path_planning
+- Updated QCar 2 localization example and updated waypoint navigation
+- Updated Aero 2 gain scheduling lab activity
+- Initial release of QArm Research content including matlab/python research examples
+- Updated to product documentation
+
 Release (2026-12-01):
 - Inclusion of Claude Code examples for QLabs worlds
 - minor change to qbp path nav lab

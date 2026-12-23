@@ -45,7 +45,7 @@ def generate_launch_description():
 
     qcar2_sensor_tf_node = Node(
         package='qcar2_nodes',
-        executable='fixed_lidar_frame',
+        executable='sensor_frame_transform',   # was fixed_lidar_frame, which is no longer built
         name='fixed_lidar_frame')
 
     return LaunchDescription([

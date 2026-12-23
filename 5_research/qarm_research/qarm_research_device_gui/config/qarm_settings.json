@@ -1,0 +1,104 @@
+{
+  "_notes": [
+    "QAR System Utility start-up settings. Restart the GUI after editing.",
+    "Angles are in degrees. joints.home_deg MUST be set to the real QArm Research home pose:",
+    "while it is null, Home and Send Command are disabled.",
+    "joints.startup_deg is where the sliders start: \"home\" or a list of 6 angles.",
+    "network.qarm_sbc_ip is the SBC in the QArm (ROS 2 pack/unpack only).",
+    "network.quarc_host is the NVIDIA computer running the QUARC model; use localhost when the GUI runs on it.",
+    "{sbc_ip} and {quarc_host} in URIs are replaced with the values above.",
+    "feedback: layout of the 37-value buffer the QUARC stream app sends back (indices are 0-based).",
+    "feedback.joint_offset_deg is added to the measured DH angles to convert them to command angles.",
+    "stream: the GUI sends 47 doubles = 46 QArm commands (from command_offset) + the echoed model time at loopback_index.",
+    "gripper.position_min / position_max are the gripper slider bounds (gripper.position is the start-up value)."
+  ],
+
+  "network": {
+    "qarm_sbc_ip": "192.168.10.20",
+    "quarc_host": "localhost"
+  },
+
+  "stream": {
+    "uri": "tcpip://{quarc_host}:18888",
+    "role": "client",
+    "send_rate_hz": 50,
+    "send_buffer_size": 47,
+    "command_offset": 0,
+    "loopback_index": 46,
+    "connect_timeout_s": 15.0
+  },
+
+  "feedback": {
+    "read_on_connect": true,
+    "load_targets_on_connect": true,
+    "buffer_size": 37,
+    "joint_angles_index": 6,
+    "gripper_position_index": 33,
+    "collision_index": 34,
+    "model_time_index": 36,
+    "joint_offset_deg": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "poll_rate_hz": 30,
+    "stale_after_s": 1.0
+  },
+
+  "joints": {
+    "names": ["Joint 1", "Joint 2", "Joint 3", "Joint 4", "Joint 5", "Joint 6"],
+    "limits_deg": [
+      [-180.0, 180.0],
+      [45, 120],
+      [-180.0, 180.0],
+      [40.0, 220.0],
+      [0, 360],
+      [-180.0, 180.0]
+    ],
+    "home_deg": [0, 90,-90, 180, 90, 0],
+    "startup_deg": "home"
+  },
+
+  "motion": {
+    "joint_speed_limit": 0.5,
+    "joint_accel_limit": 1.0
+  },
+
+  "gripper": {
+    "position": 0.0,
+    "position_min": 0.0,
+    "position_max": 1.0,
+    "position_unit": "",
+    "current": 0.0
+  },
+
+  "advanced": {
+    "gripper_leds_rgb": [0.0, 0.0, 0.0],
+    "base_leds_rgb": [0.0, 0.0, 0.0],
+    "end_effector_offset": 0.0,
+    "base_collision_box": [2.0, 2.0, 0.025]
+  },
+
+  "camera": {
+    "device_id": "0",
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "no_frame_timeout_s": 3.0,
+    "fps_ok_threshold": 0.8,
+    "rotate_deg": 270
+  },
+
+  "quarc": {
+    "quarc_run": "quarc_run",
+    "target_uri": "tcpip://{quarc_host}:17000",
+    "model_uri": "tcpip://{quarc_host}:17001?retries=10",
+    "model_name": "QArm_Research_Stream_Interface",
+    "model_ext": ".rt-linux_qbrain",
+    "model_args": ["-stream_port", "{stream_port}"],
+    "startup_timeout_s": 20.0,
+    "quit_timeout_s": 20.0,
+    "quit_before_start": true,
+    "quit_on_exit": true
+  },
+
+  "safety": {
+    "confirm_first_send": true
+  }
+}

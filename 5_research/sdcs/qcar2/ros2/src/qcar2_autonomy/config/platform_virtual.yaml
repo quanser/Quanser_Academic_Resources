@@ -1,0 +1,22 @@
+# Settings that belong to the virtual QCar 2 in QLabs.
+# Loaded last by qcar2_autonomy_launch.py with platform:=virtual, so these win.
+
+lane_detector:
+  ros__parameters:
+    # Calibrate in QLabs the same way as on the car (the virtual camera differs).
+    # PLACEHOLDER: all zeros means the lane detector publishes valid=false.
+    homography: [0.0, 0.0, 0.0,
+                 0.0, 0.0, 0.0,
+                 0.0, 0.0, 1.0]
+
+traffic_system_detector:
+  ros__parameters:
+    focal_length_px: 615.0      # not measured for the QLabs camera yet; calibrate
+    depth_scale: 0.001
+
+path_follower:
+  ros__parameters:
+    path_scale: 1.0             # road map scale, see platform_physical.yaml
+    obstacle_avoidance_enable: false   # LiDAR obstacle avoidance, see platform_physical.yaml
+    # Localization: LiDAR_SLAM_stream built for Ubuntu x86_64 (rt_models/
+    # LiDAR_SLAM_stream.rt-linux_x86_64), pose in road map coordinates from start_node.

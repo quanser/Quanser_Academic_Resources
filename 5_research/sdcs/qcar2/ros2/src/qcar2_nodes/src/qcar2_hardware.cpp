@@ -70,7 +70,7 @@ public:
         this->declare_parameter("device_type", device_type, param_desc);
 
         param_desc.description = "LED Strip Color";
-        param_desc.additional_constraints = "This parameter allows you to set the LEDs for the QCar2";
+        param_desc.additional_constraints = "This parameter allows you to set the LEDs for the QCar2. 0 red, 1 green, 2 blue, 3 yellow, 4 cyan, 5 magenta, 6 orange";
         this->declare_parameter("led_color_id", 0, param_desc);
 
 
@@ -321,6 +321,8 @@ private:
             {color_value = { 0, 255, 255 };}
         if (led_color_id == 5)
             {color_value = { 255, 0, 255 };}
+        if (led_color_id == 6)
+            {color_value = { 255, 100, 0 };}
 
         // { 255, 0, 0 };        /* LED #0: red     */
         // { 0, 255, 0 },        /* LED #1: green   */
@@ -328,6 +330,7 @@ private:
         // { 255, 255, 0 },      /* LED #3: yellow  */
         // { 0, 255, 255 },      /* LED #4: cyan    */
         // { 255, 0, 255 },      /* LED #5: magenta */
+        // { 255, 100, 0 },      /* LED #6: orange (green kept low: these LEDs read green-heavy) */
 
         for(int i = 0; i < LED_STRIP_SIZE; i++)
         {

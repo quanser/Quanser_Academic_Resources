@@ -1,9 +1,10 @@
 bt_navigator:
   ros__parameters:
-    use_sim_time: false
+    use_sim_time: true
 
 controller_server:
   ros__parameters:
+    enable_stamped_cmd_vel: true  # ADDED: explicit Jazzy/Kilted compatibility
     odom_topic: "odom"
     odom_frame_id: "odom"
     base_frame_id: "base_link"  
@@ -52,6 +53,15 @@ controller_server:
       min_distance_to_obstacle: 0.0
       stateful: true
 
+# ADDED: use stamped commands for both ROS 2 Jazzy and Kilted
+behavior_server:
+  ros__parameters:
+    enable_stamped_cmd_vel: true
+
+velocity_smoother:
+  ros__parameters:
+    enable_stamped_cmd_vel: true
+
 planner_server:
   ros__parameters:
     expected_planner_frequency: 10.0
@@ -71,6 +81,8 @@ map_server:
 global_costmap:
   global_costmap:
     ros__parameters:
+      # Sim time jumps from 0 when /clock arrives, which would expire the 60 s default
+      initial_transform_timeout: 1000000.0
       global_frame: map
       robot_base_frame: base_link
       use_sim_time: true
@@ -99,6 +111,8 @@ global_costmap:
 local_costmap:
   local_costmap:
     ros__parameters:
+      # Sim time jumps from 0 when /clock arrives, which would expire the 60 s default
+      initial_transform_timeout: 1000000.0
       global_frame: map
       robot_base_frame: base_link
       rolling_window: true
@@ -124,6 +138,7 @@ local_costmap:
 
 docking_server:
   ros__parameters:
+    enable_stamped_cmd_vel: true  # ADDED: explicit Jazzy/Kilted compatibility
     controller_frequency: 50.0
     initial_perception_timeout: 5.0
     wait_charge_timeout: 5.0
@@ -199,7 +214,7 @@ collision_monitor:
     source_timeout: 5.0
     base_shift_correction: True
     stop_pub_timeout: 2.0
-    enable_stamped_cmd_vel: True  # False for Jazzy or older
+    enable_stamped_cmd_vel: true  # UPDATED COMMENT: explicitly true for both Jazzy and Kilted
     use_realtime_priority: false
     polygons: ["PolygonStop", "PolygonSlow", "FootprintApproach"]
     PolygonStop:

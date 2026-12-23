@@ -1,0 +1,65 @@
+# Behaviour planner parameters (defaults match autonomy/behaviours.py).
+# Change live with:  ros2 param set /behaviour_planner <behaviour>.<parameter> <value>
+# Distances are metres from the RealSense camera as YOLO + depth measures them,
+# so tune stop distances on the real mat.
+
+behaviour_planner:
+  ros__parameters:
+    rate: 20.0
+
+    perception_watchdog:
+      required: true   # stop when the detector goes quiet
+      timeout: 1.0   # s
+      speed_factor: 0.0   # what to do when it does (0 = stop)
+
+    obstacle:
+      labels: ["car", "person"]
+      min_confidence: 0.5
+      lane_half_width: 0.2   # |x_center - 0.5| below this counts as in our lane
+      stop_distance: 0.45   # m
+      slow_distance: 1.0   # m
+      min_follow_factor: 0.3
+      clear_time: 1.0   # s without a blocking object before moving again
+
+    traffic_light:
+      min_confidence: 0.5
+      detect_distance: 1.5   # m, start reacting
+      stop_distance: 0.9   # m, stop when the light is this close
+      approach_speed_factor: 0.5
+      yellow_commit_distance: 0.6   # closer than this on yellow: keep going
+      green_confirm_time: 0.2   # s of continuous green before moving
+      lost_timeout: 3.0   # s without seeing the light while stopped: go
+      cooldown_time: 3.0   # s ignoring lights after passing one
+      confirm_time: 0.3   # s of continuous red/yellow before reacting
+
+    stop_sign:
+      min_confidence: 0.6
+      approach_distance: 1.2   # m, start slowing
+      stop_distance: 0.55   # m, stop here
+      approach_speed_factor: 0.5
+      stopped_speed: 0.03   # m/s, counts as a full stop
+      max_stopping_time: 2.0   # s, start the hold anyway if speed never reads ~0
+      hold_time: 3.0   # s of full stop
+      cooldown_time: 4.0   # s ignoring stop signs after leaving one
+      lost_timeout: 0.6   # s, sign gone from view while approaching
+      lost_stop_margin: 0.25   # m, if it vanished this close to stop_distance, stop anyway
+
+    yield:
+      min_confidence: 0.6
+      detect_distance: 0.9   # m
+      speed_factor: 0.4
+      min_time: 1.5   # s spent yielding at least
+      lost_timeout: 0.6   # s after the sign leaves view before we are done
+      conflict_labels: ["car"]
+      conflict_distance: 1.0   # m, a car this close while yielding = stop
+      conflict_clear_time: 0.5   # s
+      cooldown_time: 4.0
+
+    intersection:
+      turn_threshold: 0.35   # rad of path heading change ahead
+      speed_factor: 0.75
+
+path_follower:
+  ros__parameters:
+    use_behaviour_planner: true   # false = old behaviour, obeys /motion_enable instead
+    behaviour_timeout: 0.5        # s without a command before the car is held stopped

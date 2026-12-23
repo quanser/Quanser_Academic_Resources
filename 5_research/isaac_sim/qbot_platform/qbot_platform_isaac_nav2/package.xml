@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-  <name>qbot_platform_issac_nav2</name>
+  <name>qbot_platform_isaac_nav2</name>
   <version>0.0.0</version>
   <description>TODO: Package description</description>
   <maintainer email="joseph.shu@quanser.com">Joseph Shu</maintainer>

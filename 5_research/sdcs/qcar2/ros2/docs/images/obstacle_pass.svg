@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 355" width="960" height="355" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15">
+<title>Passing an obstacle</title><desc>The route is shifted one lane to the left over a smooth ramp, held past the obstacle and ramped back</desc><defs>
+<marker id="i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2933"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a8a4a"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5179e"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+</defs><rect x="0.5" y="0.5" width="959" height="354" rx="6" fill="#fff" stroke="#c9d0d7"/>
+<rect x="30.0" y="63.9" width="896.0" height="141.5" fill="#e3e7eb" stroke="none"/>
+<line x1="30.0" y1="63.9" x2="926.0" y2="63.9" stroke="#9aa5b1" stroke-width="3"/>
+<line x1="30.0" y1="205.4" x2="926.0" y2="205.4" stroke="#9aa5b1" stroke-width="3"/>
+<line x1="30.0" y1="134.6" x2="926.0" y2="134.6" stroke="#d9a400" stroke-width="3" stroke-dasharray="14 9"/>
+<line x1="30.0" y1="170.0" x2="926.0" y2="170.0" stroke="#6b7785" stroke-width="1.8" stroke-dasharray="5 5"/>
+<path d="M47.0 195.2 L158.4 195.2 L158.4 144.8 L47.0 144.8 Z" fill="#f4f7fa" stroke="#1f2933" stroke-width="1.8" stroke-linejoin="round" opacity="0.92"/>
+<path d="M60.7 193.6 L77.9 193.6 L77.9 187.3 L60.7 187.3 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M60.7 152.7 L77.9 152.7 L77.9 146.4 L60.7 146.4 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M127.7 193.6 L145.0 193.6 L145.0 187.3 L127.7 187.3 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M127.7 152.7 L145.0 152.7 L145.0 146.4 L127.7 146.4 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<rect x="449.2" y="150.3" width="39.3" height="39.3" fill="#b07a45" stroke="#1f2933"/>
+<path d="M30.0 170.0 L33.7 170.0 L37.5 170.0 L41.2 170.0 L45.0 170.0 L48.7 170.0 L52.5 170.0 L56.2 170.0 L60.0 170.0 L63.7 170.0 L67.5 170.0 L71.2 170.0 L75.0 170.0 L78.7 170.0 L82.5 170.0 L86.2 170.0 L90.0 170.0 L93.7 170.0 L97.5 170.0 L101.2 170.0 L105.0 170.0 L108.7 170.0 L112.5 170.0 L116.2 170.0 L120.0 170.0 L123.7 170.0 L127.5 170.0 L131.2 170.0 L135.0 170.0 L138.7 170.0 L142.5 170.0 L146.2 170.0 L150.0 170.0 L153.7 169.9 L157.5 169.8 L161.2 169.5 L165.0 169.3 L168.7 168.9 L172.5 168.5 L176.2 168.0 L180.0 167.4 L183.7 166.8 L187.5 166.1 L191.2 165.3 L195.0 164.5 L198.7 163.6 L202.5 162.7 L206.2 161.7 L210.0 160.7 L213.7 159.5 L217.5 158.4 L221.2 157.2 L225.0 155.9 L228.7 154.7 L232.5 153.3 L236.2 152.0 L240.0 150.6 L243.7 149.1 L247.4 147.7 L251.2 146.2 L254.9 144.6 L258.7 143.1 L262.4 141.6 L266.2 140.0 L269.9 138.4 L273.7 136.8 L277.4 135.2 L281.2 133.7 L284.9 132.1 L288.7 130.5 L292.4 128.9 L296.2 127.4 L299.9 125.8 L303.7 124.3 L307.4 122.8 L311.2 121.3 L314.9 119.8 L318.7 118.4 L322.4 117.0 L326.2 115.6 L329.9 114.3 L333.7 113.0 L337.4 111.8 L341.2 110.6 L344.9 109.5 L348.7 108.4 L352.4 107.3 L356.2 106.3 L359.9 105.4 L363.7 104.6 L367.4 103.7 L371.2 103.0 L374.9 102.3 L378.7 101.7 L382.4 101.2 L386.2 100.7 L389.9 100.3 L393.7 99.9 L397.4 99.7 L401.2 99.5 L404.9 99.3 L408.7 99.3 L412.4 99.3 L416.2 99.3 L419.9 99.3 L423.7 99.3 L427.4 99.3 L431.2 99.3 L434.9 99.3 L438.7 99.3 L442.4 99.3 L446.2 99.3 L449.9 99.3 L453.7 99.3 L457.4 99.3 L461.1 99.3 L464.9 99.3 L468.6 99.3 L472.4 99.3 L476.1 99.3 L479.9 99.3 L483.6 99.3 L487.4 99.3 L491.1 99.3 L494.9 99.3 L498.6 99.3 L502.4 99.3 L506.1 99.3 L509.9 99.3 L513.6 99.3 L517.4 99.3 L521.1 99.3 L524.9 99.3 L528.6 99.3 L532.4 99.3 L536.1 99.3 L539.9 99.3 L543.6 99.3 L547.4 99.3 L551.1 99.3 L554.9 99.3 L558.6 99.3 L562.4 99.3 L566.1 99.3 L569.9 99.3 L573.6 99.3 L577.4 99.3 L581.1 99.3 L584.9 99.3 L588.6 99.3 L592.4 99.3 L596.1 99.3 L599.9 99.4 L603.6 99.5 L607.4 99.8 L611.1 100.1 L614.9 100.4 L618.6 100.9 L622.4 101.4 L626.1 102.0 L629.9 102.6 L633.6 103.3 L637.4 104.1 L641.1 104.9 L644.9 105.8 L648.6 106.8 L652.4 107.8 L656.1 108.8 L659.9 109.9 L663.6 111.1 L667.4 112.3 L671.1 113.6 L674.8 114.9 L678.6 116.2 L682.3 117.6 L686.1 119.0 L689.8 120.4 L693.6 121.9 L697.3 123.4 L701.1 124.9 L704.8 126.5 L708.6 128.0 L712.3 129.6 L716.1 131.2 L719.8 132.7 L723.6 134.3 L727.3 135.9 L731.1 137.5 L734.8 139.1 L738.6 140.7 L742.3 142.2 L746.1 143.8 L749.8 145.3 L753.6 146.8 L757.3 148.3 L761.1 149.7 L764.8 151.1 L768.6 152.5 L772.3 153.9 L776.1 155.2 L779.8 156.5 L783.6 157.7 L787.3 158.9 L791.1 160.0 L794.8 161.1 L798.6 162.1 L802.3 163.1 L806.1 164.0 L809.8 164.9 L813.6 165.7 L817.3 166.4 L821.1 167.1 L824.8 167.7 L828.6 168.2 L832.3 168.7 L836.1 169.1 L839.8 169.4 L843.6 169.7 L847.3 169.8 L851.1 170.0 L854.8 170.0 L858.6 170.0 L862.3 170.0 L866.1 170.0 L869.8 170.0 L873.6 170.0 L877.3 170.0 L881.1 170.0 L884.8 170.0 L888.5 170.0 L892.3 170.0 L896.0 170.0 L899.8 170.0 L903.5 170.0 L907.3 170.0 L911.0 170.0 L914.8 170.0 L918.5 170.0 L922.3 170.0 L926.0 170.0" fill="none" stroke="#b5179e" stroke-width="3.8" stroke-linejoin="round" opacity="1" marker-end="url(#m)"/>
+<path d="M398.6 124.4 L510.0 124.4 L510.0 74.1 L398.6 74.1 Z" fill="none" stroke="#6b7785" stroke-width="1.8" stroke-linejoin="round" opacity="0.92" stroke-dasharray="5 4"/>
+<path d="M412.3 122.8 L429.5 122.8 L429.5 116.6 L412.3 116.6 Z" fill="#6b7785" stroke="#6b7785" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M412.3 82.0 L429.5 82.0 L429.5 75.7 L412.3 75.7 Z" fill="#6b7785" stroke="#6b7785" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M479.3 122.8 L496.6 122.8 L496.6 116.6 L479.3 116.6 Z" fill="#6b7785" stroke="#6b7785" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M479.3 82.0 L496.6 82.0 L496.6 75.7 L479.3 75.7 Z" fill="#6b7785" stroke="#6b7785" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<text x="720.4" y="195.9" fill="#6b7785" text-anchor="start" font-size="13">original route</text>
+<text x="41.2" y="85.9" fill="#6b7785" text-anchor="start" font-size="13">passing lane (oncoming)</text>
+<text x="495.5" y="185.2" fill="#1f2933" text-anchor="start" font-size="14">obstacle</text>
+<text x="776.7" y="93.3" fill="#b5179e" text-anchor="middle" font-size="15" font-weight="600">shifted route</text>
+<line x1="894.6" y1="99.3" x2="894.6" y2="170.0" stroke="#c62828" stroke-width="2" marker-start="url(#r)" marker-end="url(#r)"/>
+<text x="887.6" y="152.6" fill="#c62828" text-anchor="end" font-size="15">0.27 m</text>
+<line x1="147.9" y1="209.4" x2="147.9" y2="267.4" stroke="#6b7785" stroke-width="1"/>
+<line x1="409.9" y1="209.4" x2="409.9" y2="267.4" stroke="#6b7785" stroke-width="1"/>
+<line x1="449.2" y1="209.4" x2="449.2" y2="267.4" stroke="#6b7785" stroke-width="1"/>
+<line x1="488.5" y1="209.4" x2="488.5" y2="267.4" stroke="#6b7785" stroke-width="1"/>
+<line x1="593.3" y1="209.4" x2="593.3" y2="267.4" stroke="#6b7785" stroke-width="1"/>
+<line x1="855.3" y1="209.4" x2="855.3" y2="267.4" stroke="#6b7785" stroke-width="1"/>
+<line x1="147.9" y1="233.4" x2="409.9" y2="233.4" stroke="#1f2933" stroke-width="1.6" marker-start="url(#i)" marker-end="url(#i)"/>
+<text x="278.9" y="255.4" fill="#1f2933" text-anchor="middle" font-size="15">ramp out 1.0 m</text>
+<line x1="409.9" y1="233.4" x2="449.2" y2="233.4" stroke="#1f2933" stroke-width="1.6" marker-start="url(#i)" marker-end="url(#i)"/>
+<text x="429.6" y="255.4" fill="#1f2933" text-anchor="middle" font-size="15">0.15</text>
+<line x1="488.5" y1="233.4" x2="593.3" y2="233.4" stroke="#1f2933" stroke-width="1.6" marker-start="url(#i)" marker-end="url(#i)"/>
+<text x="540.9" y="255.4" fill="#1f2933" text-anchor="middle" font-size="15">0.40 m</text>
+<line x1="593.3" y1="233.4" x2="855.3" y2="233.4" stroke="#1f2933" stroke-width="1.6" marker-start="url(#i)" marker-end="url(#i)"/>
+<text x="724.3" y="255.4" fill="#1f2933" text-anchor="middle" font-size="15">ramp back 1.0 m</text>
+<line x1="147.9" y1="267.4" x2="147.9" y2="289.4" stroke="#c62828" stroke-width="2"/>
+<text x="143.9" y="309.4" fill="#c62828" text-anchor="start" font-size="14">If the passing lane is not free, the front axle waits here: 1.15 m before the obstacle, room for the full ramp.</text>
+<text x="30.0" y="34.0" fill="#1f2933" text-anchor="start" font-size="16" font-weight="600">The route itself is shifted one lane over, and the steering controller follows the shifted route.</text>
+<text x="30.0" y="338.0" fill="#6b7785" text-anchor="start" font-size="13">Drawn to scale from obstacle_avoidance.py defaults with a 15 cm box.</text>
+</svg>

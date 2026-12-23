@@ -21,6 +21,7 @@ find_package(sensor_msgs REQUIRED)
 find_package(control_msgs REQUIRED)
 find_package(qcar2_interfaces REQUIRED)
 find_package(tf2_ros REQUIRED)
+find_package(std_srvs REQUIRED)
 
 # Need to define _NVIDIA macro since the Quanser SDK has different
 # functionalities depending on which platform it's being used.
@@ -77,6 +78,11 @@ ament_target_dependencies(sensor_frame_transform_virtual geometry_msgs rclcpp tf
 
 # nav2
 # nav2 -> qcar2
+# Stream client for the LiDAR_SLAM_stream real-time model (persistent stream API)
+add_executable(slam_stream_bridge src/slam_stream_bridge.cpp)
+target_link_libraries(slam_stream_bridge -lquanser_communications -lquanser_runtime -lquanser_common)
+ament_target_dependencies(slam_stream_bridge rclcpp geometry_msgs sensor_msgs std_srvs tf2_ros qcar2_interfaces)
+
 add_executable(nav2_qcar2_converter src/nav2_qcar_command_convert.cpp)
 ament_target_dependencies(nav2_qcar2_converter rclcpp geometry_msgs qcar2_interfaces)
 
@@ -113,6 +119,8 @@ install(TARGETS command
   DESTINATION lib/${PROJECT_NAME})
 
 install(TARGETS nav2_qcar2_converter
+  DESTINATION lib/${PROJECT_NAME})
+install(TARGETS slam_stream_bridge
   DESTINATION lib/${PROJECT_NAME})
 
 # Install TF

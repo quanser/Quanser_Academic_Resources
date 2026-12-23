@@ -1,0 +1,34 @@
+# Classical perception (traffic_system_detector). Used by qcar2_autonomy_launch.py
+# with perception:=classical. Defaults match autonomy/classical_vision.py.
+# Tune live with:  ros2 param set /traffic_system_detector <name> <value>
+# and watch /traffic_system_detector/debug_image in rqt_image_view.
+# focal_length_px is per camera, so it lives in config/platform_*.yaml.
+
+traffic_system_detector:
+  ros__parameters:
+    depth_topic: /camera/depth_image
+    publish_debug_image: true
+
+    distance_source: "size"   # "size" or "depth"
+    depth_scale: 0.001   # metres per depth unit when distance_source is "depth"
+    stop_sign_height: 0.075   # octagon flat-to-flat
+    yield_sign_height: 0.075   # triangle height
+    light_lens_diameter: 0.022   # one lit lamp
+    sign_roi: [0.4, 1.0, 0.0, 0.85]   # x_min, x_max, y_min, y_max
+    sign_min_area: 250.0   # px, at 640x480
+    red_hsv_low_1: [0, 110, 70]
+    red_hsv_high_1: [10, 255, 255]
+    red_hsv_low_2: [170, 110, 70]   # OpenCV hue wraps at 180
+    red_hsv_high_2: [179, 255, 255]
+    light_roi: [0.2, 0.8, 0.0, 0.55]
+    light_min_area: 12.0
+    light_max_area: 900.0
+    light_min_circularity: 0.55
+    light_red_hsv_low_1: [0, 120, 180]
+    light_red_hsv_high_1: [10, 255, 255]
+    light_red_hsv_low_2: [170, 120, 180]
+    light_red_hsv_high_2: [179, 255, 255]
+    light_yellow_hsv_low: [18, 100, 180]
+    light_yellow_hsv_high: [35, 255, 255]
+    light_green_hsv_low: [45, 100, 180]
+    light_green_hsv_high: [90, 255, 255]

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15">
+<title>Camera position correction</title><desc>The camera lane and the map path are compared 0.6 m ahead of the rear axle</desc><defs>
+<marker id="i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2933"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a8a4a"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5179e"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+</defs><rect x="0.5" y="0.5" width="899" height="359" rx="6" fill="#fff" stroke="#c9d0d7"/>
+<rect x="18.0" y="109.4" width="716.8" height="151.2" fill="#e3e7eb" stroke="none"/>
+<line x1="18.0" y1="109.4" x2="734.8" y2="109.4" stroke="#d9a400" stroke-width="4"/>
+<line x1="18.0" y1="260.6" x2="734.8" y2="260.6" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M82.4 266.8 L320.4 266.8 L320.4 159.2 L82.4 159.2 Z" fill="#f4f7fa" stroke="#1f2933" stroke-width="1.8" stroke-linejoin="round" opacity="0.92"/>
+<path d="M111.5 263.4 L148.5 263.4 L148.5 250.0 L111.5 250.0 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M111.5 176.0 L148.5 176.0 L148.5 162.6 L111.5 162.6 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M254.9 263.4 L291.8 263.4 L291.8 250.0 L254.9 250.0 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M254.9 176.0 L291.8 176.0 L291.8 162.6 L254.9 162.6 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<circle cx="130.0" cy="213.0" r="5" fill="#1f2933"/>
+<line x1="130.0" y1="185.0" x2="734.8" y2="185.0" stroke="#1a8a4a" stroke-width="3.5"/>
+<line x1="130.0" y1="229.8" x2="734.8" y2="229.8" stroke="#b5179e" stroke-width="3.5" stroke-dasharray="8 5"/>
+<line x1="466.0" y1="89.8" x2="466.0" y2="280.2" stroke="#6b7785" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="499.6" y1="185.0" x2="499.6" y2="229.8" stroke="#c62828" stroke-width="2.6" marker-start="url(#r)" marker-end="url(#r)"/>
+<text x="510.8" y="212.4" fill="#c62828" text-anchor="start" font-size="15" font-weight="600">r = 8 cm</text>
+<text x="744.8" y="187.0" fill="#1a8a4a" text-anchor="start" font-size="15">lane centre</text>
+<text x="744.8" y="205.0" fill="#1a8a4a" text-anchor="start" font-size="15">the camera sees</text>
+<text x="744.8" y="241.8" fill="#b5179e" text-anchor="start" font-size="15">path the map</text>
+<text x="744.8" y="259.8" fill="#b5179e" text-anchor="start" font-size="15">and pose predict</text>
+<line x1="130.0" y1="294.2" x2="466.0" y2="294.2" stroke="#1f2933" stroke-width="1.6" marker-start="url(#i)" marker-end="url(#i)"/>
+<text x="298.0" y="314.2" fill="#1f2933" text-anchor="middle" font-size="15">0.6 m</text>
+<text x="18.0" y="99.4" fill="#6b7785" text-anchor="start" font-size="13">yellow line</text>
+<text x="30.0" y="34.0" fill="#1f2933" text-anchor="start" font-size="16" font-weight="600">The car is really 8 cm further right than the pose says, so the filter moves the pose 8 cm right.</text>
+<line x1="551.6" y1="64.6" x2="671.6" y2="64.6" stroke="#6b7785" stroke-width="1.8" marker-start="url(#i)" marker-end="url(#i)"/>
+<text x="683.6" y="69.6" fill="#6b7785" text-anchor="start" font-size="15">along the road: not visible</text>
+<text x="30.0" y="342.0" fill="#6b7785" text-anchor="start" font-size="15">Only the error across the road shows. A north-south road teaches dx, an east-west road teaches dy.</text>
+</svg>

@@ -72,7 +72,6 @@ class QArmUtilities():
             result = np.array([0.45, 0.00, 0.49, 0])
             return result
 
-
     def forward_kinematics(self, phi):
         """ QUANSER_ARM_FPK v 1.0 - 30th August 2020
 

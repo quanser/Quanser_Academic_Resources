@@ -18,7 +18,7 @@ def generate_launch_description():
 
     cartographer_config_dir = PathJoinSubstitution(
         [
-            FindPackageShare('qbot_platform_issac_nav2'),
+            FindPackageShare('qbot_platform_isaac_nav2'),
             'config',
         ]
     )

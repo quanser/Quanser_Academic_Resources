@@ -1,0 +1,88 @@
+# Parameters for the camera lane detector and the path follower's lane correction.
+#
+# Before the first drive:
+#   1. Calibrate the ground homography for the lane camera (front CSI camera by
+#      default): park straight in a straight lane, start the CSI node
+#        ros2 run qcar2_nodes csi --ros-args -p camera_num:=2
+#      and run
+#        ros2 run qcar2_autonomy lane_calibrator --ros-args -p lane_width:=0.27
+#      Press c, check the preview, press s. It saves
+#      src/qcar2_autonomy/config/lane_homography_csi.yaml (homography + search
+#      window); rebuild qcar2_autonomy and the autonomy launch uses it.
+#   2. Measure lane_width on your mat (yellow line center to white line center).
+#   3. Drive by hand or with lane_correction_enable false and watch
+#      /vision/debug_image or /lane_detector/debug_image (rqt_image_view). The green center line should
+#      sit in the middle of the lane and valid should stay 1 on straights and bends.
+#   4. Then enable the correction:
+#        ros2 param set /path_follower lane_correction_enable true
+
+lane_detector:
+  ros__parameters:
+    # camera and image_topic are set by qcar2_autonomy_launch.py from lane_camera
+    # (csi: /camera/csi_image, undistorted with the lab guide intrinsics;
+    # realsense: /qcar_camera/rgb for yolo, /camera/color_image for classical).
+    camera: csi
+    image_topic: /camera/csi_image
+    undistort_alpha: 1.0     # must match the lane_calibrator's (default 1.0)
+
+    # homography is per car and camera: config/lane_homography_<camera>.yaml
+    # (lane_calibrator output), or config/platform_*.yaml for the RealSense
+
+    bev_x_min: 0.30
+    bev_x_max: 1.10
+    # wide enough for the lines of a curve seen 1.3 m ahead with the far camera
+    bev_y_half_width: 0.55
+    bev_resolution: 0.005
+
+    # Far camera: with lane_camera csi the launch stitches the RealSense image into
+    # the BEV beyond the CSI camera's range (far_camera:=false turns it off). Its
+    # homography comes from config/lane_homography_realsense.yaml, else from the
+    # RealSense homography in config/platform_*.yaml; far_x_max from its bev_x_max.
+    far_max_age: 0.25        # s, an older RealSense image is not used
+
+    # Colour correction before the HSV thresholds: gray_world white-balances each
+    # camera so the ground averages grey (removes the CSI camera's magenta cast;
+    # yellow then looks yellow and the white mat white). none = old behaviour.
+    colour_correction: gray_world
+    colour_correction_rate: 0.2
+
+    # middle of the yellow center line to the right boundary (the black/white edge
+    # with white_line_mode edge). Measure it on your mat.
+    lane_width: 0.30
+    lane_width_tolerance: 0.35
+
+    # OpenCV HSV, hue 0..179, applied to the colour-corrected image. Tune under the
+    # lighting where you drive. yellow_hsv_low / yellow_hsv_high default to
+    # [15, 60, 90]-[42, 255, 255] with colour correction (both cameras), or with
+    # colour_correction none to the camera's own range (lane_geometry.CAMERAS):
+    # csi [5, 65, 120]-[30, 255, 255] (magenta cast), realsense [15, 80, 80]-[40, 255, 255].
+    white_hsv_low: [0, 0, 170]
+    white_hsv_high: [179, 60, 255]
+    # edge: right boundary = where the black road meets white (white area beside
+    # the road, as on the SDCS mat). band: painted white stripe.
+    white_line_mode: edge
+    edge_width: 0.015
+
+    n_windows: 10
+    window_half_width: 0.04
+    min_window_pixels: 12
+    min_hit_ratio: 0.35
+    min_fit_span: 0.25
+
+    smoothing: 0.5
+    max_missed_frames: 5
+
+    publish_debug_image: true
+    debug_image_every_n: 3
+
+path_follower:
+  ros__parameters:
+    lane_correction_enable: false
+    lane_correction_gain: 0.8
+    lane_min_confidence: 0.4
+    lane_max_disagreement: 0.15
+    lane_max_shift: 0.10
+    lane_timeout: 0.25
+    lane_blend_rate: 2.0
+    lane_max_path_turn: 0.35
+    lane_extrapolation: 0.15

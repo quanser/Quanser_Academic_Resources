@@ -250,6 +250,7 @@ class BasicStream:
         self.receiveBuffer  = receiveBuffer
         self.verbose        = verbose
         self.reshapeOrder   = reshapeOrder
+        self.nonBlocking    = nonBlocking
         # reshape order need to be specified as "F" when reading images streamed from a MATLAB server
 
         # If the agent is a Client, then Server isn't needed.
@@ -445,6 +446,49 @@ class BasicStream:
             self.receiveFlag = -1
         finally:
             return self.receiveFlag, self.bytesReceived
+
+    def receiveLatest(self):
+        '''
+        Reads every complete packet waiting on a non-blocking stream and keeps
+        only the newest one in receiveBuffer. \n \n
+
+        receive() takes one packet per call, oldest first. When the peer sends
+        faster than this side calls receive(), packets pile up and the data
+        read falls further and further behind. receiveLatest() avoids that by
+        draining the backlog each call. \n \n
+
+        Returns: \n
+        count (int) - number of packets read (0 if none were waiting), or -1
+        if a stream error occurred. receiveBuffer is only updated when
+        count > 0. \n
+        '''
+        if not self.nonBlocking:
+            raise RuntimeError('receiveLatest requires a non-blocking stream.')
+
+        totalNumBytes = self.receiveBuffer.nbytes
+        data = bytearray(totalNumBytes)
+        latest = None
+        count = 0
+        try:
+            while True:
+                # Non-blocking: returns 1 for a full packet, a negative
+                # WOULD_BLOCK code when no full packet is waiting, 0 if closed.
+                result = self.clientStream.receive_byte_array(data, totalNumBytes)
+                if result != 1:
+                    break
+                count += 1
+                latest = bytes(data)
+        except StreamError as e:
+            print(e.get_error_message())
+            return -1
+
+        if latest is not None:
+            self.receiveBuffer = np.reshape(
+                np.frombuffer(latest, dtype=self.receiveBuffer.dtype),
+                self.receiveBuffer.shape,
+                order=self.reshapeOrder,
+            )
+        return count
 
     def send(self, buffer):
         """

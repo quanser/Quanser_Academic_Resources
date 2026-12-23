@@ -7,7 +7,7 @@ from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch_ros.actions import Node
 
 def generate_launch_description():
-    bringup_dir = get_package_share_directory('qbot_platform_issac_nav2')
+    bringup_dir = get_package_share_directory('qbot_platform_isaac_nav2')
     nav2_dir = get_package_share_directory('nav2_bringup')
 
     # QBot Platform Cartographer launch
@@ -26,7 +26,7 @@ def generate_launch_description():
             os.path.join(nav2_dir, 'launch', 'navigation_launch.py')
         ),
         launch_arguments={
-            'use_sim_time': 'false',
+            'use_sim_time': 'true',
             'params_file': nav2_params,
             'slam': 'False',
             'localization': 'False',
@@ -36,13 +36,12 @@ def generate_launch_description():
 
     # TwistStamped → Twist bridge node
     twist_bridge_node = Node(
-        package='qbot_platform_issac_nav2',
+        package='qbot_platform_isaac_nav2',
         executable='twist_stamped_to_twist.py',
         name='twist_stamped_to_twist',
         output='screen',
-        # remappings=[
-        #     ('/cmd_vel_twist', '/cmd_vel')  # Isaac Sim subscribes to /cmd_vel
-        # ]
+        # Read the Collision Monitor output, not the raw Nav2 command
+        remappings=[('/cmd_vel_nav', '/cmd_vel')],
     )
 
     # Build LaunchDescription

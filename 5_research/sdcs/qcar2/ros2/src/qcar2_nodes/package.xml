@@ -19,6 +19,8 @@
   <depend>control_msgs</depend>
 
   <depend>qcar2_interfaces</depend>
+  <depend>tf2_ros</depend>
+  <depend>std_srvs</depend>
 
   <exec_depend>ros2launch</exec_depend>
   <exec_depend>cartographer_ros</exec_depend>

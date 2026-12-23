@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15">
+<title>Stanley steering geometry</title><desc>Heading error and cross-track error at the front axle</desc><defs>
+<marker id="i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2933"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a8a4a"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5179e"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+</defs><rect x="0.5" y="0.5" width="899" height="439" rx="6" fill="#fff" stroke="#c9d0d7"/>
+<path d="M47.9 295.8 L55.5 297.7 L63.2 299.5 L70.9 301.2 L78.6 302.8 L86.3 304.2 L94.1 305.6 L101.9 306.8 L109.7 307.9 L117.5 308.9 L125.3 309.8 L133.1 310.6 L141.0 311.3 L148.8 311.9 L156.7 312.3 L164.6 312.6 L172.4 312.9 L180.3 313.0 L188.2 313.0 L196.1 312.9 L203.9 312.7 L211.8 312.3 L219.7 311.9 L227.5 311.3 L235.4 310.6 L243.2 309.9 L251.0 309.0 L258.8 308.0 L266.6 306.8 L274.4 305.6 L282.2 304.3 L289.9 302.8 L297.6 301.3 L305.3 299.6 L313.0 297.8 L320.6 295.9 L328.2 293.9 L335.8 291.8 L343.4 289.6 L350.9 287.3 L358.4 284.9 L365.8 282.3 L373.3 279.7 L380.6 276.9 L388.0 274.1 L395.3 271.1 L402.5 268.1 L409.7 264.9 L416.9 261.6 L424.0 258.3 L431.1 254.8 L438.1 251.2 L445.1 247.5 L452.0 243.8 L458.8 239.9 L465.7 235.9 L472.4 231.9 L479.1 227.7 L485.7 223.5 L492.3 219.1 L498.8 214.7 L505.2 210.2 L511.6 205.5 L517.9 200.8 L524.1 196.0 L530.3 191.1 L536.4 186.1 L542.4 181.1 L548.4 175.9 L554.3 170.7 L560.1 165.4 L565.8 160.0 L571.5 154.5 L577.0 148.9 L582.5 143.3 L587.9 137.6 L593.3 131.8 L598.5 125.9 L603.7 119.9 L608.7 113.9 L613.7 107.8 L618.6 101.7 L623.5 95.4 L628.2 89.1 L632.8 82.8 L637.4 76.3 L641.8 69.9 L646.2 63.3 L650.4 56.7 L654.6 50.0" fill="none" stroke="#b5179e" stroke-width="3.5" stroke-linejoin="round" opacity="1" marker-end="url(#m)"/>
+<path d="M240.8 423.1 L496.1 357.9 L466.6 242.6 L211.3 307.8 Z" fill="#f4f7fa" stroke="#1f2933" stroke-width="1.8" stroke-linejoin="round" opacity="0.92"/>
+<path d="M271.1 411.6 L310.7 401.4 L307.1 387.0 L267.4 397.1 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M247.2 317.8 L286.8 307.7 L283.1 293.3 L243.5 303.4 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M432.6 379.2 L463.1 351.9 L453.2 340.8 L422.6 368.1 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M408.6 285.5 L439.1 258.2 L429.2 247.1 L398.7 274.4 Z" fill="#1f2933" stroke="#1f2933" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M47.9 295.8 L55.5 297.7 L63.2 299.5 L70.9 301.2 L78.6 302.8 L86.3 304.2 L94.1 305.6 L101.9 306.8 L109.7 307.9 L117.5 308.9 L125.3 309.8 L133.1 310.6 L141.0 311.3 L148.8 311.9 L156.7 312.3 L164.6 312.6 L172.4 312.9 L180.3 313.0 L188.2 313.0 L196.1 312.9 L203.9 312.7 L211.8 312.3 L219.7 311.9 L227.5 311.3 L235.4 310.6 L243.2 309.9 L251.0 309.0 L258.8 308.0 L266.6 306.8 L274.4 305.6 L282.2 304.3 L289.9 302.8 L297.6 301.3 L305.3 299.6 L313.0 297.8 L320.6 295.9 L328.2 293.9 L335.8 291.8 L343.4 289.6 L350.9 287.3 L358.4 284.9 L365.8 282.3 L373.3 279.7 L380.6 276.9 L388.0 274.1 L395.3 271.1 L402.5 268.1 L409.7 264.9 L416.9 261.6 L424.0 258.3 L431.1 254.8 L438.1 251.2 L445.1 247.5 L452.0 243.8 L458.8 239.9 L465.7 235.9 L472.4 231.9 L479.1 227.7 L485.7 223.5 L492.3 219.1 L498.8 214.7 L505.2 210.2 L511.6 205.5 L517.9 200.8 L524.1 196.0 L530.3 191.1 L536.4 186.1 L542.4 181.1 L548.4 175.9 L554.3 170.7 L560.1 165.4 L565.8 160.0 L571.5 154.5 L577.0 148.9 L582.5 143.3 L587.9 137.6 L593.3 131.8 L598.5 125.9 L603.7 119.9 L608.7 113.9 L613.7 107.8 L618.6 101.7 L623.5 95.4 L628.2 89.1 L632.8 82.8 L637.4 76.3 L641.8 69.9 L646.2 63.3 L650.4 56.7 L654.6 50.0" fill="none" stroke="#b5179e" stroke-width="3.5" stroke-linejoin="round" opacity="1" marker-end="url(#m)"/>
+<line x1="430.9" y1="313.2" x2="671.2" y2="251.8" stroke="#6b7785" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#i)"/>
+<text x="679.2" y="256.8" fill="#6b7785" text-anchor="start" font-size="15">car heading θ</text>
+<line x1="409.4" y1="265.0" x2="613.2" y2="174.0" stroke="#b5179e" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#m)"/>
+<text x="621.2" y="182.0" fill="#b5179e" text-anchor="start" font-size="15">path heading θ</text>
+<text x="726.2" y="187.0" fill="#b5179e" text-anchor="start" font-size="11">path</text>
+<line x1="430.9" y1="313.2" x2="569.6" y2="189.2" stroke="#1f5fbf" stroke-width="2.6" marker-end="url(#b)"/>
+<line x1="430.9" y1="313.2" x2="409.4" y2="265.0" stroke="#c62828" stroke-width="2.6" marker-start="url(#r)" marker-end="url(#r)"/>
+<text x="433.1" y="286.1" fill="#c62828" text-anchor="start" font-size="19" font-weight="600">e</text>
+<circle cx="430.9" cy="313.2" r="5" fill="#1f2933"/>
+<circle cx="409.4" cy="265.0" r="5" fill="#b5179e"/>
+<circle cx="277.1" cy="352.4" r="5" fill="#1f2933"/>
+<path d="M572.1 277.1 L571.1 273.6 L570.1 270.0 L568.9 266.5 L567.7 263.1 L566.4 259.6 L565.0 256.2 L563.5 252.9 L562.0 249.6 L560.3 246.3 L558.6 243.0 L556.8 239.8 L554.9 236.7 L552.9 233.6 L550.9 230.5 L548.8 227.5 L546.6 224.6 L544.3 221.7 L542.0 218.9 L539.5 216.1" fill="none" stroke="#1f5fbf" stroke-width="2" stroke-linejoin="round" opacity="1"/>
+<text x="573.6" y="242.1" fill="#1f5fbf" text-anchor="start" font-size="18" font-weight="600">δ</text>
+<line x1="277.1" y1="360.4" x2="285.1" y2="418.0" stroke="#6b7785" stroke-width="1"/>
+<text x="291.1" y="423.0" fill="#6b7785" text-anchor="start" font-size="15">rear axle: the SLAM pose</text>
+<line x1="434.9" y1="320.2" x2="474.9" y2="380.0" stroke="#6b7785" stroke-width="1"/>
+<text x="478.9" y="390.0" fill="#6b7785" text-anchor="start" font-size="15">front axle: where both errors are measured</text>
+<text x="30.0" y="38.0" fill="#1f2933" text-anchor="start" font-size="18" font-weight="600">δ = heading error + atan( k · distance to the path / (kₛ + v) )</text>
+<text x="30.0" y="64.0" fill="#6b7785" text-anchor="start" font-size="15">The first term points the wheels along the road, so it already steers into a curve.</text>
+<text x="30.0" y="85.0" fill="#6b7785" text-anchor="start" font-size="15">The second turns them toward the path until the distance e is zero.</text>
+<text x="67.2" y="283.5" fill="#b5179e" text-anchor="start" font-size="15" font-weight="600">route</text>
+</svg>

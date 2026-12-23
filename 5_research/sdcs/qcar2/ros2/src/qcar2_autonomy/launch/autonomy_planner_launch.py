@@ -1,34 +1,28 @@
-import subprocess
+'''
+Autonomy nodes only, for a physical QCar 2 with YOLO perception, as before:
+run `ros2 launch qcar2_nodes qcar2_slam_stream_launch.py start_node:=0` first (same
+start_node as below), then
 
+    ros2 launch qcar2_autonomy autonomy_planner_launch.py
+
+Kept for the existing instructions. The mode-based launch files
+(physical_yolo_launch.py and friends, or qcar2_autonomy_launch.py) start
+everything in one go.
+'''
+
+import os
+
+from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
-from launch_ros.actions import Node
+from launch.actions import IncludeLaunchDescription
+from launch.launch_description_sources import PythonLaunchDescriptionSource
+
 
 def generate_launch_description():
-
-    path_follower= Node(
-        package ='qcar2_autonomy',
-        executable ='path_follower',
-        name ='path_follower'
-    )
-
-    traffic_system_detector = Node(
-        package ='qcar2_autonomy',
-        executable='yolo_detector',
-        name = 'qcar2_yolo_detector'
-    )
-    trip_planner = Node(
-        package ='qcar2_autonomy',
-        executable='trip_planner',
-        name = 'trip_planner'
-    )
-
-    ''' TODO: Once finished this launch file must also include
-    - Lane detector to help smooth out tracking of lanes while driving
-    - Planner server to coordinate which LEDs on the QCar should be on based on trip logic
-    '''
-
     return LaunchDescription([
-        path_follower,
-        traffic_system_detector,
-        trip_planner]
-    )
+        IncludeLaunchDescription(
+            PythonLaunchDescriptionSource(os.path.join(
+                get_package_share_directory('qcar2_autonomy'), 'launch', 'qcar2_autonomy_launch.py')),
+            launch_arguments={'platform': 'physical', 'perception': 'yolo',
+                              'bringup': 'false'}.items()),
+    ])
